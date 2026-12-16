@@ -15476,7 +15476,21 @@
               "truck",
               "wallet",
               "wrench",
-              "file-text"
+              "file-text",
+              "landmark",
+              "house",
+              "gauge",
+              "car",
+              "heart-pulse",
+              "package",
+              "building-2",
+              "hand-coins",
+              "shopping-cart",
+              "hammer",
+              "calendar-clock",
+              "briefcase",
+              "flame",
+              "receipt-euro"
             ]
           },
           "draft": {
@@ -18788,7 +18802,21 @@
               "truck",
               "wallet",
               "wrench",
-              "file-text"
+              "file-text",
+              "landmark",
+              "house",
+              "gauge",
+              "car",
+              "heart-pulse",
+              "package",
+              "building-2",
+              "hand-coins",
+              "shopping-cart",
+              "hammer",
+              "calendar-clock",
+              "briefcase",
+              "flame",
+              "receipt-euro"
             ]
           },
           "draft": {
