@@ -38,4 +38,48 @@
   <url><loc>https://docuvate.de/en/impressum</loc><changefreq>weekly</changefreq></url>
   <url><loc>https://docuvate.de/en/datenschutz</loc><changefreq>weekly</changefreq></url>
   <url><loc>https://docuvate.de/en/license</loc><changefreq>weekly</changefreq></url>
+  <url><loc>https://docuvate.de/schemas</loc><changefreq>weekly</changefreq></url>
+  <url><loc>https://docuvate.de/en/schemas</loc><changefreq>weekly</changefreq></url>
+  <url><loc>https://docuvate.de/schemas/eingangsrechnung</loc><changefreq>weekly</changefreq></url>
+  <url><loc>https://docuvate.de/en/schemas/eingangsrechnung</loc><changefreq>weekly</changefreq></url>
+  <url><loc>https://docuvate.de/schemas/ausgangsrechnung</loc><changefreq>weekly</changefreq></url>
+  <url><loc>https://docuvate.de/en/schemas/ausgangsrechnung</loc><changefreq>weekly</changefreq></url>
+  <url><loc>https://docuvate.de/schemas/kassenbon</loc><changefreq>weekly</changefreq></url>
+  <url><loc>https://docuvate.de/en/schemas/kassenbon</loc><changefreq>weekly</changefreq></url>
+  <url><loc>https://docuvate.de/schemas/kontoauszug</loc><changefreq>weekly</changefreq></url>
+  <url><loc>https://docuvate.de/en/schemas/kontoauszug</loc><changefreq>weekly</changefreq></url>
+  <url><loc>https://docuvate.de/schemas/gutschrift</loc><changefreq>weekly</changefreq></url>
+  <url><loc>https://docuvate.de/en/schemas/gutschrift</loc><changefreq>weekly</changefreq></url>
+  <url><loc>https://docuvate.de/schemas/vertrag</loc><changefreq>weekly</changefreq></url>
+  <url><loc>https://docuvate.de/en/schemas/vertrag</loc><changefreq>weekly</changefreq></url>
+  <url><loc>https://docuvate.de/schemas/mietvertrag</loc><changefreq>weekly</changefreq></url>
+  <url><loc>https://docuvate.de/en/schemas/mietvertrag</loc><changefreq>weekly</changefreq></url>
+  <url><loc>https://docuvate.de/schemas/versicherungspolice</loc><changefreq>weekly</changefreq></url>
+  <url><loc>https://docuvate.de/en/schemas/versicherungspolice</loc><changefreq>weekly</changefreq></url>
+  <url><loc>https://docuvate.de/schemas/abo</loc><changefreq>weekly</changefreq></url>
+  <url><loc>https://docuvate.de/en/schemas/abo</loc><changefreq>weekly</changefreq></url>
+  <url><loc>https://docuvate.de/schemas/versorgerabrechnung</loc><changefreq>weekly</changefreq></url>
+  <url><loc>https://docuvate.de/en/schemas/versorgerabrechnung</loc><changefreq>weekly</changefreq></url>
+  <url><loc>https://docuvate.de/schemas/zaehlerstand</loc><changefreq>weekly</changefreq></url>
+  <url><loc>https://docuvate.de/en/schemas/zaehlerstand</loc><changefreq>weekly</changefreq></url>
+  <url><loc>https://docuvate.de/schemas/nebenkostenabrechnung</loc><changefreq>weekly</changefreq></url>
+  <url><loc>https://docuvate.de/en/schemas/nebenkostenabrechnung</loc><changefreq>weekly</changefreq></url>
+  <url><loc>https://docuvate.de/schemas/grundsteuerbescheid</loc><changefreq>weekly</changefreq></url>
+  <url><loc>https://docuvate.de/en/schemas/grundsteuerbescheid</loc><changefreq>weekly</changefreq></url>
+  <url><loc>https://docuvate.de/schemas/handwerkerrechnung</loc><changefreq>weekly</changefreq></url>
+  <url><loc>https://docuvate.de/en/schemas/handwerkerrechnung</loc><changefreq>weekly</changefreq></url>
+  <url><loc>https://docuvate.de/schemas/lieferschein</loc><changefreq>weekly</changefreq></url>
+  <url><loc>https://docuvate.de/en/schemas/lieferschein</loc><changefreq>weekly</changefreq></url>
+  <url><loc>https://docuvate.de/schemas/auftragsbestaetigung</loc><changefreq>weekly</changefreq></url>
+  <url><loc>https://docuvate.de/en/schemas/auftragsbestaetigung</loc><changefreq>weekly</changefreq></url>
+  <url><loc>https://docuvate.de/schemas/lohnabrechnung</loc><changefreq>weekly</changefreq></url>
+  <url><loc>https://docuvate.de/en/schemas/lohnabrechnung</loc><changefreq>weekly</changefreq></url>
+  <url><loc>https://docuvate.de/schemas/spendenquittung</loc><changefreq>weekly</changefreq></url>
+  <url><loc>https://docuvate.de/en/schemas/spendenquittung</loc><changefreq>weekly</changefreq></url>
+  <url><loc>https://docuvate.de/schemas/arztrechnung</loc><changefreq>weekly</changefreq></url>
+  <url><loc>https://docuvate.de/en/schemas/arztrechnung</loc><changefreq>weekly</changefreq></url>
+  <url><loc>https://docuvate.de/schemas/kaufbeleg</loc><changefreq>weekly</changefreq></url>
+  <url><loc>https://docuvate.de/en/schemas/kaufbeleg</loc><changefreq>weekly</changefreq></url>
+  <url><loc>https://docuvate.de/schemas/kfz_dokument</loc><changefreq>weekly</changefreq></url>
+  <url><loc>https://docuvate.de/en/schemas/kfz_dokument</loc><changefreq>weekly</changefreq></url>
 </urlset>

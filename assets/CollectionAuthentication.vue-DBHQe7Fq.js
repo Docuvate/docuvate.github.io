@@ -1,0 +1,1 @@
+import{_ as e}from"./ViewLayoutSection.vue-CzAbJBAF.js";import{d as o,o as a,R as n,O as i,V as r}from"./index-Cw98lxUH.js";const m=o({__name:"CollectionAuthentication",setup(c){return(l,t)=>(a(),n(e,null,{title:i(()=>t[0]||(t[0]=[r("Authentication")])),_:1}))}});export{m as default};
