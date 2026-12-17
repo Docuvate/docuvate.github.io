@@ -17,8 +17,7 @@
       "id": "monitoring",
       "name": "Überwachung und Alarmierung",
       "url": "https://app.docuvate.de/api/v1/health/monitoring",
-      "expect": 200,
-      "enabled": false
+      "expect": 200
     },
     {
       "id": "website",
