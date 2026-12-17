@@ -38,6 +38,10 @@
   <url><loc>https://docuvate.de/en/impressum</loc><changefreq>weekly</changefreq></url>
   <url><loc>https://docuvate.de/en/datenschutz</loc><changefreq>weekly</changefreq></url>
   <url><loc>https://docuvate.de/en/license</loc><changefreq>weekly</changefreq></url>
+  <url><loc>https://docuvate.de/marktplatz</loc><changefreq>weekly</changefreq></url>
+  <url><loc>https://docuvate.de/en/marktplatz</loc><changefreq>weekly</changefreq></url>
+  <url><loc>https://docuvate.de/marktplatz/labels</loc><changefreq>weekly</changefreq></url>
+  <url><loc>https://docuvate.de/en/marktplatz/labels</loc><changefreq>weekly</changefreq></url>
   <url><loc>https://docuvate.de/schemas</loc><changefreq>weekly</changefreq></url>
   <url><loc>https://docuvate.de/en/schemas</loc><changefreq>weekly</changefreq></url>
   <url><loc>https://docuvate.de/schemas/eingangsrechnung</loc><changefreq>weekly</changefreq></url>
@@ -82,4 +86,22 @@
   <url><loc>https://docuvate.de/en/schemas/kaufbeleg</loc><changefreq>weekly</changefreq></url>
   <url><loc>https://docuvate.de/schemas/kfz_dokument</loc><changefreq>weekly</changefreq></url>
   <url><loc>https://docuvate.de/en/schemas/kfz_dokument</loc><changefreq>weekly</changefreq></url>
+  <url><loc>https://docuvate.de/labels/steuer</loc><changefreq>weekly</changefreq></url>
+  <url><loc>https://docuvate.de/en/labels/steuer</loc><changefreq>weekly</changefreq></url>
+  <url><loc>https://docuvate.de/labels/haushalt</loc><changefreq>weekly</changefreq></url>
+  <url><loc>https://docuvate.de/en/labels/haushalt</loc><changefreq>weekly</changefreq></url>
+  <url><loc>https://docuvate.de/labels/vermietung</loc><changefreq>weekly</changefreq></url>
+  <url><loc>https://docuvate.de/en/labels/vermietung</loc><changefreq>weekly</changefreq></url>
+  <url><loc>https://docuvate.de/labels/buchhaltung</loc><changefreq>weekly</changefreq></url>
+  <url><loc>https://docuvate.de/en/labels/buchhaltung</loc><changefreq>weekly</changefreq></url>
+  <url><loc>https://docuvate.de/labels/energie</loc><changefreq>weekly</changefreq></url>
+  <url><loc>https://docuvate.de/en/labels/energie</loc><changefreq>weekly</changefreq></url>
+  <url><loc>https://docuvate.de/labels/personal</loc><changefreq>weekly</changefreq></url>
+  <url><loc>https://docuvate.de/en/labels/personal</loc><changefreq>weekly</changefreq></url>
+  <url><loc>https://docuvate.de/labels/gesundheit</loc><changefreq>weekly</changefreq></url>
+  <url><loc>https://docuvate.de/en/labels/gesundheit</loc><changefreq>weekly</changefreq></url>
+  <url><loc>https://docuvate.de/labels/fahrzeug</loc><changefreq>weekly</changefreq></url>
+  <url><loc>https://docuvate.de/en/labels/fahrzeug</loc><changefreq>weekly</changefreq></url>
+  <url><loc>https://docuvate.de/labels/vertraege</loc><changefreq>weekly</changefreq></url>
+  <url><loc>https://docuvate.de/en/labels/vertraege</loc><changefreq>weekly</changefreq></url>
 </urlset>
