@@ -1,5 +1,5 @@
 # Status page docuvate.de/status (page: apps/site/public/status in Docuvate/docuvate).
-# Every 5 minutes at :03, :08, ... (off the busy :00/:05 slots; GitHub may still delay or skip scheduled runs, the page flags stale data): probe the endpoints, update the data
+# Self-perpetuating (see last step), cron as a backup at :03, :08, ... (off the busy :00/:05 slots; GitHub may still delay or skip scheduled runs, the page flags stale data): probe the endpoints, update the data
 # branch, open or close incident issues. Uses only the built-in token.
 name: Status check
 on:
@@ -8,11 +8,12 @@ on:
 permissions:
   contents: write
   issues: write
+  actions: write
 concurrency: {group: check, cancel-in-progress: false}
 jobs:
   check:
     runs-on: ubuntu-latest
-    timeout-minutes: 5
+    timeout-minutes: 8
     steps:
       - uses: actions/checkout@v4
       - name: Load data branch
@@ -38,3 +39,12 @@ jobs:
           git add status.json days.json
           git -c user.name="docuvate-status" -c user.email="status@docuvate.de" commit -qm "status $(date -u +%FT%TZ)"
           git push -qf "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git" HEAD:status-data
+      # GitHub does not reliably run schedules on this repo, so each run starts the next one.
+      # (workflow_dispatch via GITHUB_TOKEN is exempt from the no-recursion rule; the cron is a restart aid.)
+      - name: Queue next run
+        if: always()
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          sleep 240
+          gh workflow run status-check.yml --repo "${{ github.repository }}" --ref main
