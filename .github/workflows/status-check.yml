@@ -1,0 +1,40 @@
+# Status page docuvate.de/status (page: apps/site/public/status in Docuvate/docuvate).
+# Every 5 minutes (GitHub may delay scheduled runs by a few minutes): probe the endpoints, update the data
+# branch, open or close incident issues. Uses only the built-in token.
+name: Status check
+on:
+  schedule: [{cron: "*/5 * * * *"}]
+  workflow_dispatch:
+permissions:
+  contents: write
+  issues: write
+concurrency: {group: check, cancel-in-progress: false}
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: Load data branch
+        run: |
+          mkdir -p data
+          if git fetch -q --depth=1 origin status-data; then
+            git show FETCH_HEAD:status.json > data/status.json
+            git show FETCH_HEAD:days.json > data/days.json
+          fi
+      - uses: actions/setup-node@v4
+        with: {node-version: 22}
+      - name: Probe
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          DATA_DIR: data
+        run: node .github/status/check.mjs
+      - name: Save data (single commit, no history)
+        run: |
+          tmp=$(mktemp -d)
+          cp data/status.json data/days.json "$tmp"/
+          cd "$tmp"
+          git init -q -b status-data
+          git add status.json days.json
+          git -c user.name="docuvate-status" -c user.email="status@docuvate.de" commit -qm "status $(date -u +%FT%TZ)"
+          git push -qf "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git" HEAD:status-data

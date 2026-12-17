@@ -1,0 +1,11 @@
+{
+  "checks": [
+    { "id": "app", "name": "Web-App", "url": "https://app.docuvate.de/", "expect": 200 },
+    { "id": "api", "name": "API und Datenbank", "url": "https://app.docuvate.de/api/health/ready", "expect": 200, "downIfBody": "\"(degraded|fail)\"" },
+    { "id": "monitoring", "name": "Überwachung und Alarmierung", "url": "https://app.docuvate.de/api/v1/health/monitoring", "expect": 200 },
+    { "id": "website", "name": "Website docuvate.de", "url": "https://docuvate.de/", "expect": 200 }
+  ],
+  "assignee": "tafaust",
+  "confirmAfterFailures": 2,
+  "keepDays": 90
+}
