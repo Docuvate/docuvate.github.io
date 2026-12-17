@@ -50,7 +50,7 @@ const previous = await readJson(`${dataDir}/status.json`, { checks: {} });
 const days = await readJson(`${dataDir}/days.json`, {});
 const results = {};
 
-for (const check of cfg.checks) {
+for (const check of cfg.checks.filter((c) => c.enabled !== false)) {
   const r = await probe(check);
   const prev = previous.checks?.[check.id] ?? {};
   const failures = r.ok ? 0 : (prev.failures ?? 0) + 1;
