@@ -1,0 +1,41 @@
+{
+ "updated": "2026-12-19T20:03:26.663Z",
+ "checks": {
+  "app": {
+   "name": "Web-App",
+   "state": "up",
+   "ms": 476,
+   "reason": null,
+   "failures": 0,
+   "issue": null,
+   "since": "2026-12-19T02:48:25.693Z"
+  },
+  "api": {
+   "name": "API und Datenbank",
+   "state": "up",
+   "ms": 304,
+   "reason": null,
+   "failures": 0,
+   "issue": null,
+   "since": "2026-12-19T02:48:25.693Z"
+  },
+  "monitoring": {
+   "name": "Überwachung und Alarmierung",
+   "state": "up",
+   "ms": 99,
+   "reason": null,
+   "failures": 0,
+   "issue": null,
+   "since": "2026-12-19T02:48:25.693Z"
+  },
+  "website": {
+   "name": "Website docuvate.de",
+   "state": "up",
+   "ms": 193,
+   "reason": null,
+   "failures": 0,
+   "issue": null,
+   "since": "2026-12-19T02:48:25.693Z"
+  }
+ }
+}
