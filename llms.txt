@@ -13,6 +13,7 @@ Docuvate Cloud (app.docuvate.de) is in a closed beta with a waitlist. The Commun
 - [Organize and find](https://docuvate.de/en/docs/organizing): Your archive is under “Dokumente”. Organize as much or as little as you like: search finds documents without folders too.
 - [Work through tasks](https://docuvate.de/en/docs/tasks): You do not have to look at what Docuvate reads with certainty. Everything else becomes a task you answer with one click.
 - [Deadlines and reminders](https://docuvate.de/en/docs/deadlines): Docuvate collects due dates, notice periods and other dates from your documents in one calendar.
+- [Cases and timeline](https://docuvate.de/en/docs/cases): What belongs together is shown together: Docuvate links documents with the same order or contract number and shows them on the timeline of the overview.
 - [Use your data](https://docuvate.de/en/docs/data): Every schema is also a table: one row per document, one column per field.
 - [Automations and agents](https://docuvate.de/en/docs/automations): An automation waits for an event, does something and asks you when it needs a decision.
 - [Account and privacy](https://docuvate.de/en/docs/account): How to protect your sign-in, and what happens to your documents.

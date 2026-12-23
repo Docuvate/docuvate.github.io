@@ -148,6 +148,8 @@ Upload files yourself or connect sources from which new documents arrive on thei
 
 Click Importieren, drop your files and choose a folder if you like. Docuvate reads them in the background while you carry on.
 
+There is a shortcut, too: drop files anywhere on the window. If a folder is open, they go there.
+
 - PDF and images: PDF, JPEG, PNG, TIFF, WebP, GIF
 - Office: Word, Excel, PowerPoint and OpenDocument
 - Text and email: TXT, Markdown, CSV, RTF, HTML, EML and MSG
@@ -274,6 +276,58 @@ Anyone with the link sees titles, dates and amounts, but no files. You can revok
 
 ---
 
+Source: https://docuvate.de/en/docs/cases
+
+Using Docuvate
+
+## Cases and timeline
+
+What belongs together is shown together: Docuvate links documents with the same order or contract number and shows them on the timeline of the overview.
+
+### Follow a whole order
+
+A building project brings an offer, a measurement sheet, an acceptance protocol, a notice of defects and several invoices. If they carry the same order number, Docuvate turns them into one case (Vorgang): a bar from the first document to the last date.
+
+Click the bar to see all documents in order.
+
+- Next deadline: shown right at the bar, for example “Mängel beseitigen bis 15.01.” (fix defects by), whichever document it comes from.
+- Invoice total: part and final invoices are added up. The offer is listed with its amount but not counted. This way you see whether an order costs more than offered.
+- Many orders: the four with the next deadlines are at the top. The other deadlines are counted per month.
+
+### Contracts with amendments
+
+A contract, its amendments and letters with the same contract number are a single bar. If a newer amendment names a different end or notice date, the newer date counts.
+
+### How to set it up
+
+- 1
+
+Adopt the templates
+
+The marketplace has schemas for offers, measurement sheets, acceptance protocols and notices of defects under Handwerk und Bau (trades and construction). The schemas for incoming, outgoing and tradesperson invoices go with them.
+
+- 2
+
+Assign the schemas
+
+After adopting a schema, choose the labels it applies to, for example “Abnahme” for the acceptance protocol.
+
+- 3
+
+Import documents
+
+Docuvate looks for the number in every document. If it finds none, enter it yourself in the field Auftrag oder Projekt (order or project).
+
+Have you been using a schema for a while? Docuvate then offers you the new version from the marketplace there. Afterwards, analyse documents that were already read again, or add the number by hand.
+
+### Connect your own schemas
+
+In the schema, give the text field with the number the role Vorgang (case). Documents of different schemas find each other if the number is in the same field everywhere. Spaces and upper or lower case do not matter.
+
+This is not only for construction: grant notices can be linked by their file number, job applications by the reference number of the position.
+
+---
+
 Source: https://docuvate.de/en/docs/data
 
 Using Docuvate
@@ -397,6 +451,7 @@ Docuvate is in beta. This page says what you can expect today, what is not right
 - Import, search, file and label documents
 - Read details according to your own schema and get unclear ones as tasks
 - Deadlines as a calendar, with email reminders
+- Follow documents that belong together as a case, such as a whole building order
 - Data as a table and CSV
 - Automations from the marketplace or built by you
 - Your own AI assistants as agents, with your approval

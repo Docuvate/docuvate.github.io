@@ -9,6 +9,7 @@
   <url><loc>https://docuvate.de/docs/ordnen</loc><changefreq>weekly</changefreq></url>
   <url><loc>https://docuvate.de/docs/aufgaben</loc><changefreq>weekly</changefreq></url>
   <url><loc>https://docuvate.de/docs/fristen</loc><changefreq>weekly</changefreq></url>
+  <url><loc>https://docuvate.de/docs/vorgaenge</loc><changefreq>weekly</changefreq></url>
   <url><loc>https://docuvate.de/docs/daten</loc><changefreq>weekly</changefreq></url>
   <url><loc>https://docuvate.de/docs/automationen</loc><changefreq>weekly</changefreq></url>
   <url><loc>https://docuvate.de/docs/konto</loc><changefreq>weekly</changefreq></url>
@@ -35,6 +36,7 @@
   <url><loc>https://docuvate.de/en/docs/organizing</loc><changefreq>weekly</changefreq></url>
   <url><loc>https://docuvate.de/en/docs/tasks</loc><changefreq>weekly</changefreq></url>
   <url><loc>https://docuvate.de/en/docs/deadlines</loc><changefreq>weekly</changefreq></url>
+  <url><loc>https://docuvate.de/en/docs/cases</loc><changefreq>weekly</changefreq></url>
   <url><loc>https://docuvate.de/en/docs/data</loc><changefreq>weekly</changefreq></url>
   <url><loc>https://docuvate.de/en/docs/automations</loc><changefreq>weekly</changefreq></url>
   <url><loc>https://docuvate.de/en/docs/account</loc><changefreq>weekly</changefreq></url>
