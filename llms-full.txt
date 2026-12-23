@@ -290,6 +290,8 @@ A building project brings an offer, a measurement sheet, an acceptance protocol,
 
 Click the bar to see all documents in order.
 
+Four building projects of an invented firm; the app is in German. The roof at Lindenweg is open: its invoices are €1,250 above the offer, and defects have to be fixed by 15 January.
+
 - Next deadline: shown right at the bar, for example “Mängel beseitigen bis 15.01.” (fix defects by), whichever document it comes from.
 - Invoice total: part and final invoices are added up. The offer is listed with its amount but not counted. This way you see whether an order costs more than offered.
 - Many orders: the four with the next deadlines are at the top. The other deadlines are counted per month.
