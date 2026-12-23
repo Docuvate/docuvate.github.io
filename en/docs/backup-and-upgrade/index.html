@@ -3,24 +3,8 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <meta
-      name="description"
-      content="Docuvate: Dokumente ablegen, Felder erkennen, wiederfinden. Self-hosted, Datenhoheit."
-    />
-    <meta property="og:type" content="website" />
-    <meta property="og:site_name" content="Docuvate" />
-    <meta property="og:title" content="Docuvate: Dokumentenverwaltung mit Erkennung" />
-    <meta
-      property="og:description"
-      content="Dokumente ablegen, automatisch erkennen, per Label und Ordner wiederfinden. Self-hosted."
-    />
-    <meta property="og:locale" content="de_DE" />
-    <meta property="og:locale:alternate" content="en_US" />
-    <meta name="twitter:card" content="summary_large_image" />
-    <meta property="og:image" content="/og-image.png" />
-    <meta property="og:image:width" content="1200" />
-    <meta property="og:image:height" content="630" />
-    <meta name="twitter:image" content="/og-image.png" />
+    <!-- Description, social preview and links to the other language: scripts/prerender.mjs -->
+    <link rel="icon" href="/icon-96.png" type="image/png" sizes="96x96" />
     <link
       rel="icon"
       href="/favicon.svg"
@@ -35,17 +19,27 @@
     />
     <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
     <title>Backup and upgrade | Docuvate documentation</title>
-    <script type="module" crossorigin src="/assets/index-Bi27HP4m.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-B_XjTyOM.css">
-  
-  <link rel="canonical" href="https://docuvate.de/en/docs/backup-and-upgrade" />
-  <meta property="og:url" content="https://docuvate.de/en/docs/backup-and-upgrade" />
+    <script type="module" crossorigin src="/assets/index-DFHNqTUV.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-C7r2WoJO.css">
+    <meta name="description" content="Backups, migrations, and controlled upgrades when self-hosting." />
+  <link rel="canonical" href="https://docuvate.de/en/docs/backup-and-upgrade/" />
+  <link rel="alternate" hreflang="de" href="https://docuvate.de/docs/backup-und-upgrade/" />
+  <link rel="alternate" hreflang="en" href="https://docuvate.de/en/docs/backup-and-upgrade/" />
+  <link rel="alternate" hreflang="x-default" href="https://docuvate.de/docs/backup-und-upgrade/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Docuvate" />
+  <meta property="og:locale" content="en_US" />
+  <meta property="og:locale:alternate" content="de_DE" />
+  <meta property="og:url" content="https://docuvate.de/en/docs/backup-and-upgrade/" />
   <meta property="og:title" content="Backup and upgrade | Docuvate documentation" />
   <meta property="og:description" content="Backups, migrations, and controlled upgrades when self-hosting." />
-  <meta property="og:image" content="https://docuvate.de/og-image.png" />
-  <link rel="alternate" hreflang="de" href="https://docuvate.de/docs/backup-und-upgrade" />
-  <link rel="alternate" hreflang="en" href="https://docuvate.de/en/docs/backup-and-upgrade" />
-  <link rel="alternate" hreflang="x-default" href="https://docuvate.de/docs/backup-und-upgrade" />
+  <meta property="og:image" content="https://docuvate.de/og/en/docs/backup-and-upgrade.jpg" />
+  <meta property="og:image:type" content="image/jpeg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Backup and upgrade" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Docuvate","item":"https://docuvate.de/en/"},{"@type":"ListItem","position":2,"name":"Documentation","item":"https://docuvate.de/en/docs/"},{"@type":"ListItem","position":3,"name":"Backup and upgrade","item":"https://docuvate.de/en/docs/backup-and-upgrade/"}]}</script>
 </head>
   <body>
     <div id="root"><div class="site-chrome"><header class="site-header"><div class="site-container site-header-inner"><a class="site-brand" href="/en"><img src="/brand/logo-light.svg" alt="Docuvate" class="site-brand-logo" width="240" height="48" decoding="async" fetchPriority="high"/></a><nav class="site-nav" aria-label="Primary"><a href="/en/docs">Documentation</a><a href="/en/marktplatz">Marketplace</a><a href="/en#editions-heading">Editions</a><a aria-current="page" href="/en/docs/self-hosting">Developers</a><a href="https://github.com/Docuvate/docuvate" target="_blank" rel="noreferrer">GitHub</a></nav><div class="site-header-actions"><button type="button" class="icon-btn icon-btn-touch theme-toggle" aria-label="Toggle color theme"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-moon" aria-hidden="true"><path d="M20.985 12.486a9 9 0 1 1-9.473-9.472c.405-.022.617.46.402.803a6 6 0 0 0 8.268 8.268c.344-.215.825-.004.803.401"></path></svg></button><a class="btn btn-ghost locale-switch" hrefLang="de" href="/docs/backup-und-upgrade">DE</a><a class="btn btn-primary header-cta" href="/en#beta">Join the waitlist</a><div class="mobile-nav"><button type="button" class="icon-btn mobile-nav-toggle icon-btn-touch" aria-expanded="false" aria-controls="mobile-nav-panel" aria-label="Menu"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-menu" aria-hidden="true"><path d="M4 5h16"></path><path d="M4 12h16"></path><path d="M4 19h16"></path></svg></button></div></div></div></header><main class="site-main"><div class="site-container docs-layout"><nav class="docs-areas" aria-label="Documentation"><a href="/en/docs"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-book-open" aria-hidden="true"><path d="M12 7v14"></path><path d="M3 18a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h5a4 4 0 0 1 4 4 4 4 0 0 1 4-4h5a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1h-6a3 3 0 0 0-3 3 3 3 0 0 0-3-3z"></path></svg>Using Docuvate</a><a aria-current="true" href="/en/docs/self-hosting"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-terminal" aria-hidden="true"><path d="M12 19h8"></path><path d="m4 17 6-6-6-6"></path></svg>Self-hosting &amp; developers</a></nav><nav class="docs-sidebar" aria-label="Self-hosting &amp; developers"><div class="docs-sidebar-group"><p class="docs-sidebar-group-title">Self-hosting</p><div class="docs-sidebar-links"><a href="/en/docs/self-hosting">Overview and quickstart</a><a href="/en/docs/configuration">Configuration</a><a href="/en/docs/moving-from-paperless">Moving from Paperless-ngx</a><a aria-current="page" href="/en/docs/backup-and-upgrade">Backup and upgrade</a><a href="/en/docs/models">Models and hardware</a><a href="/en/docs/kubernetes">Kubernetes</a></div></div><div class="docs-sidebar-group"><p class="docs-sidebar-group-title">Developers</p><div class="docs-sidebar-links"><a href="/en/docs/architecture">Architecture</a><a href="/en/docs/api">API reference</a><a href="/en/docs/sdks">SDKs</a><a href="/en/docs/service-api-keys">Access tokens and MCP</a></div></div></nav><div class="docs-main"><details class="docs-mobile-nav"><summary>Pages in this section</summary><nav aria-label="Pages in this section"><div class="docs-sidebar-group"><p class="docs-sidebar-group-title">Self-hosting</p><div class="docs-sidebar-links"><a href="/en/docs/self-hosting">Overview and quickstart</a><a href="/en/docs/configuration">Configuration</a><a href="/en/docs/moving-from-paperless">Moving from Paperless-ngx</a><a aria-current="page" href="/en/docs/backup-and-upgrade">Backup and upgrade</a><a href="/en/docs/models">Models and hardware</a><a href="/en/docs/kubernetes">Kubernetes</a></div></div><div class="docs-sidebar-group"><p class="docs-sidebar-group-title">Developers</p><div class="docs-sidebar-links"><a href="/en/docs/architecture">Architecture</a><a href="/en/docs/api">API reference</a><a href="/en/docs/sdks">SDKs</a><a href="/en/docs/service-api-keys">Access tokens and MCP</a></div></div></nav></details><article class="docs-prose docs-article"><header class="docs-page-header"><p class="docs-page-kicker">Self-hosting</p><h1 class="docs-page-title">Backup and upgrade</h1><p class="docs-page-lead">Docuvate stores data in PostgreSQL and files in MinIO. Always back up both together, before every upgrade and on a schedule.</p></header><section><h2 id="volumes" class="docs-heading docs-heading-h2"><a class="docs-heading-anchor" href="#volumes" aria-label="What to back up"><svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-link2 lucide-link-2" aria-hidden="true"><path d="M9 17H7A5 5 0 0 1 7 7h2"></path><path d="M15 7h2a5 5 0 1 1 0 10h-2"></path><line x1="8" x2="16" y1="12" y2="12"></line></svg></a><span class="docs-heading-text">What to back up</span></h2><ul><li>PostgreSQL volume (<code class="inline-code-chip">pgdata</code>): users, labels, fields, corrections and revisions.</li><li>MinIO volume (<code class="inline-code-chip">miniodata</code>): the original files.</li><li>The <code class="inline-code-chip">.env</code> file: without <code class="inline-code-chip">DOCUVATE_CONNECTOR_SECRETS_KEY</code>, stored credentials can no longer be decrypted. Keep it separate and protected.</li><li>Optional worker ML cache (<code class="inline-code-chip">workermlcache</code>): only holds downloaded models and needs no backup.</li></ul></section><section><h2 id="backup" class="docs-heading docs-heading-h2"><a class="docs-heading-anchor" href="#backup" aria-label="Backup with Docker Compose"><svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-link2 lucide-link-2" aria-hidden="true"><path d="M9 17H7A5 5 0 0 1 7 7h2"></path><path d="M15 7h2a5 5 0 1 1 0 10h-2"></path><line x1="8" x2="16" y1="12" y2="12"></line></svg></a><span class="docs-heading-text">Backup with Docker Compose</span></h2><p>Run the commands in the Docuvate folder. The app is unavailable meanwhile.</p><pre class="docs-step-code"><code>docker compose stop api worker web sftp-ingest
