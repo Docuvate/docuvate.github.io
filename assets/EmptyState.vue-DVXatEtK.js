@@ -1,4 +1,4 @@
-import{i as s}from"./ScalarAsciiArt.vue-Ddq1KnoS.js";import{b as c}from"./ScalarHotkey.vue-DwcwPmff.js";import{d as o,o as n,c as p,a as e,N as a,u as l,af as i}from"./index-4q68Busk.js";const r=`          .:=+++++=================-
+import{i as s}from"./ScalarAsciiArt.vue-C6bSUL6z.js";import{b as c}from"./ScalarHotkey.vue-D1vXmENK.js";import{d as o,o as n,c as p,a as e,N as a,u as l,af as i}from"./index-DTJfRXv2.js";const r=`          .:=+++++=================-
          .--#*                       :.
         .-:-**                        -.
       .:-::-+*                        =:
