@@ -1,0 +1,42 @@
+# Docuvate
+
+> Docuvate stores documents, reads fields such as amounts, dates and contract terms from them, and asks a person when it is not certain. It runs on ordinary CPUs, without external AI services.
+
+Docuvate Cloud (app.docuvate.de) is in a closed beta with a waitlist. The Community Edition can be self-hosted; it is source-available under the Sustainable Use License 1.0, not open source in the OSI sense. The site is available in German (https://docuvate.de/) and English (https://docuvate.de/en).
+
+## Using Docuvate
+
+- [First steps](https://docuvate.de/en/docs/getting-started): From the invitation to your first reviewed values. All you need is a browser and a few documents.
+- [Basic terms](https://docuvate.de/en/docs/concepts): Docuvate turns documents into reviewed data. These are the terms you will meet.
+- [Why Docuvate](https://docuvate.de/en/docs/motivation): Almost every decision in a small business or household depends on documents. Docuvate turns them into data you can check and use.
+- [Import documents](https://docuvate.de/en/docs/importing): Upload files yourself or connect sources from which new documents arrive on their own.
+- [Organize and find](https://docuvate.de/en/docs/organizing): Your archive is under “Dokumente”. Organize as much or as little as you like: search finds documents without folders too.
+- [Work through tasks](https://docuvate.de/en/docs/tasks): You do not have to look at what Docuvate reads with certainty. Everything else becomes a task you answer with one click.
+- [Deadlines and reminders](https://docuvate.de/en/docs/deadlines): Docuvate collects due dates, notice periods and other dates from your documents in one calendar.
+- [Use your data](https://docuvate.de/en/docs/data): Every schema is also a table: one row per document, one column per field.
+- [Automations and agents](https://docuvate.de/en/docs/automations): An automation waits for an event, does something and asks you when it needs a decision.
+- [Account and privacy](https://docuvate.de/en/docs/account): How to protect your sign-in, and what happens to your documents.
+- [Status and outlook](https://docuvate.de/en/docs/outlook): Docuvate is in beta. This page says what you can expect today, what is not right yet and what we are working on.
+
+## Self-hosting and development
+
+- [Self-hosting & developers](https://docuvate.de/en/docs/self-hosting): Run the Community Edition on your own server, connect it over API and MCP or work on the code. These pages assume technical knowledge.
+- [Self-hosting configuration](https://docuvate.de/en/docs/configuration): Docuvate is configured with environment variables in the .env file.
+- [Moving from Paperless-ngx](https://docuvate.de/en/docs/moving-from-paperless): Docuvate brings over your archive from Paperless-ngx (2.x and 3.x) and changes nothing there. You can try both systems side by side.
+- [Backup and upgrade](https://docuvate.de/en/docs/backup-and-upgrade): Docuvate stores data in PostgreSQL and files in MinIO. Always back up both together, before every upgrade and on a schedule.
+- [Models and hardware](https://docuvate.de/en/docs/models): Docuvate uses several small models, each for one task. All of them run on the CPU, and none is a large language model.
+- [Kubernetes](https://docuvate.de/en/docs/kubernetes): For production the repository ships Kustomize bases and Helm charts. The flow matches Compose: migrate job, then API and worker.
+- [Architecture](https://docuvate.de/en/docs/architecture): Docuvate consists of a few clearly separated services. Recognition runs entirely on CPU, and every layer of the data stays traceable.
+- [Access tokens, API and MCP](https://docuvate.de/en/docs/service-api-keys): With a personal access token, AI assistants use MCP and your own programs use the REST API to reach your documents, with your permissions and only in your workspace.
+- [REST API reference](https://docuvate.de/en/docs/api): all endpoints
+- [OpenAPI description](https://docuvate.de/openapi.en.json): the same as JSON
+
+## More
+
+- [Marketplace](https://docuvate.de/en/marktplatz): ready-made schemas, label sets and automations
+- [Trust and security](https://docuvate.de/en/vertrauen): hosting, data protection, known limits
+- [Source code](https://github.com/Docuvate/docuvate)
+
+## Optional
+
+- [All docs in one file](https://docuvate.de/llms-full.txt)

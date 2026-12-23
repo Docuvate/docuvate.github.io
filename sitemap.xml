@@ -2,18 +2,25 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://docuvate.de</loc><changefreq>weekly</changefreq></url>
   <url><loc>https://docuvate.de/docs</loc><changefreq>weekly</changefreq></url>
+  <url><loc>https://docuvate.de/docs/erste-schritte</loc><changefreq>weekly</changefreq></url>
+  <url><loc>https://docuvate.de/docs/konzepte</loc><changefreq>weekly</changefreq></url>
   <url><loc>https://docuvate.de/docs/motivation</loc><changefreq>weekly</changefreq></url>
-  <url><loc>https://docuvate.de/docs/architektur</loc><changefreq>weekly</changefreq></url>
-  <url><loc>https://docuvate.de/docs/service-schluessel</loc><changefreq>weekly</changefreq></url>
+  <url><loc>https://docuvate.de/docs/importieren</loc><changefreq>weekly</changefreq></url>
+  <url><loc>https://docuvate.de/docs/ordnen</loc><changefreq>weekly</changefreq></url>
+  <url><loc>https://docuvate.de/docs/aufgaben</loc><changefreq>weekly</changefreq></url>
+  <url><loc>https://docuvate.de/docs/fristen</loc><changefreq>weekly</changefreq></url>
+  <url><loc>https://docuvate.de/docs/daten</loc><changefreq>weekly</changefreq></url>
+  <url><loc>https://docuvate.de/docs/automationen</loc><changefreq>weekly</changefreq></url>
+  <url><loc>https://docuvate.de/docs/konto</loc><changefreq>weekly</changefreq></url>
+  <url><loc>https://docuvate.de/docs/ausblick</loc><changefreq>weekly</changefreq></url>
+  <url><loc>https://docuvate.de/docs/self-hosting</loc><changefreq>weekly</changefreq></url>
+  <url><loc>https://docuvate.de/docs/konfiguration</loc><changefreq>weekly</changefreq></url>
+  <url><loc>https://docuvate.de/docs/umstieg-von-paperless</loc><changefreq>weekly</changefreq></url>
   <url><loc>https://docuvate.de/docs/backup-und-upgrade</loc><changefreq>weekly</changefreq></url>
   <url><loc>https://docuvate.de/docs/modelle</loc><changefreq>weekly</changefreq></url>
   <url><loc>https://docuvate.de/docs/kubernetes</loc><changefreq>weekly</changefreq></url>
-  <url><loc>https://docuvate.de/docs/vergleiche/methodik</loc><changefreq>weekly</changefreq></url>
-  <url><loc>https://docuvate.de/docs/vergleiche/paperless-ngx</loc><changefreq>weekly</changefreq></url>
-  <url><loc>https://docuvate.de/docs/vergleiche/papra</loc><changefreq>weekly</changefreq></url>
-  <url><loc>https://docuvate.de/docs/vergleiche/docspell</loc><changefreq>weekly</changefreq></url>
-  <url><loc>https://docuvate.de/docs/vergleiche/mayan-edms</loc><changefreq>weekly</changefreq></url>
-  <url><loc>https://docuvate.de/docs/vergleiche/docuware</loc><changefreq>weekly</changefreq></url>
+  <url><loc>https://docuvate.de/docs/architektur</loc><changefreq>weekly</changefreq></url>
+  <url><loc>https://docuvate.de/docs/service-schluessel</loc><changefreq>weekly</changefreq></url>
   <url><loc>https://docuvate.de/docs/api</loc><changefreq>weekly</changefreq></url>
   <url><loc>https://docuvate.de/docs/sdks</loc><changefreq>weekly</changefreq></url>
   <url><loc>https://docuvate.de/impressum</loc><changefreq>weekly</changefreq></url>
@@ -21,18 +28,25 @@
   <url><loc>https://docuvate.de/lizenz</loc><changefreq>weekly</changefreq></url>
   <url><loc>https://docuvate.de/en</loc><changefreq>weekly</changefreq></url>
   <url><loc>https://docuvate.de/en/docs</loc><changefreq>weekly</changefreq></url>
+  <url><loc>https://docuvate.de/en/docs/getting-started</loc><changefreq>weekly</changefreq></url>
+  <url><loc>https://docuvate.de/en/docs/concepts</loc><changefreq>weekly</changefreq></url>
   <url><loc>https://docuvate.de/en/docs/motivation</loc><changefreq>weekly</changefreq></url>
-  <url><loc>https://docuvate.de/en/docs/architecture</loc><changefreq>weekly</changefreq></url>
-  <url><loc>https://docuvate.de/en/docs/service-api-keys</loc><changefreq>weekly</changefreq></url>
+  <url><loc>https://docuvate.de/en/docs/importing</loc><changefreq>weekly</changefreq></url>
+  <url><loc>https://docuvate.de/en/docs/organizing</loc><changefreq>weekly</changefreq></url>
+  <url><loc>https://docuvate.de/en/docs/tasks</loc><changefreq>weekly</changefreq></url>
+  <url><loc>https://docuvate.de/en/docs/deadlines</loc><changefreq>weekly</changefreq></url>
+  <url><loc>https://docuvate.de/en/docs/data</loc><changefreq>weekly</changefreq></url>
+  <url><loc>https://docuvate.de/en/docs/automations</loc><changefreq>weekly</changefreq></url>
+  <url><loc>https://docuvate.de/en/docs/account</loc><changefreq>weekly</changefreq></url>
+  <url><loc>https://docuvate.de/en/docs/outlook</loc><changefreq>weekly</changefreq></url>
+  <url><loc>https://docuvate.de/en/docs/self-hosting</loc><changefreq>weekly</changefreq></url>
+  <url><loc>https://docuvate.de/en/docs/configuration</loc><changefreq>weekly</changefreq></url>
+  <url><loc>https://docuvate.de/en/docs/moving-from-paperless</loc><changefreq>weekly</changefreq></url>
   <url><loc>https://docuvate.de/en/docs/backup-and-upgrade</loc><changefreq>weekly</changefreq></url>
   <url><loc>https://docuvate.de/en/docs/models</loc><changefreq>weekly</changefreq></url>
   <url><loc>https://docuvate.de/en/docs/kubernetes</loc><changefreq>weekly</changefreq></url>
-  <url><loc>https://docuvate.de/en/docs/comparisons/methodology</loc><changefreq>weekly</changefreq></url>
-  <url><loc>https://docuvate.de/en/docs/comparisons/paperless-ngx</loc><changefreq>weekly</changefreq></url>
-  <url><loc>https://docuvate.de/en/docs/comparisons/papra</loc><changefreq>weekly</changefreq></url>
-  <url><loc>https://docuvate.de/en/docs/comparisons/docspell</loc><changefreq>weekly</changefreq></url>
-  <url><loc>https://docuvate.de/en/docs/comparisons/mayan-edms</loc><changefreq>weekly</changefreq></url>
-  <url><loc>https://docuvate.de/en/docs/comparisons/docuware</loc><changefreq>weekly</changefreq></url>
+  <url><loc>https://docuvate.de/en/docs/architecture</loc><changefreq>weekly</changefreq></url>
+  <url><loc>https://docuvate.de/en/docs/service-api-keys</loc><changefreq>weekly</changefreq></url>
   <url><loc>https://docuvate.de/en/docs/api</loc><changefreq>weekly</changefreq></url>
   <url><loc>https://docuvate.de/en/docs/sdks</loc><changefreq>weekly</changefreq></url>
   <url><loc>https://docuvate.de/en/impressum</loc><changefreq>weekly</changefreq></url>
@@ -44,6 +58,20 @@
   <url><loc>https://docuvate.de/en/marktplatz</loc><changefreq>weekly</changefreq></url>
   <url><loc>https://docuvate.de/marktplatz/labels</loc><changefreq>weekly</changefreq></url>
   <url><loc>https://docuvate.de/en/marktplatz/labels</loc><changefreq>weekly</changefreq></url>
+  <url><loc>https://docuvate.de/marktplatz/automationen</loc><changefreq>weekly</changefreq></url>
+  <url><loc>https://docuvate.de/en/marktplatz/automationen</loc><changefreq>weekly</changefreq></url>
+  <url><loc>https://docuvate.de/automationen/notice</loc><changefreq>weekly</changefreq></url>
+  <url><loc>https://docuvate.de/en/automationen/notice</loc><changefreq>weekly</changefreq></url>
+  <url><loc>https://docuvate.de/automationen/due</loc><changefreq>weekly</changefreq></url>
+  <url><loc>https://docuvate.de/en/automationen/due</loc><changefreq>weekly</changefreq></url>
+  <url><loc>https://docuvate.de/automationen/high</loc><changefreq>weekly</changefreq></url>
+  <url><loc>https://docuvate.de/en/automationen/high</loc><changefreq>weekly</changefreq></url>
+  <url><loc>https://docuvate.de/automationen/file</loc><changefreq>weekly</changefreq></url>
+  <url><loc>https://docuvate.de/en/automationen/file</loc><changefreq>weekly</changefreq></url>
+  <url><loc>https://docuvate.de/automationen/publish</loc><changefreq>weekly</changefreq></url>
+  <url><loc>https://docuvate.de/en/automationen/publish</loc><changefreq>weekly</changefreq></url>
+  <url><loc>https://docuvate.de/automationen/handover</loc><changefreq>weekly</changefreq></url>
+  <url><loc>https://docuvate.de/en/automationen/handover</loc><changefreq>weekly</changefreq></url>
   <url><loc>https://docuvate.de/schemas</loc><changefreq>weekly</changefreq></url>
   <url><loc>https://docuvate.de/en/schemas</loc><changefreq>weekly</changefreq></url>
   <url><loc>https://docuvate.de/schemas/eingangsrechnung</loc><changefreq>weekly</changefreq></url>
@@ -88,6 +116,38 @@
   <url><loc>https://docuvate.de/en/schemas/kaufbeleg</loc><changefreq>weekly</changefreq></url>
   <url><loc>https://docuvate.de/schemas/kfz_dokument</loc><changefreq>weekly</changefreq></url>
   <url><loc>https://docuvate.de/en/schemas/kfz_dokument</loc><changefreq>weekly</changefreq></url>
+  <url><loc>https://docuvate.de/schemas/businessplan</loc><changefreq>weekly</changefreq></url>
+  <url><loc>https://docuvate.de/en/schemas/businessplan</loc><changefreq>weekly</changefreq></url>
+  <url><loc>https://docuvate.de/schemas/geschaeftsmodell</loc><changefreq>weekly</changefreq></url>
+  <url><loc>https://docuvate.de/en/schemas/geschaeftsmodell</loc><changefreq>weekly</changefreq></url>
+  <url><loc>https://docuvate.de/schemas/produktblatt</loc><changefreq>weekly</changefreq></url>
+  <url><loc>https://docuvate.de/en/schemas/produktblatt</loc><changefreq>weekly</changefreq></url>
+  <url><loc>https://docuvate.de/schemas/beteiligung</loc><changefreq>weekly</changefreq></url>
+  <url><loc>https://docuvate.de/en/schemas/beteiligung</loc><changefreq>weekly</changefreq></url>
+  <url><loc>https://docuvate.de/schemas/foerderbescheid</loc><changefreq>weekly</changefreq></url>
+  <url><loc>https://docuvate.de/en/schemas/foerderbescheid</loc><changefreq>weekly</changefreq></url>
+  <url><loc>https://docuvate.de/schemas/handelsregister</loc><changefreq>weekly</changefreq></url>
+  <url><loc>https://docuvate.de/en/schemas/handelsregister</loc><changefreq>weekly</changefreq></url>
+  <url><loc>https://docuvate.de/schemas/nda</loc><changefreq>weekly</changefreq></url>
+  <url><loc>https://docuvate.de/en/schemas/nda</loc><changefreq>weekly</changefreq></url>
+  <url><loc>https://docuvate.de/schemas/lebenslauf</loc><changefreq>weekly</changefreq></url>
+  <url><loc>https://docuvate.de/en/schemas/lebenslauf</loc><changefreq>weekly</changefreq></url>
+  <url><loc>https://docuvate.de/schemas/bewerbung</loc><changefreq>weekly</changefreq></url>
+  <url><loc>https://docuvate.de/en/schemas/bewerbung</loc><changefreq>weekly</changefreq></url>
+  <url><loc>https://docuvate.de/schemas/arbeitszeugnis</loc><changefreq>weekly</changefreq></url>
+  <url><loc>https://docuvate.de/en/schemas/arbeitszeugnis</loc><changefreq>weekly</changefreq></url>
+  <url><loc>https://docuvate.de/schemas/stellenanzeige</loc><changefreq>weekly</changefreq></url>
+  <url><loc>https://docuvate.de/en/schemas/stellenanzeige</loc><changefreq>weekly</changefreq></url>
+  <url><loc>https://docuvate.de/schemas/zertifikat</loc><changefreq>weekly</changefreq></url>
+  <url><loc>https://docuvate.de/en/schemas/zertifikat</loc><changefreq>weekly</changefreq></url>
+  <url><loc>https://docuvate.de/schemas/angebot</loc><changefreq>weekly</changefreq></url>
+  <url><loc>https://docuvate.de/en/schemas/angebot</loc><changefreq>weekly</changefreq></url>
+  <url><loc>https://docuvate.de/schemas/aufmass</loc><changefreq>weekly</changefreq></url>
+  <url><loc>https://docuvate.de/en/schemas/aufmass</loc><changefreq>weekly</changefreq></url>
+  <url><loc>https://docuvate.de/schemas/abnahmeprotokoll</loc><changefreq>weekly</changefreq></url>
+  <url><loc>https://docuvate.de/en/schemas/abnahmeprotokoll</loc><changefreq>weekly</changefreq></url>
+  <url><loc>https://docuvate.de/schemas/maengelanzeige</loc><changefreq>weekly</changefreq></url>
+  <url><loc>https://docuvate.de/en/schemas/maengelanzeige</loc><changefreq>weekly</changefreq></url>
   <url><loc>https://docuvate.de/labels/steuer</loc><changefreq>weekly</changefreq></url>
   <url><loc>https://docuvate.de/en/labels/steuer</loc><changefreq>weekly</changefreq></url>
   <url><loc>https://docuvate.de/labels/haushalt</loc><changefreq>weekly</changefreq></url>
@@ -106,4 +166,10 @@
   <url><loc>https://docuvate.de/en/labels/fahrzeug</loc><changefreq>weekly</changefreq></url>
   <url><loc>https://docuvate.de/labels/vertraege</loc><changefreq>weekly</changefreq></url>
   <url><loc>https://docuvate.de/en/labels/vertraege</loc><changefreq>weekly</changefreq></url>
+  <url><loc>https://docuvate.de/labels/startup</loc><changefreq>weekly</changefreq></url>
+  <url><loc>https://docuvate.de/en/labels/startup</loc><changefreq>weekly</changefreq></url>
+  <url><loc>https://docuvate.de/labels/bewerbung</loc><changefreq>weekly</changefreq></url>
+  <url><loc>https://docuvate.de/en/labels/bewerbung</loc><changefreq>weekly</changefreq></url>
+  <url><loc>https://docuvate.de/labels/bau</loc><changefreq>weekly</changefreq></url>
+  <url><loc>https://docuvate.de/en/labels/bau</loc><changefreq>weekly</changefreq></url>
 </urlset>

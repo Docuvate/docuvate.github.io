@@ -1,0 +1,818 @@
+# Docuvate
+
+> Docuvate stores documents, reads fields such as amounts, dates and contract terms from them, and asks a person when it is not certain. It runs on ordinary CPUs, without external AI services.
+
+Docuvate Cloud (app.docuvate.de) is in a closed beta with a waitlist. The Community Edition can be self-hosted; it is source-available under the Sustainable Use License 1.0, not open source in the OSI sense. The site is available in German (https://docuvate.de/) and English (https://docuvate.de/en).
+
+---
+
+Source: https://docuvate.de/en/docs/getting-started
+
+Getting started
+
+## First steps
+
+From the invitation to your first reviewed values. All you need is a browser and a few documents.
+
+### Get access
+
+Docuvate Cloud is in closed beta. Join the waitlist. When a place is free, you get an invitation by email.
+
+The link in the invitation opens the account setup. Choose a password and sign in at app.docuvate.de.
+
+### Start in four steps
+
+The app is in German for now, so these pages use the German names you see on screen.
+
+- 1
+
+Set up your archive
+
+On the first start, Docuvate asks “Wessen Dokumente sind das?” (whose documents are these). Choose what fits, and Docuvate creates schemas, folders and labels for you. To pick them yourself, use the marketplace.
+
+- 2
+
+Import documents
+
+Click Importieren and drop your files. Five to ten typical documents are enough to begin with.
+
+- 3
+
+Work through the tasks
+
+What Docuvate is not sure of appears under Aufgaben (tasks). There are more questions at the start. Every answer gives Docuvate one more example.
+
+- 4
+
+See the overview
+
+The Übersicht (overview) then shows payments and contract terms on a timeline.
+
+### Where to find what
+
+The menu is on the left. At the top is what you need every day. Below it, you set up what should run on its own.
+
+- Übersicht (overview): timeline, open tasks and the next dates.
+- Dokumente (documents): your archive as a list, folders, data or calendar.
+- Aufgaben (tasks): everything you need to decide.
+- Automationen and Agenten: work Docuvate does for you.
+- Struktur (structure): schemas, labels, connectors and the marketplace.
+
+The mascot at the bottom right explains every page and starts a tour. Ctrl K searches from anywhere, Cmd K on a Mac.
+
+---
+
+Source: https://docuvate.de/en/docs/concepts
+
+Getting started
+
+## Basic terms
+
+Docuvate turns documents into reviewed data. These are the terms you will meet.
+
+### Document
+
+A file you import: a PDF, photo, scan, Office file or email. Docuvate reads its text so that you can search for it. The original stays unchanged.
+
+### Schema and fields
+
+A schema describes which details a kind of document contains. The invoice schema, for example, has fields for the invoice number, amount and due date. Docuvate looks for exactly these details.
+
+Ready-made schemas are in the marketplace. To create your own, start empty or let Docuvate suggest fields from sample documents.
+
+### Label
+
+A label is a tag such as “invoice” or “insurance”. A document can have several. Labels can also decide which schema applies: everything labeled “invoice” is then read as an invoice.
+
+Describe in a few words what a label stands for. This helps Docuvate suggest it where it fits.
+
+### Folder
+
+Folders are your filing, as on your computer. They do not affect how values are read.
+
+### Suggested, confirmed, published
+
+Every value has a state, so you can see what you can rely on.
+
+- Suggested: Docuvate has read the value. Uncertain suggestions become tasks.
+- Confirmed: you have checked or corrected the value. If Docuvate reads the document again, your value stays.
+- Published: you have fixed the state of a document. This version no longer changes. Later changes make a new one.
+
+### Certain or uncertain
+
+For every value, Docuvate estimates how sure it is. If that is not enough, it becomes a task. Docuvate also asks when a required detail is missing. It does not simply guess.
+
+### Connector
+
+A connection to a mailbox, storage or scanner from which new documents arrive on their own. More under importing documents.
+
+---
+
+Source: https://docuvate.de/en/docs/motivation
+
+Getting started
+
+## Why Docuvate
+
+Almost every decision in a small business or household depends on documents. Docuvate turns them into data you can check and use.
+
+### The problem
+
+Invoices, contracts, statements and notices arrive as PDFs, scans or mail attachments. The information is there but not usable: anyone who wants to know which contracts renew next month or what goes out this quarter types it up or searches.
+
+An archive helps you find things again. It does not tell you which amount is due when.
+
+### Our principles
+
+- Evidence, not claims: every value should point to its place in the original. How far we are is under status and outlook.
+- You have the last word: what you correct takes precedence. Docuvate shows you uncertain values instead of simply accepting them.
+- Honest uncertainty: better to report a gap than to guess wrong.
+- Your documents stay here: Docuvate Cloud reads them on servers in Germany. Content does not go to outside AI services.
+- No lock-in: you download your data as CSV. You can also run Docuvate yourself.
+
+### Where it is going
+
+We measure ourselves by how many documents per minute of your time become reliable data. The deadline calendar already exists. More applications are to follow, such as a cash-flow forecast or a utility-cost check.
+
+---
+
+Source: https://docuvate.de/en/docs/importing
+
+Using Docuvate
+
+## Import documents
+
+Upload files yourself or connect sources from which new documents arrive on their own.
+
+### Upload files
+
+Click Importieren, drop your files and choose a folder if you like. Docuvate reads them in the background while you carry on.
+
+- PDF and images: PDF, JPEG, PNG, TIFF, WebP, GIF
+- Office: Word, Excel, PowerPoint and OpenDocument
+- Text and email: TXT, Markdown, CSV, RTF, HTML, EML and MSG
+- A file can be up to 25 MB.
+
+Docuvate cannot read password-protected PDFs. Save them without protection first.
+
+### Connect sources
+
+You create connections under Struktur → Konnektoren.
+
+- Gmail: with your Gmail address and an app password, which you create in your Google account.
+- Other mailboxes: over IMAP, for example iCloud, GMX or your provider. With two-factor sign-in you usually need an app password.
+- Microsoft Outlook: by signing in with Microsoft.
+- Scanners and storage: over SFTP or S3-compatible storage. Whoever looks after your network has the credentials.
+- Paperless-ngx: brings over an existing archive. Read the moving guide first; it is a little more technical.
+
+From mailboxes, Docuvate only fetches attachments of new mail from the day you connect. It changes nothing in your mailbox. If a source says “Noch nicht eingerichtet” (not set up yet), write to hello@docuvate.de.
+
+### If a document fails
+
+Files that cannot be read appear under Aufgaben (tasks). Choose Noch einmal versuchen (try again). If it still fails, check whether the file is protected or damaged.
+
+---
+
+Source: https://docuvate.de/en/docs/organizing
+
+Using Docuvate
+
+## Organize and find
+
+Your archive is under “Dokumente”. Organize as much or as little as you like: search finds documents without folders too.
+
+### Search
+
+Ctrl K searches text, values and labels. Docuvate also finds documents that match in meaning.
+
+### Folders and labels
+
+Tick documents in the list to move or label them together. In the folder view, simply drag documents into a folder. Ready-made label sets are in the marketplace.
+
+If Docuvate does not know what kind of document it has, it asks under Aufgaben (tasks). It learns from your answers.
+
+### Duplicates
+
+If Docuvate finds identical or nearly identical documents, it asks under Aufgaben: “Ist das dasselbe Dokument?” (is this the same document). If you keep only the newest, older copies are archived. Nothing is deleted.
+
+### Delete
+
+Docuvate asks before it deletes anything. There is no trash. After deleting, you have only a few seconds for Rückgängig (undo); then the document is gone for good.
+
+---
+
+Source: https://docuvate.de/en/docs/tasks
+
+Using Docuvate
+
+## Work through tasks
+
+You do not have to look at what Docuvate reads with certainty. Everything else becomes a task you answer with one click.
+
+### What Docuvate asks
+
+- Is this value correct? Docuvate found something but is not sure.
+- Where is this detail? The schema asks for it, and Docuvate did not find it.
+- What kind of document is this? Docuvate did not recognize a suitable schema.
+- Is this the same document? The content matches one you already have.
+- Questions from your automations and results from agents appear here too.
+
+### Answer
+
+The document is right next to the question. The keyboard is the fastest way:
+
+- Enter: yes, correct
+- E: change
+- N: the document does not contain it
+- S: skip
+- Arrow keys: previous or next task
+
+Compare amounts and deadlines with the original, even when Docuvate is sure. The errors we know of are under status and outlook.
+
+### What happens to your corrections
+
+Confirmed and corrected values stay, even if Docuvate reads a document again. Docuvate uses them as examples for similar documents in your workspace.
+
+The only exception is a repeated sync with Paperless-ngx.
+
+### Publish
+
+Veröffentlichen (publish) keeps a version of a document, for example for your taxes. Later corrections do not change it. Published does not mean public: the data stays in your workspace.
+
+---
+
+Source: https://docuvate.de/en/docs/deadlines
+
+Using Docuvate
+
+## Deadlines and reminders
+
+Docuvate collects due dates, notice periods and other dates from your documents in one calendar.
+
+### Which dates appear
+
+The calendar (Kalender) is a view under Dokumente. It shows date fields that have a role in the schema, such as “Fälligkeit” (due) or “Kündbar bis” (cancel by). Ready-made schemas from the marketplace come with these roles.
+
+Unconfirmed dates are shown too, marked “unsicher” (uncertain).
+
+Do not rely on Docuvate alone for important deadlines. Check the date in the original and confirm it.
+
+### Get reminders by email
+
+Turn on Per E-Mail erinnern in the calendar. How early they arrive depends on the role:
+
+- Appointment: 1 day before
+- Due date and deadline: 3 days before
+- Cancel by and valid until: 14 days before
+- End of term: 30 days before
+
+### See them in your own calendar
+
+In the calendar, open Weitere Aktionen → Im eigenen Kalender abonnieren. This creates a private link for Google Calendar, Outlook or Apple Calendar. It is shown only once.
+
+Anyone with the link sees titles, dates and amounts, but no files. You can revoke it at any time.
+
+---
+
+Source: https://docuvate.de/en/docs/data
+
+Using Docuvate
+
+## Use your data
+
+Every schema is also a table: one row per document, one column per field.
+
+### Values as a table
+
+The table is a view under Dokumente → Daten. Choose a schema and then the state:
+
+- Aktuell (current): everything there is now, including unconfirmed values. Nur bestätigte hides those.
+- Veröffentlicht (published): fixed states that no longer change. Use these for reports and for passing data on.
+- Docuvate only adds up amounts within one currency.
+
+### Download as CSV
+
+Export downloads the table as CSV, for example for Excel or your accountant.
+
+### AI assistants and your own programs
+
+You connect AI assistants as agents. For your own programs, there are access tokens under Einstellungen → API und KI-Assistenten. This is more technical and described under access tokens and MCP.
+
+What an assistant reads is also processed by its provider. Give each one only the rights it needs, and remove those you no longer use.
+
+---
+
+Source: https://docuvate.de/en/docs/automations
+
+Using Docuvate
+
+## Automations and agents
+
+An automation waits for an event, does something and asks you when it needs a decision.
+
+### Adopt a ready-made automation
+
+The marketplace has ready-made automations, for example for notice periods or high amounts.
+
+- 1
+
+Pick one
+
+Open Struktur → Marktplatz → Automationen and choose Übernehmen (adopt).
+
+- 2
+
+Set the values
+
+Decide, for example, from which amount Docuvate should ask you.
+
+- 3
+
+Turn it on
+
+From then on it applies to new documents. Auf vorhandene Dokumente anwenden catches up on older ones.
+
+### Build your own
+
+Under Automationen → Neue Automation, you decide when it starts and what happens then. A change to the steps is a draft first and only applies once you accept it.
+
+- When: a document has been read, all values are settled or a date comes near.
+- Then: file it, add a label, send an email, hand it to a connector or give an agent an order.
+- Question: Docuvate creates a task with your own answers.
+
+### Connect agents
+
+An agent is a program of your own, such as an AI assistant on your computer. It collects orders from Docuvate. Under Agenten → Agent verbinden, you decide what it may see and do:
+
+- Nur lesen (read only): searches and answers questions.
+- Vorschlagen (suggest): results wait under “Aufgaben” until you accept them.
+- Selbst ablegen (file on its own): may also move documents and add labels.
+- You can limit access to one folder or one label.
+
+Confirming values, deleting and publishing stays with you. The setup needs some technical knowledge and is described under access tokens and MCP.
+
+---
+
+Source: https://docuvate.de/en/docs/account
+
+Docuvate Cloud
+
+## Account and privacy
+
+How to protect your sign-in, and what happens to your documents.
+
+### Protect your sign-in
+
+You find all of this under Einstellungen → Konto und Sicherheit.
+
+- Two-factor sign-in: Docuvate also asks for a code from your authenticator app. Keep the recovery codes you see during setup in a safe place.
+- Passkey: sign in without a password, for example with your fingerprint.
+- Forgotten password: the sign-in page sends you a link by email. It is valid for one hour.
+
+### Where your documents are
+
+- On servers in Germany. Docuvate also reads them there.
+- Content does not go to outside AI services, unless you connect an assistant yourself.
+- Your workspace is separated from all others.
+- Database and files are backed up every night; backups are kept for 14 days.
+
+More on this, including what is still missing, is under trust and in the privacy policy.
+
+### Help, contract and leaving
+
+Write to hello@docuvate.de if you need help, need a data processing agreement or want your account deleted. You cannot delete an account in the app yet.
+
+---
+
+Source: https://docuvate.de/en/docs/outlook
+
+Docuvate Cloud
+
+## Status and outlook
+
+Docuvate is in beta. This page says what you can expect today, what is not right yet and what we are working on.
+
+### What works today
+
+- Import, search, file and label documents
+- Read details according to your own schema and get unclear ones as tasks
+- Deadlines as a calendar, with email reminders
+- Data as a table and CSV
+- Automations from the marketplace or built by you
+- Your own AI assistants as agents, with your approval
+
+### Known limits
+
+As of 22 December 2026.
+
+- Amounts: without a thousands separator the first digit can be lost, for example 644,76 instead of 1644,76. Check amounts before you confirm them.
+- Place in the original: Docuvate marks a value in the document. If the same value appears more than once, the mark can be in the wrong place.
+- E-invoices: the data embedded in ZUGFeRD and Factur-X files is not read yet, only the visible page.
+- More questions at the start: Docuvate needs some confirmed examples before it suggests labels and reads values with certainty.
+- Downloading originals: the app has no button for this yet. You get your data as CSV. If you need your files, write to us.
+
+### What we are working on
+
+Without dates, because the order may change.
+
+- Agents by Docuvate: today you connect your own. In future, Docuvate itself is to prepare tasks, such as a cancellation letter. Anything that leaves Docuvate always needs your approval.
+- The place in the original for every value: page and position are stored so that the mark is always right.
+
+Is something missing or wrong here? Write to hello@docuvate.de.
+
+---
+
+Source: https://docuvate.de/en/docs/self-hosting
+
+Self-hosting
+
+## Self-hosting & developers
+
+Run the Community Edition on your own server, connect it over API and MCP or work on the code. These pages assume technical knowledge.
+
+### Quickstart with Docker Compose
+
+You need Docker with Compose and a machine with at least 6 GB of memory.
+
+- 1
+
+Get the repository
+
+Clone the repository.
+
+```
+git clone https://github.com/Docuvate/docuvate.git
+cd docuvate
+```
+
+- 2
+
+Start
+
+The script checks Docker and memory, creates .env with random secrets, pulls the images and waits until everything runs. The first time takes a few minutes.
+
+```
+bash scripts/quickstart.sh
+```
+
+- 3
+
+Sign in
+
+Open http://localhost:5173 and register. You can create the first account yourself, all others need an invitation. If something is stuck, run the diagnosis:
+
+```
+bash scripts/doctor.sh
+```
+
+- 4
+
+First document
+
+Adopt a schema from the marketplace and upload a document. First steps shows what comes next.
+
+### Topics
+
+- Self-hostingConfiguration
+- Self-hostingMoving from Paperless-ngx
+- Self-hostingBackup and upgrade
+- Self-hostingModels and hardware
+- Self-hostingKubernetes
+- DevelopersArchitecture
+- DevelopersAPI reference
+- DevelopersSDKs
+- DevelopersAccess tokens and MCP
+
+### What applies to the Community Edition
+
+- It runs without a GPU and without an external AI service.
+- You are responsible for operations, updates and backups.
+- How to use the app is described under Using Docuvate. What it says about hosting and backups only applies to Docuvate Cloud.
+
+---
+
+Source: https://docuvate.de/en/docs/configuration
+
+Self-hosting
+
+## Self-hosting configuration
+
+Docuvate is configured with environment variables in the .env file.
+
+### Secrets
+
+The most important variables from .env.example. scripts/quickstart.sh creates the three secrets BETTER_AUTH_SECRET, DOCUVATE_CONNECTOR_SECRETS_KEY and WORKER_SECRET. If you set them by hand, use at least 32 random characters each; the API does not start with the example values.
+
+### Database and cache
+
+| Variable | Description |
+| DATABASE_URL | PostgreSQL connection for API and migrations. |
+| VALKEY_URL | Valkey (Redis-compatible) for queues and cache. |
+
+### Object storage
+
+| Variable | Description |
+| MINIO_ENDPOINT | Hostname of the S3-compatible endpoint. |
+| MINIO_PORT | Port of the storage service. |
+| MINIO_ACCESS_KEY | Access key for buckets. |
+| MINIO_SECRET_KEY | Secret key for buckets. |
+| MINIO_BUCKET | Bucket name for document files (for example documents). |
+
+### Auth and web
+
+| Variable | Description |
+| BETTER_AUTH_SECRET | Secret for sign-in sessions (required). |
+| BETTER_AUTH_URL | Public API URL for auth callbacks. |
+| WEB_ORIGIN | Allowed browser origin for CORS and cookies. |
+| VITE_API_URL | API base for the web app dev build. |
+
+### Extraction
+
+| Variable | Description |
+| WORKER_URL | Internal URL of the extraction service. |
+| WORKER_SECRET | Shared secret between the API and recognition (required). |
+
+### Service API and connections
+
+| Variable | Description |
+| DOCUVATE_SERVICE_API_KEYS | JSON array with keyId, secret, tenantUserId, claims. |
+| DOCUVATE_CONNECTOR_SECRETS_KEY | Key for stored credentials (required). Keep it safe. |
+| DOCUVATE_GMAIL_OAUTH_CLIENT_ID | Optional for Gmail connection. |
+| DOCUVATE_OUTLOOK_OAUTH_CLIENT_ID | Optional for Outlook connection. |
+
+---
+
+Source: https://docuvate.de/en/docs/moving-from-paperless
+
+Self-hosting
+
+## Moving from Paperless-ngx
+
+Docuvate brings over your archive from Paperless-ngx (2.x and 3.x) and changes nothing there. You can try both systems side by side.
+
+### How to go about it
+
+- 1
+
+Connect
+
+Under Struktur → Konnektoren, choose Paperless-ngx and enter the address and an API token. A user name and password work too.
+
+- 2
+
+Look at the preview
+
+Import-Vorschau counts what would be brought over and saves nothing yet.
+
+- 3
+
+Choose the text recognition
+
+By default the text from Paperless-ngx is kept. That is faster but has no positions on the page. If you want to read fields with a schema, choose to run recognition again in Docuvate.
+
+- 4
+
+Start the import
+
+Documents that failed are listed afterwards and can be imported again.
+
+### What is brought over
+
+- The original file, and the archived PDF if you want it.
+- Tags and document types become labels. Tag colors are kept.
+- Correspondents become senders.
+- Storage paths become folders.
+- Custom fields, archive number (ASN), notes and date are kept.
+
+### What is still missing
+
+- Nested tags arrive without their hierarchy.
+- Custom fields of type “long text” are left out without a message.
+- Links between documents are kept as text only.
+- Users, permissions and workflows are not brought over.
+
+### Syncing again
+
+Later runs only fetch what has changed in Paperless-ngx.
+
+If a document changes in Paperless-ngx, the next run overwrites its title, labels, folder, notes and field values in Docuvate, including confirmed ones. Once you have moved and work in Docuvate, do not import again.
+
+### Before you switch off Paperless-ngx
+
+- Compare the number of documents in both systems and open a few samples.
+- Set up a backup for Docuvate.
+- Keep Paperless-ngx and its backup until you are sure.
+
+---
+
+Source: https://docuvate.de/en/docs/backup-and-upgrade
+
+Self-hosting
+
+## Backup and upgrade
+
+Docuvate stores data in PostgreSQL and files in MinIO. Always back up both together, before every upgrade and on a schedule.
+
+### What to back up
+
+- PostgreSQL volume (pgdata): users, labels, fields, corrections and revisions.
+- MinIO volume (miniodata): the original files.
+- The .env file: without DOCUVATE_CONNECTOR_SECRETS_KEY, stored credentials can no longer be decrypted. Keep it separate and protected.
+- Optional worker ML cache (workermlcache): only holds downloaded models and needs no backup.
+
+### Backup with Docker Compose
+
+Run the commands in the Docuvate folder. The app is unavailable meanwhile.
+
+```
+docker compose stop api worker web sftp-ingest
+docker compose exec -T postgres pg_dump -Fc -U docuvate docuvate > docuvate.dump
+docker compose stop minio
+docker run --rm -v docuvate_miniodata:/data:ro -v "$PWD":/backup alpine tar czf /backup/documents.tgz -C /data .
+docker compose up -d
+```
+
+Never run docker compose down -v: it deletes all documents and the database. Test a restore before you rely on a backup.
+
+### Migrations
+
+Schema changes are TypeORM migrations with up and down in apps/api. The API does not auto-run migrations (migrationsRun: false).
+
+In Docker Compose the one-shot migrate service upgrades before API and worker. Locally: pnpm db:migrate with DATABASE_URL set.
+
+### Upgrade flow
+
+Read the release notes and make a backup first. Then pull the new images and restart. doctor.sh checks that everything is running.
+
+db-storage-guard stops startup when Postgres is empty but the MinIO bucket still has files. Override only with DOCUVATE_FRESH_STACK=1 when intentional.
+
+```
+docker compose pull api web worker migrate
+docker compose up -d
+bash scripts/doctor.sh
+```
+
+---
+
+Source: https://docuvate.de/en/docs/models
+
+Self-hosting
+
+## Models and hardware
+
+Docuvate uses several small models, each for one task. All of them run on the CPU, and none is a large language model.
+
+### Which models run
+
+- Text in PDFs: read directly, without a model.
+- Scans and photos: PP-OCRv5 mobile for Latin script, about 8 MB, Apache-2.0.
+- Search, labels and duplicates: multilingual-e5-small as an int8 model in ONNX Runtime, about 118 MB, MIT.
+- Fields from your schema: a small model of our own that compares possible values in the document and picks the matching one.
+
+### How fields are read
+
+Docuvate first finds every place with the right form, such as every date. The model compares them with the name, meaning and examples of your field and with values you have already confirmed. If no place is certain enough, it takes no value. What remains is a simple search for the field name, and you review what it finds.
+
+Confirmed examples help a lot: in an internal test with 120 generated invoices and 7 fields, 44% of values were right without examples and 90% with three confirmed documents per layout. Results on real documents may differ.
+
+### Prism (experiment)
+
+Prism is a possible successor for reading fields. Prism does not invent text either: it only picks places that exist in the document, each with page and position, and it can leave a field open.
+
+- Not released yet: the bundled model prism-synthetic-1 was trained on generated pages only. We do not know yet whether it is better on real documents.
+- No silent change: Docuvate cannot be switched to a model that has not been released.
+- Trying it out: administrators find Prism under Administration → ML-Pipeline. The current model keeps working, and Prism adds suggestions to new documents. Only what a person accepts is saved.
+
+### Which hardware is enough
+
+For the Community Edition with Docker Compose we recommend 2 to 4 cores and at least 6 GB of memory. A GPU is not needed.
+
+- Recognition uses about 0.9 to 1.2 GB while running, the other services 1.5 to 2.5 GB.
+- After a change of the search model, existing documents are processed again in the background. With large archives this can take hours.
+
+### Other text recognition
+
+Self-hosters can use PaddleOCR (PP-OCRv4), Tesseract or Docling instead of the default. Tesseract and Docling have to be installed separately. All models with version and license are in THIRD_PARTY_MODELS.md.
+
+---
+
+Source: https://docuvate.de/en/docs/kubernetes
+
+Self-hosting
+
+## Kubernetes
+
+For production the repository ships Kustomize bases and Helm charts. The flow matches Compose: migrate job, then API and worker.
+
+### Manifests
+
+- Kustomize under deploy/kustomize/ (dev/prod overlays).
+- Helm chart under deploy/helm/docuvate/.
+- Validation: tools/k8s-manifest-validate.sh (local and CI).
+
+### Migrations in the cluster
+
+Helm uses a post-install,pre-upgrade migrate job; Kustomize includes deploy/kustomize/base/jobs/db-migrate.yaml.
+
+Same command as Compose: node dist/shared/infrastructure/database/run-migrate.js.
+
+### GitOps and examples
+
+Examples for secrets, ingress, and storage classes: deploy/gitops/examples/ and docs/deploy/kubernetes.md.
+
+---
+
+Source: https://docuvate.de/en/docs/architecture
+
+Developers
+
+## Architecture
+
+Docuvate consists of a few clearly separated services. Recognition runs entirely on CPU, and every layer of the data stays traceable.
+
+### Services at a glance
+
+Every way into the system goes through the API. It checks sign-in and permissions, separates tenants and schedules analysis. The worker does the recognition; the API calls it over HTTP.
+
+Inputs on top, the API in the middle, storage and worker below. The API fetches from connectors itself; scanners deliver through the SFTP gateway.
+
+- API (NestJS): REST interface, MCP server for AI assistants, sign-in with Better Auth, connectors and schedules.
+- Worker (Python, FastAPI): OCR, layout, tables, embeddings and field suggestions, on CPU only.
+- PostgreSQL: documents, fields, revisions and vectors. Row level security separates workspaces in the database too.
+- S3-compatible storage: the original files, unchanged.
+- Valkey: queue for analysis jobs. Jobs are first written to an outbox table in PostgreSQL, so none is lost when Valkey or the worker restarts.
+- SFTP gateway (Go): accepts files from network scanners and fetches files from external SFTP servers.
+
+### From document to fields
+
+Every document runs through a fixed chain once. The text is embedded only once; labels, duplicates and search then read the stored vectors.
+
+The analysis chain in the worker. Anything below the calibrated confidence threshold goes to review instead of straight into the data.
+
+- OCR and rotation: words with position; rotated pages are detected. For PDFs with text, the embedded text is used.
+- Sections and tables: LUNA structures the text, TACO detects tables with rows and cells, borderless ones too.
+- Embedding: multilingual-e5-small as an int8 model in ONNX Runtime, about 118 MB, no GPU.
+- Labels: a few examples are enough; probabilities are calibrated so that "certain" means certain.
+- Fields: suggestions according to the document schema. The app marks the place in the original, with some limits.
+
+### Data in layers
+
+Docuvate separates what was recognized from what a person decided. That is why recognition can run again at any time without losing corrections. The sync with Paperless-ngx is the exception.
+
+Authority increases from left to right. Corrections override observations, never the other way round.
+
+- Original: the file as it arrived.
+- Observations: automatic suggestions with confidence.
+- Corrections: changes made by people. Intentionally empty values are kept too.
+- Confirmed values and revisions: published revisions are immutable and versioned. Data views, the API and MCP return either the current or the published state. For reports and integrations we recommend the published one.
+
+### Operations
+
+To get started, Docker Compose on a server with 2 to 4 cores and at least 6 GB of memory is enough; Kubernetes has its own guide. OpenTelemetry is prepared and off by default.
+
+---
+
+Source: https://docuvate.de/en/docs/service-api-keys
+
+Developers
+
+## Access tokens, API and MCP
+
+With a personal access token, AI assistants use MCP and your own programs use the REST API to reach your documents, with your permissions and only in your workspace.
+
+### Create a token
+
+You create tokens yourself in the app, under Settings → API and AI assistants. A token starts with dvt_ and is shown only once.
+
+- Read only: search, fetch documents and data. Cannot change anything.
+- Read and write: additionally upload, assign labels and confirm or correct field values. Deleting is not possible.
+- Validity: 30 days, 90 days, one year or unlimited. You can revoke a token at any time in the same place.
+
+### AI assistants over MCP
+
+The MCP address is https://<your-host>/api/v1/mcp, in the cloud https://app.docuvate.de/api/v1/mcp. Send the token as Authorization: Bearer dvt_…. After you create a token, the app shows a ready command for Claude Code and a JSON configuration for other MCP clients.
+
+- Read: search_documents, list_documents, get_document, list_labels, list_schemas, get_schema_data.
+- Write (only with write access): add_label, remove_label, confirm_field, upload_document, move_document.
+- get_schema_data with published returns the published state. current also contains unconfirmed values.
+- The API and MCP do not return the place of a value (page and position) yet.
+
+confirm_field currently stores a value as if a person had confirmed it. Give assistants read access only. In future, tokens will only be able to suggest values; scripts that use confirm_field will then need to change.
+
+### Agents
+
+Under Agenten → Agent verbinden, an agent gets its own key, which only works for MCP. It asks for orders with list_orders and delivers with submit_result. Docuvate never calls the agent itself.
+
+You set rights and access per agent, see automations and agents. It cannot confirm values, publish or delete.
+
+### REST API and SDKs
+
+The same token works for the REST API under /api/v1. All endpoints are in the API reference; there are SDKs for TypeScript and Dart.
+
+For services without a user account, such as your own import server, the operator can additionally configure service keys through DOCUVATE_SERVICE_API_KEYS. For everything else, personal tokens are the simpler way.
+
+### Security
+
+- Treat tokens like passwords and create a separate one for each tool.
+- Give assistants read access only, as long as they do not need to change anything.
+- The app shows when a token was last used. Unknown use: revoke it immediately.
