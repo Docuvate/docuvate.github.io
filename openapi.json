@@ -17559,13 +17559,13 @@
         "scheme": "bearer",
         "bearerFormat": "JWT",
         "type": "http",
-        "description": "Service API key as Bearer token"
+        "description": "Service-Schlüssel als Bearer-Token"
       },
       "apiKeyAuth": {
         "type": "apiKey",
         "in": "header",
         "name": "X-Docuvate-Api-Key",
-        "description": "Service API key (alternative to Bearer)"
+        "description": "Service-Schlüssel (statt Bearer-Token)"
       }
     },
     "schemas": {
@@ -17710,7 +17710,7 @@
           "revision": {
             "type": "number",
             "minimum": 0,
-            "description": "0 activates the built-in Legacy preset"
+            "description": "0 aktiviert die mitgelieferte Voreinstellung „Legacy“."
           },
           "expectedStateVersion": {
             "type": "number",
@@ -18256,7 +18256,7 @@
           },
           "rowRoles": {
             "maxItems": 500,
-            "description": "Section headings and subtotals; replaces all row roles on create and set_headers.",
+            "description": "Abschnittsüberschriften und Zwischensummen. Ersetzt bei create und set_headers alle Zeilenrollen.",
             "type": "array",
             "items": {
               "$ref": "#/components/schemas/TableRowRoleInputDto"
@@ -18264,7 +18264,7 @@
           },
           "ruleLines": {
             "maxItems": 1000,
-            "description": "Line evidence for the listed grid rules; other rules keep theirs.",
+            "description": "Angabe, ob an den genannten Rasterlinien eine Linie sichtbar ist. Die übrigen bleiben unverändert.",
             "type": "array",
             "items": {
               "$ref": "#/components/schemas/TableRuleLineInputDto"
@@ -18272,7 +18272,7 @@
           },
           "merges": {
             "maxItems": 500,
-            "description": "Merged cells; replaces all merges on create and set_headers.",
+            "description": "Verbundene Zellen. Ersetzt bei create und set_headers alle Verbindungen.",
             "type": "array",
             "items": {
               "$ref": "#/components/schemas/TableMergeInputDto"
@@ -18283,7 +18283,7 @@
           },
           "gridLines": {
             "maxItems": 1000,
-            "description": "Every row and column boundary (page-relative, outer edges included). Required for set_grid.",
+            "description": "Alle Zeilen- und Spaltengrenzen samt Außenkanten, relativ zur Seite. Pflicht bei set_grid.",
             "type": "array",
             "items": {
               "$ref": "#/components/schemas/TableGridLineInputDto"
@@ -18377,12 +18377,12 @@
         "properties": {
           "fieldKey": {
             "type": "string",
-            "description": "Storage key of the field as returned in `extraction.fields[].key`.",
+            "description": "Schlüssel des Feldes, wie in `extraction.fields[].key` ausgegeben.",
             "example": "global:rechnungsnummer"
           },
           "value": {
             "type": "string",
-            "description": "Value the person confirms. An empty string keeps the stored value.",
+            "description": "Bestätigter Wert. Ein leerer Text behält den gespeicherten Wert.",
             "example": "RE-2024-0042"
           }
         },
@@ -18431,7 +18431,7 @@
           },
           "scope": {
             "type": "string",
-            "description": "`read`: GET routes and read-only MCP tools. `write`: may also change documents.",
+            "description": "`read`: GET-Aufrufe und lesende MCP-Werkzeuge. `write`: darf auch Dokumente ändern.",
             "enum": [
               "read",
               "write"
@@ -18439,7 +18439,7 @@
           },
           "expiresInDays": {
             "type": "number",
-            "description": "Days until the token stops working; omit for no expiry.",
+            "description": "Gültigkeit in Tagen. Ohne Angabe läuft der Schlüssel nicht ab.",
             "minimum": 1,
             "maximum": 365
           }
@@ -19096,11 +19096,11 @@
           },
           "layoutIrAvailable": {
             "type": "boolean",
-            "description": "True when persisted layout IR exists (fetch via GET /documents/:id/layout-ir)."
+            "description": "true, wenn Layoutdaten gespeichert sind (abrufbar über GET /documents/:id/layout-ir)."
           },
           "layoutIrPages": {
             "type": "array",
-            "description": "Page dimensions from persisted layout IR (no block payload).",
+            "description": "Seitenmaße aus den gespeicherten Layoutdaten, ohne die Blöcke.",
             "items": {
               "type": "object",
               "properties": {
@@ -19150,7 +19150,7 @@
         "properties": {
           "showDocumentOwnerLine": {
             "type": "boolean",
-            "description": "When false, hide per-document owner lines in the library (single-user installs)."
+            "description": "Bei false zeigt die Ablage keine Besitzer an (Installationen mit nur einer Person)."
           }
         },
         "required": [
@@ -19170,7 +19170,7 @@
           "total": {
             "type": "number",
             "nullable": true,
-            "description": "Total matching documents when `cursor` was omitted."
+            "description": "Anzahl aller Treffer, nur bei Anfragen ohne `cursor`."
           },
           "libraryUi": {
             "$ref": "#/components/schemas/DocumentListLibraryUiDto"
@@ -19401,23 +19401,23 @@
           },
           "headerRows": {
             "type": "number",
-            "description": "Header rows; more than one is a nested header."
+            "description": "Anzahl der Kopfzeilen. Mehr als eine ergibt einen verschachtelten Tabellenkopf."
           },
           "footerRows": {
             "type": "number",
-            "description": "Trailing summary rows (results footer)."
+            "description": "Anzahl der Ergebniszeilen am Ende."
           },
           "headerCols": {
             "type": "number",
-            "description": "Leading index columns."
+            "description": "Anzahl der Kopfspalten links."
           },
           "trailingHeaderCols": {
             "type": "number",
-            "description": "Trailing index columns (right or, with headerCols, double index)."
+            "description": "Anzahl der Kopfspalten rechts, zusammen mit headerCols auf beiden Seiten."
           },
           "banded": {
             "type": "boolean",
-            "description": "Alternating row tint (appearance only)."
+            "description": "Zeilen abwechselnd eingefärbt (nur Darstellung)."
           },
           "rowRoles": {
             "type": "array",
@@ -19524,7 +19524,7 @@
               "double"
             ],
             "type": "string",
-            "description": "Line evidence; unknown until observed or set."
+            "description": "Ob eine Linie sichtbar ist. Unbekannt, bis sie erkannt oder festgelegt wurde."
           }
         },
         "required": [
@@ -19565,7 +19565,7 @@
           },
           "fileSizeBytes": {
             "type": "number",
-            "description": "Original upload size in bytes"
+            "description": "Größe der hochgeladenen Datei in Byte"
           },
           "tags": {
             "type": "array",
@@ -19581,7 +19581,7 @@
           },
           "layoutIrAvailable": {
             "type": "boolean",
-            "description": "True when persisted layout IR exists (list convenience)."
+            "description": "true, wenn Layoutdaten gespeichert sind."
           },
           "extraction": {
             "$ref": "#/components/schemas/DocumentExtractionSummaryDto"
@@ -19842,15 +19842,15 @@
           },
           "progressProcessed": {
             "type": "number",
-            "description": "Documents already at the target encoder revision."
+            "description": "Dokumente, die bereits mit der neuen Encoder-Version verarbeitet sind."
           },
           "progressTotal": {
             "type": "number",
-            "description": "Extracted ready documents in this tenant."
+            "description": "Fertig ausgelesene Dokumente dieses Mandanten."
           },
           "progressPending": {
             "type": "number",
-            "description": "Documents still queued for background re-embedding."
+            "description": "Dokumente, die noch auf die Neuberechnung im Hintergrund warten."
           }
         },
         "required": [
@@ -19892,12 +19892,12 @@
           },
           "tagId": {
             "type": "string",
-            "description": "Label id for label-scoped custom fields (`label:{tagId}:{key}`).",
+            "description": "Label-ID bei eigenen Feldern eines Labels (`label:{tagId}:{key}`).",
             "format": "uuid"
           },
           "userConfirmed": {
             "type": "boolean",
-            "description": "True once a person confirmed or corrected the value."
+            "description": "true, sobald eine Person den Wert bestätigt oder korrigiert hat."
           }
         },
         "required": [
@@ -21386,7 +21386,7 @@
             "example": "7f3a91c2"
           },
           "invalidParams": {
-            "description": "Request properties that failed validation, as dotted paths. Only set for VALIDATION_FAILED.",
+            "description": "Ungültige Angaben der Anfrage als Pfade mit Punkten. Nur bei VALIDATION_FAILED gesetzt.",
             "example": [
               "fieldKey"
             ],
@@ -21547,7 +21547,7 @@
           },
           "showInFilter": {
             "type": "boolean",
-            "description": "Sent by the catalog editor on every save; without it the whitelist rejects the whole request."
+            "description": "Ob das Feld als Filter angeboten wird."
           }
         },
         "required": [
@@ -21775,7 +21775,7 @@
           },
           "enableInOwnWorkspace": {
             "type": "boolean",
-            "description": "Turn the research models on for the administrator's own workspace if needed"
+            "description": "Schaltet bei Bedarf die Forschungsmodelle im eigenen Arbeitsbereich der Administration ein."
           },
           "expectedStateVersion": {
             "type": "number",
