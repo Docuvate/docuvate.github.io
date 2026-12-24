@@ -626,7 +626,7 @@
 <main>
   <div class="wrap">
     <div class="note ok" style="margin-bottom: 16px;">
-              Using <code>react-component-meta</code>. Generation took <strong>0.1s</strong>.
+              Using <code>react-component-meta</code>. Generation took <strong>0.2s</strong>.
             </div>
     <h2 class="section-title">Components</h2>
     <div class="grid" role="list">
@@ -2390,11 +2390,14 @@ export const LongList = {
       set=${args.set}
       value=${2026}
       options=${years}
+      locale=${context.globals.locale}
     /&gt;`,
   play: async ({ canvas, userEvent, args, globals }) =&gt; {
     const button = field(canvas, globals, &#39;Jahr&#39;, &#39;Year&#39;);
     await userEvent.click(button);
-    const search = screen.getByRole(&#39;combobox&#39;, { name: &#39;Liste durchsuchen&#39; });
+    const search = screen.getByRole(&#39;combobox&#39;, {
+      name: words({ globals })(&#39;Liste durchsuchen&#39;, &#39;Search the list&#39;),
+    });
     await waitFor(() =&gt; expect(search).toHaveFocus());
     await userEvent.type(search, &#39;203&#39;);
     await expect(screen.getAllByRole(&#39;option&#39;)).toHaveLength(10);
@@ -2518,6 +2521,7 @@ export const Disabled = {
       set=${args.set}
       value=${2026}
       options=${years}
+      locale=${context.globals.locale}
     /&gt;`;</code></pre>
               
             </div>
@@ -7664,11 +7668,14 @@ export const LongList = {
       set=${args.set}
       value=${2026}
       options=${years}
+      locale=${context.globals.locale}
     /&gt;`,
   play: async ({ canvas, userEvent, args, globals }) =&gt; {
     const button = field(canvas, globals, &#39;Jahr&#39;, &#39;Year&#39;);
     await userEvent.click(button);
-    const search = screen.getByRole(&#39;combobox&#39;, { name: &#39;Liste durchsuchen&#39; });
+    const search = screen.getByRole(&#39;combobox&#39;, {
+      name: words({ globals })(&#39;Liste durchsuchen&#39;, &#39;Search the list&#39;),
+    });
     await waitFor(() =&gt; expect(search).toHaveFocus());
     await userEvent.type(search, &#39;203&#39;);
     await expect(screen.getAllByRole(&#39;option&#39;)).toHaveLength(10);
@@ -7792,6 +7799,7 @@ export const Disabled = {
       set=${args.set}
       value=${2026}
       options=${years}
+      locale=${context.globals.locale}
     /&gt;`;</code></pre>
               
             </div>
