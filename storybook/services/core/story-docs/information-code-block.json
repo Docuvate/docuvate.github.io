@@ -1,0 +1,44 @@
+{
+  "components": {
+    "information-code-block": {
+      "id": "information-code-block",
+      "name": "Codeblock",
+      "path": "./stories/information/CodeBlock.stories.js",
+      "stories": {
+        "information-code-block--file": {
+          "id": "information-code-block--file",
+          "name": "File",
+          "snippet": "const File = (args, { loaded }) => html`<${CodeBlock} ...${args} lines=${loaded.lines} />`;",
+          "template": [
+            "const File = (args, { loaded }) => html`<${CodeBlock} ...${args} lines=${loaded.lines} />`;"
+          ]
+        },
+        "information-code-block--command": {
+          "id": "information-code-block--command",
+          "name": "Command",
+          "snippet": "const Command = (args, { loaded }) => html`<${CodeBlock} ...${args} lines=${loaded.lines} />`;",
+          "template": [
+            "const Command = (args, { loaded }) => html`<${CodeBlock} ...${args} lines=${loaded.lines} />`;"
+          ]
+        },
+        "information-code-block--long-lines": {
+          "id": "information-code-block--long-lines",
+          "name": "Long Lines",
+          "snippet": "const LongLines = (args, { loaded }) => html`<${CodeBlock} ...${args} lines=${loaded.lines} />`;",
+          "template": [
+            "const LongLines = (args, { loaded }) => html`<${CodeBlock} ...${args} lines=${loaded.lines} />`;"
+          ]
+        },
+        "information-code-block--collapsed": {
+          "id": "information-code-block--collapsed",
+          "name": "Collapsed",
+          "snippet": "const Collapsed = (args, { loaded }) => html`<${CodeBlock} ...${args} lines=${loaded.lines} />`;",
+          "template": [
+            "const Collapsed = (args, { loaded }) => html`<${CodeBlock} ...${args} lines=${loaded.lines} />`;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

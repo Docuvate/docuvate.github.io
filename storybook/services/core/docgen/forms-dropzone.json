@@ -1,0 +1,14 @@
+{
+  "components": {
+    "forms-dropzone": {
+      "id": "forms-dropzone",
+      "path": "./stories/forms/DropZone.stories.js",
+      "name": "DropZone",
+      "jsDocTags": {},
+      "error": {
+        "name": "No component found",
+        "message": "We could not detect the component from your story file. Specify meta.component.\nstories/forms/DropZone.stories.js: (8:0)\n> 8 | export default {\n    | ^\n\n./stories/forms/DropZone.stories.js:\n// SPDX-FileCopyrightText: 2026 Thomas Faust\n// SPDX-License-Identifier: LicenseRef-Docuvate-SUL-1.0\nimport { DropZone } from '@docuvate/web-next/src/components/parts.js';\nimport { html } from '@docuvate/web-next/src/lib/html.js';\n\nimport { words } from '../../.storybook/globals.js';\n\nexport default {\n  title: 'Forms/DropZone',\n};\n\nexport const Ready = {\n  parameters: { text: { de: ['Bereit'], en: ['Ready'] } },\n  render: (_, context) => {\n    const t = words(context);\n    return html`<${DropZone}\n      title=${t('Dateien hierher ziehen', 'Drag files here')}\n      busyTitle=${t('Wird hochgeladen …', 'Uploading …')}\n      hint=${t('PDF, Bilder, Office und E-Mail', 'PDF, images, Office and email')}\n      action=${t('Dateien auswählen', 'Choose files')}\n      add=${() => {}}\n    />`;\n  },\n};\nexport const Over = {\n  parameters: { text: { de: ['Dateien darüber'], en: ['Files above it'] } },\n  render: (_, context) => {\n    const t = words(context);\n    return html`<${DropZone}\n      over\n      title=${t('Dateien hierher ziehen', 'Drag files here')}\n      busyTitle=${t('Wird hochgeladen …', 'Uploading …')}\n      hint=${t('PDF, Bilder, Office und E-Mail', 'PDF, images, Office and email')}\n      action=${t('Dateien auswählen', 'Choose files')}\n      add=${() => {}}\n    />`;\n  },\n};\nexport const Busy = {\n  parameters: { text: { de: ['Lädt hoch'], en: ['Uploading'] } },\n  render: (_, context) => {\n    const t = words(context);\n    return html`<${DropZone}\n      busy\n      title=${t('Dateien hierher ziehen', 'Drag files here')}\n      busyTitle=${t('Wird hochgeladen …', 'Uploading …')}\n      hint=${t('PDF, Bilder, Office und E-Mail', 'PDF, images, Office and email')}\n      action=${t('Dateien auswählen', 'Choose files')}\n      add=${() => {}}\n    />`;\n  },\n};\n"
+      }
+    }
+  }
+}

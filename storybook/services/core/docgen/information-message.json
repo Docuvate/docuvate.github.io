@@ -1,0 +1,14 @@
+{
+  "components": {
+    "information-message": {
+      "id": "information-message",
+      "path": "./stories/information/Message.stories.js",
+      "name": "Message",
+      "jsDocTags": {},
+      "error": {
+        "name": "No component found",
+        "message": "We could not detect the component from your story file. Specify meta.component.\nstories/information/Message.stories.js: (9:0)\n> 9 | export default {\n    | ^\n\n./stories/information/Message.stories.js:\n// SPDX-FileCopyrightText: 2026 Thomas Faust\n// SPDX-License-Identifier: LicenseRef-Docuvate-SUL-1.0\nimport { Toast } from '@docuvate/web-next/src/components/parts.js';\nimport { html } from '@docuvate/web-next/src/lib/html.js';\nimport { expect, fn } from 'storybook/test';\n\nimport { words } from '../../.storybook/globals.js';\n\nexport default {\n  title: 'Information/Message',\n};\n\nconst undo = fn();\nconst close = fn();\n\nexport const Undo = {\n  parameters: { text: { de: ['Mit Rückweg'], en: ['With a way back'] } },\n  render: (_, context) => {\n    const t = words(context);\n    return html`<div class=\"sb-row\">\n      <${Toast}\n        text=${t('Label „Steuer“ gelöscht.', 'Label “Tax” deleted.')}\n        undoLabel=${t('Rückgängig', 'Undo')}\n        closeLabel=${t('Meldung schließen', 'Close message')}\n        undo=${undo}\n        close=${close}\n      />\n    </div>`;\n  },\n  play: async ({ canvas, userEvent, globals }) => {\n    const name = words({ globals })('Rückgängig', 'Undo');\n    await userEvent.click(canvas.getByRole('button', { name }));\n    await expect(undo).toHaveBeenCalled();\n    await expect(close).toHaveBeenCalled();\n  },\n};\nexport const Done = {\n  parameters: { text: { de: ['Nur zur Bestätigung'], en: ['Confirmation only'] } },\n  render: (_, context) => {\n    const t = words(context);\n    return html`<div class=\"sb-row\">\n      <${Toast}\n        text=${t('Gespeichert.', 'Saved.')}\n        closeLabel=${t('Meldung schließen', 'Close message')}\n        close=${close}\n      />\n    </div>`;\n  },\n};\n"
+      }
+    }
+  }
+}

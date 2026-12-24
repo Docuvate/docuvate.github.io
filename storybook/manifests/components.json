@@ -81,6 +81,26 @@
         "$ref": "../services/core/story-docs/forms-date-field.json#/components/forms-date-field"
       }
     },
+    "forms-dropzone": {
+      "id": "forms-dropzone",
+      "name": "DropZone",
+      "docgen": {
+        "$ref": "../services/core/docgen/forms-dropzone.json#/components/forms-dropzone"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/forms-dropzone.json#/components/forms-dropzone"
+      }
+    },
+    "forms-dropdown": {
+      "id": "forms-dropdown",
+      "name": "Dropdown",
+      "docgen": {
+        "$ref": "../services/core/docgen/forms-dropdown.json#/components/forms-dropdown"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/forms-dropdown.json#/components/forms-dropdown"
+      }
+    },
     "forms-field": {
       "id": "forms-field",
       "name": "Field",
@@ -89,6 +109,36 @@
       },
       "stories": {
         "$ref": "../services/core/story-docs/forms-field.json#/components/forms-field"
+      }
+    },
+    "forms-iconpicker": {
+      "id": "forms-iconpicker",
+      "name": "IconPicker",
+      "docgen": {
+        "$ref": "../services/core/docgen/forms-iconpicker.json#/components/forms-iconpicker"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/forms-iconpicker.json#/components/forms-iconpicker"
+      }
+    },
+    "forms-search": {
+      "id": "forms-search",
+      "name": "Search",
+      "docgen": {
+        "$ref": "../services/core/docgen/forms-search.json#/components/forms-search"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/forms-search.json#/components/forms-search"
+      }
+    },
+    "information-code-block": {
+      "id": "information-code-block",
+      "name": "Codeblock",
+      "docgen": {
+        "$ref": "../services/core/docgen/information-code-block.json#/components/information-code-block"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/information-code-block.json#/components/information-code-block"
       }
     },
     "information-empty-state": {
@@ -101,6 +151,36 @@
         "$ref": "../services/core/story-docs/information-empty-state.json#/components/information-empty-state"
       }
     },
+    "information-message": {
+      "id": "information-message",
+      "name": "Message",
+      "docgen": {
+        "$ref": "../services/core/docgen/information-message.json#/components/information-message"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/information-message.json#/components/information-message"
+      }
+    },
+    "information-notice": {
+      "id": "information-notice",
+      "name": "Notice",
+      "docgen": {
+        "$ref": "../services/core/docgen/information-notice.json#/components/information-notice"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/information-notice.json#/components/information-notice"
+      }
+    },
+    "information-progress": {
+      "id": "information-progress",
+      "name": "Progress",
+      "docgen": {
+        "$ref": "../services/core/docgen/information-progress.json#/components/information-progress"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/information-progress.json#/components/information-progress"
+      }
+    },
     "information-status": {
       "id": "information-status",
       "name": "Status",
@@ -109,6 +189,36 @@
       },
       "stories": {
         "$ref": "../services/core/story-docs/information-status.json#/components/information-status"
+      }
+    },
+    "information-table": {
+      "id": "information-table",
+      "name": "Table",
+      "docgen": {
+        "$ref": "../services/core/docgen/information-table.json#/components/information-table"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/information-table.json#/components/information-table"
+      }
+    },
+    "information-tag": {
+      "id": "information-tag",
+      "name": "Tag",
+      "docgen": {
+        "$ref": "../services/core/docgen/information-tag.json#/components/information-tag"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/information-tag.json#/components/information-tag"
+      }
+    },
+    "overlays-commands": {
+      "id": "overlays-commands",
+      "name": "Commands",
+      "docgen": {
+        "$ref": "../services/core/docgen/overlays-commands.json#/components/overlays-commands"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/overlays-commands.json#/components/overlays-commands"
       }
     },
     "overlays-dialog": {
@@ -131,6 +241,26 @@
         "$ref": "../services/core/story-docs/overlays-menu.json#/components/overlays-menu"
       }
     },
+    "overlays-popover": {
+      "id": "overlays-popover",
+      "name": "Popover",
+      "docgen": {
+        "$ref": "../services/core/docgen/overlays-popover.json#/components/overlays-popover"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/overlays-popover.json#/components/overlays-popover"
+      }
+    },
+    "layout-list": {
+      "id": "layout-list",
+      "name": "List",
+      "docgen": {
+        "$ref": "../services/core/docgen/layout-list.json#/components/layout-list"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/layout-list.json#/components/layout-list"
+      }
+    },
     "layout-page": {
       "id": "layout-page",
       "name": "Page",
@@ -139,6 +269,16 @@
       },
       "stories": {
         "$ref": "../services/core/story-docs/layout-page.json#/components/layout-page"
+      }
+    },
+    "layout-tabs": {
+      "id": "layout-tabs",
+      "name": "Tabs",
+      "docgen": {
+        "$ref": "../services/core/docgen/layout-tabs.json#/components/layout-tabs"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/layout-tabs.json#/components/layout-tabs"
       }
     },
     "patterns-document-panel": {

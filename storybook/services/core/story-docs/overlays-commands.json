@@ -1,0 +1,20 @@
+{
+  "components": {
+    "overlays-commands": {
+      "id": "overlays-commands",
+      "name": "Commands",
+      "path": "./stories/overlays/Commands.stories.js",
+      "stories": {
+        "overlays-commands--keyboard": {
+          "id": "overlays-commands--keyboard",
+          "name": "Keyboard",
+          "snippet": "const Keyboard = (_, context) => html`<${Demo} key=${context.globals.locale} t=${words(context)} />`;",
+          "template": [
+            "const Keyboard = (_, context) => html`<${Demo} key=${context.globals.locale} t=${words(context)} />`;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

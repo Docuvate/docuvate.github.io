@@ -1,0 +1,28 @@
+{
+  "components": {
+    "information-message": {
+      "id": "information-message",
+      "name": "Message",
+      "path": "./stories/information/Message.stories.js",
+      "stories": {
+        "information-message--undo": {
+          "id": "information-message--undo",
+          "name": "Undo",
+          "snippet": "const Undo = (_, context) => {\n  const t = words(context);\n  return html`<div class=\"sb-row\">\n      <${Toast}\n        text=${t('Label „Steuer“ gelöscht.', 'Label “Tax” deleted.')}\n        undoLabel=${t('Rückgängig', 'Undo')}\n        closeLabel=${t('Meldung schließen', 'Close message')}\n        undo=${undo}\n        close=${close}\n      />\n    </div>`;\n};",
+          "template": [
+            "const Undo = (_, context) => {\n  const t = words(context);\n  return html`<div class=\"sb-row\">\n      <${Toast}\n        text=${t('Label „Steuer“ gelöscht.', 'Label “Tax” deleted.')}\n        undoLabel=${t('Rückgängig', 'Undo')}\n        closeLabel=${t('Meldung schließen', 'Close message')}\n        undo=${undo}\n        close=${close}\n      />\n    </div>`;\n};"
+          ]
+        },
+        "information-message--done": {
+          "id": "information-message--done",
+          "name": "Done",
+          "snippet": "const Done = (_, context) => {\n  const t = words(context);\n  return html`<div class=\"sb-row\">\n      <${Toast}\n        text=${t('Gespeichert.', 'Saved.')}\n        closeLabel=${t('Meldung schließen', 'Close message')}\n        close=${close}\n      />\n    </div>`;\n};",
+          "template": [
+            "const Done = (_, context) => {\n  const t = words(context);\n  return html`<div class=\"sb-row\">\n      <${Toast}\n        text=${t('Gespeichert.', 'Saved.')}\n        closeLabel=${t('Meldung schließen', 'Close message')}\n        close=${close}\n      />\n    </div>`;\n};"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

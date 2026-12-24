@@ -1,0 +1,14 @@
+{
+  "components": {
+    "overlays-popover": {
+      "id": "overlays-popover",
+      "path": "./stories/overlays/Popover.stories.js",
+      "name": "Popover",
+      "jsDocTags": {},
+      "error": {
+        "name": "No component found",
+        "message": "We could not detect the component from your story file. Specify meta.component.\nstories/overlays/Popover.stories.js: (11:0)\n> 11 | export default {\n     | ^\n\n./stories/overlays/Popover.stories.js:\n// SPDX-FileCopyrightText: 2026 Thomas Faust\n// SPDX-License-Identifier: LicenseRef-Docuvate-SUL-1.0\nimport { Btn } from '@docuvate/web-next/src/components/kit.js';\nimport { Popover } from '@docuvate/web-next/src/components/popover.js';\nimport { html } from '@docuvate/web-next/src/lib/html.js';\nimport { useRef, useState } from 'react';\nimport { expect, screen } from 'storybook/test';\n\nimport { words } from '../../.storybook/globals.js';\n\nexport default {\n  title: 'Overlays/Popover',\n};\n\nfunction Demo({ t }) {\n  const [open, setOpen] = useState(false);\n  const anchor = useRef(null);\n  return html`<div class=\"sb-row\" ref=${anchor}><${Btn} icon=\"info\" aria-expanded=${open} onClick=${() => setOpen(!open)}>${t('Woher kommt der Wert?', 'Where does the value come from?')}</${Btn}></div>${open && html`<${Popover} anchor=${anchor} close=${() => setOpen(false)} role=\"dialog\" aria-label=${t('Herkunft', 'Origin')}><p class=\"pop-p\">${t('Seite 1, oben rechts.', 'Page 1, top right.')}</p></${Popover}>`}`;\n}\n\nexport const Attached = {\n  parameters: {\n    text: { de: ['An einem Element'], en: ['Attached to an element'] },\n    docs: { story: { inline: false, height: '180px' } },\n  },\n  render: (_, context) => html`<${Demo} t=${words(context)} />`,\n  play: async ({ canvas, userEvent }) => {\n    await userEvent.click(canvas.getByRole('button'));\n    await expect(await screen.findByRole('dialog')).toBeVisible();\n  },\n};\n"
+      }
+    }
+  }
+}

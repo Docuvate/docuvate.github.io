@@ -1,0 +1,28 @@
+{
+  "components": {
+    "information-progress": {
+      "id": "information-progress",
+      "name": "Progress",
+      "path": "./stories/information/Progress.stories.js",
+      "stories": {
+        "information-progress--running": {
+          "id": "information-progress--running",
+          "name": "Running",
+          "snippet": "const Running = (_, context) => {\n  const t = words(context);\n  return html`<div>\n      <p>${t('120 von 300 Dokumenten übernommen', '120 of 300 documents imported')}</p>\n      <${Bar} value=${120 / 300} />\n    </div>`;\n};",
+          "template": [
+            "const Running = (_, context) => {\n  const t = words(context);\n  return html`<div>\n      <p>${t('120 von 300 Dokumenten übernommen', '120 of 300 documents imported')}</p>\n      <${Bar} value=${120 / 300} />\n    </div>`;\n};"
+          ]
+        },
+        "information-progress--quality": {
+          "id": "information-progress--quality",
+          "name": "Quality",
+          "snippet": "const Quality = () =>\n  html`<div class=\"sb-stack\">\n      ${[\n      [0.96, 'ok'],\n      [0.78, 'warn'],\n      [0.41, 'err'],\n    ].map(\n      ([v, tone]) =>\n        html`<span key=${tone} class=\"num sb-row\"\n            ><${Bar} value=${v} tone=${tone} />${Math.round(v * 100)} %</span\n          >`\n    )}\n    </div>`;",
+          "template": [
+            "const Quality = () =>\n  html`<div class=\"sb-stack\">\n      ${[\n      [0.96, 'ok'],\n      [0.78, 'warn'],\n      [0.41, 'err'],\n    ].map(\n      ([v, tone]) =>\n        html`<span key=${tone} class=\"num sb-row\"\n            ><${Bar} value=${v} tone=${tone} />${Math.round(v * 100)} %</span\n          >`\n    )}\n    </div>`;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

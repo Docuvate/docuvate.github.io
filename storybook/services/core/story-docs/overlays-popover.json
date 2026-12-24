@@ -1,0 +1,20 @@
+{
+  "components": {
+    "overlays-popover": {
+      "id": "overlays-popover",
+      "name": "Popover",
+      "path": "./stories/overlays/Popover.stories.js",
+      "stories": {
+        "overlays-popover--attached": {
+          "id": "overlays-popover--attached",
+          "name": "Attached",
+          "snippet": "const Attached = (_, context) => html`<${Demo} t=${words(context)} />`;",
+          "template": [
+            "const Attached = (_, context) => html`<${Demo} t=${words(context)} />`;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

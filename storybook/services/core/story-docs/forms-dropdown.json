@@ -1,0 +1,61 @@
+{
+  "components": {
+    "forms-dropdown": {
+      "id": "forms-dropdown",
+      "name": "Dropdown",
+      "path": "./stories/forms/Dropdown.stories.js",
+      "import": "import { fn } from 'storybook/test';",
+      "stories": {
+        "forms-dropdown--choosing": {
+          "id": "forms-dropdown--choosing",
+          "name": "Choosing",
+          "snippet": "const Choosing = (args, context) =>\n  html`<${Kept}\n      key=${context.globals.locale}\n      label=\"Schema\"\n      options=${schemas(words(context))}\n      ...${args}\n    />`;",
+          "template": [
+            "const Choosing = (args, context) =>\n  html`<${Kept}\n      key=${context.globals.locale}\n      label=\"Schema\"\n      options=${schemas(words(context))}\n      ...${args}\n    />`;"
+          ]
+        },
+        "forms-dropdown--groups": {
+          "id": "forms-dropdown--groups",
+          "name": "Groups",
+          "snippet": "const Groups = (args, context) => {\n  const t = words(context);\n  return html`<${Kept}\n      key=${context.globals.locale}\n      label=${t('Zugriff auf', 'Access to')}\n      set=${args.set}\n      value=\"\"\n      options=${folders(t)}\n    />`;\n};",
+          "template": [
+            "const Groups = (args, context) => {\n  const t = words(context);\n  return html`<${Kept}\n      key=${context.globals.locale}\n      label=${t('Zugriff auf', 'Access to')}\n      set=${args.set}\n      value=\"\"\n      options=${folders(t)}\n    />`;\n};"
+          ]
+        },
+        "forms-dropdown--long-list": {
+          "id": "forms-dropdown--long-list",
+          "name": "Long List",
+          "snippet": "const LongList = (args, context) =>\n  html`<${Kept}\n      label=${words(context)('Jahr', 'Year')}\n      set=${args.set}\n      value=${2026}\n      options=${years}\n    />`;",
+          "template": [
+            "const LongList = (args, context) =>\n  html`<${Kept}\n      label=${words(context)('Jahr', 'Year')}\n      set=${args.set}\n      value=${2026}\n      options=${years}\n    />`;"
+          ]
+        },
+        "forms-dropdown--adding": {
+          "id": "forms-dropdown--adding",
+          "name": "Adding",
+          "snippet": "const Adding = (args, context) => {\n  const t = words(context);\n  return html`<div style=${{ maxWidth: '360px' }}>\n      <${Select}\n        aria-label=${t('Label hinzufügen', 'Add a label')}\n        placeholder=${t('Label hinzufügen …', 'Add a label …')}\n        set=${args.set}\n        options=${schemas(t)}\n      />\n    </div>`;\n};",
+          "template": [
+            "const Adding = (args, context) => {\n  const t = words(context);\n  return html`<div style=${{ maxWidth: '360px' }}>\n      <${Select}\n        aria-label=${t('Label hinzufügen', 'Add a label')}\n        placeholder=${t('Label hinzufügen …', 'Add a label …')}\n        set=${args.set}\n        options=${schemas(t)}\n      />\n    </div>`;\n};"
+          ]
+        },
+        "forms-dropdown--dense": {
+          "id": "forms-dropdown--dense",
+          "name": "Dense",
+          "snippet": "const Dense = (args, context) =>\n  html`<${Select}\n      class=\"rsel\"\n      aria-label=\"Schema\"\n      value=\"plan\"\n      set=${args.set}\n      options=${schemas(words(context))}\n    />`;",
+          "template": [
+            "const Dense = (args, context) =>\n  html`<${Select}\n      class=\"rsel\"\n      aria-label=\"Schema\"\n      value=\"plan\"\n      set=${args.set}\n      options=${schemas(words(context))}\n    />`;"
+          ]
+        },
+        "forms-dropdown--disabled": {
+          "id": "forms-dropdown--disabled",
+          "name": "Disabled",
+          "snippet": "const Disabled = (args, context) =>\n  html`<${Kept}\n      key=${context.globals.locale}\n      label=\"Schema\"\n      options=${schemas(words(context))}\n      ...${args}\n    />`;",
+          "template": [
+            "const Disabled = (args, context) =>\n  html`<${Kept}\n      key=${context.globals.locale}\n      label=\"Schema\"\n      options=${schemas(words(context))}\n      ...${args}\n    />`;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

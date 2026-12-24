@@ -734,7 +734,7 @@ Confirmed examples help a lot: in an internal test with 120 generated invoices a
 
 ### Prism (experiment)
 
-Prism is a possible successor for reading fields. Prism does not invent text either: it only picks places that exist in the document, each with page and position, and it can leave a field open.
+Prism is a possible successor for reading fields. Prism does not invent text either: it only picks places that exist in the document, each with page and position, and it can leave a field open. The page Docuvate Prism describes its structure, mathematics and results.
 
 - Not released yet: in an internal test with documents from ten sources, Prism filled in more values correctly than the current model after three confirmed examples, and fewer wrong ones. Real German household documents were not part of it, so we keep testing.
 - No silent change: Docuvate cannot be switched to a model that has not been released.

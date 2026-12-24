@@ -1,0 +1,28 @@
+{
+  "components": {
+    "information-tag": {
+      "id": "information-tag",
+      "name": "Tag",
+      "path": "./stories/information/Tag.stories.js",
+      "stories": {
+        "information-tag--labels": {
+          "id": "information-tag--labels",
+          "name": "Labels",
+          "snippet": "const Labels = (_, context) => {\n  const t = words(context);\n  return html`<div class=\"chips\"><${Tag} c=\"var(--dv-color-label-preset-blue)\">${t('Steuer', 'Tax')}</${Tag}><${Tag} c=\"var(--dv-color-label-preset-emerald)\">${t('Haus und Garten', 'House and garden')}</${Tag}><${Tag}>${t('Ohne Farbe', 'No colour')}</${Tag}></div>`;\n};",
+          "template": [
+            "const Labels = (_, context) => {\n  const t = words(context);\n  return html`<div class=\"chips\"><${Tag} c=\"var(--dv-color-label-preset-blue)\">${t('Steuer', 'Tax')}</${Tag}><${Tag} c=\"var(--dv-color-label-preset-emerald)\">${t('Haus und Garten', 'House and garden')}</${Tag}><${Tag}>${t('Ohne Farbe', 'No colour')}</${Tag}></div>`;\n};"
+          ]
+        },
+        "information-tag--removable": {
+          "id": "information-tag--removable",
+          "name": "Removable",
+          "snippet": "const Removable = (_, context) => html`<${RemoveDemo} key=${context.globals.locale} t=${words(context)} />`;",
+          "template": [
+            "const Removable = (_, context) => html`<${RemoveDemo} key=${context.globals.locale} t=${words(context)} />`;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}
