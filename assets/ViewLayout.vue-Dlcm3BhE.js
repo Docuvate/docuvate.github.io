@@ -1,0 +1,1 @@
+import{d as r,aO as a,o as t,c as s,ag as n,bn as l,bo as d,u as i}from"./index-B0JEp_hU.js";const u=r({__name:"ViewLayout",setup(f){const{cx:e}=a();return(o,m)=>(t(),s("div",l(d(i(e)("flex flex-col min-h-0 flex-1 *:border-t-1/2 first:*:border-t-0 md:*:border-t-0 xl:overflow-hidden md:flex-row leading-3"))),[n(o.$slots,"default")],16))}});export{u};

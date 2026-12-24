@@ -1,0 +1,28 @@
+{
+  "components": {
+    "information-empty-state": {
+      "id": "information-empty-state",
+      "name": "Emptystate",
+      "path": "./stories/information/Empty.stories.js",
+      "stories": {
+        "information-empty-state--next-step": {
+          "id": "information-empty-state--next-step",
+          "name": "Next Step",
+          "snippet": "const NextStep = (_, context) => {\n  const t = words(context);\n  return html`<${Empty} icon=\"folder\" title=${t('Noch keine Dokumente', 'No documents yet')}><p>${t('Laden Sie das erste Dokument hoch.', 'Upload the first one.')}</p><${Btn} kind=\"primary\" icon=\"upload\">${t('Importieren', 'Import')}</${Btn}></${Empty}>`;\n};",
+          "template": [
+            "const NextStep = (_, context) => {\n  const t = words(context);\n  return html`<${Empty} icon=\"folder\" title=${t('Noch keine Dokumente', 'No documents yet')}><p>${t('Laden Sie das erste Dokument hoch.', 'Upload the first one.')}</p><${Btn} kind=\"primary\" icon=\"upload\">${t('Importieren', 'Import')}</${Btn}></${Empty}>`;\n};"
+          ]
+        },
+        "information-empty-state--with-mascot": {
+          "id": "information-empty-state--with-mascot",
+          "name": "With Mascot",
+          "snippet": "const WithMascot = (_, context) => {\n  const t = words(context);\n  return html`<${Empty} img=\"./mascot/mascot-base/mascot-base-480.webp\" title=${t('Alles erledigt', 'All done')}><p>${t('Es gibt gerade keine Aufgaben.', 'There are no tasks right now.')}</p></${Empty}>`;\n};",
+          "template": [
+            "const WithMascot = (_, context) => {\n  const t = words(context);\n  return html`<${Empty} img=\"./mascot/mascot-base/mascot-base-480.webp\" title=${t('Alles erledigt', 'All done')}><p>${t('Es gibt gerade keine Aufgaben.', 'There are no tasks right now.')}</p></${Empty}>`;\n};"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

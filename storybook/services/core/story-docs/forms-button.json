@@ -1,0 +1,69 @@
+{
+  "components": {
+    "forms-button": {
+      "id": "forms-button",
+      "name": "Button",
+      "path": "./stories/forms/Button.stories.js",
+      "import": "import { fn } from 'storybook/test';",
+      "stories": {
+        "forms-button--default": {
+          "id": "forms-button--default",
+          "name": "Default",
+          "snippet": "const Default = ({ label, ...args }) => html`<${Btn} ...${args}>${label}</${Btn}>`;",
+          "template": [
+            "const Default = ({ label, ...args }) => html`<${Btn} ...${args}>${label}</${Btn}>`;"
+          ]
+        },
+        "forms-button--primary": {
+          "id": "forms-button--primary",
+          "name": "Primary",
+          "snippet": "const Primary = ({ label, ...args }) => html`<${Btn} ...${args}>${label}</${Btn}>`;",
+          "template": [
+            "const Primary = ({ label, ...args }) => html`<${Btn} ...${args}>${label}</${Btn}>`;"
+          ]
+        },
+        "forms-button--with-icon": {
+          "id": "forms-button--with-icon",
+          "name": "With Icon",
+          "snippet": "const WithIcon = ({ label, ...args }) => html`<${Btn} ...${args}>${label}</${Btn}>`;",
+          "template": [
+            "const WithIcon = ({ label, ...args }) => html`<${Btn} ...${args}>${label}</${Btn}>`;"
+          ]
+        },
+        "forms-button--ghost": {
+          "id": "forms-button--ghost",
+          "name": "Ghost",
+          "snippet": "const Ghost = ({ label, ...args }) => html`<${Btn} ...${args}>${label}</${Btn}>`;",
+          "template": [
+            "const Ghost = ({ label, ...args }) => html`<${Btn} ...${args}>${label}</${Btn}>`;"
+          ]
+        },
+        "forms-button--danger": {
+          "id": "forms-button--danger",
+          "name": "Danger",
+          "snippet": "const Danger = ({ label, ...args }) => html`<${Btn} ...${args}>${label}</${Btn}>`;",
+          "template": [
+            "const Danger = ({ label, ...args }) => html`<${Btn} ...${args}>${label}</${Btn}>`;"
+          ]
+        },
+        "forms-button--disabled": {
+          "id": "forms-button--disabled",
+          "name": "Disabled",
+          "snippet": "const Disabled = ({ label, ...args }) => html`<${Btn} ...${args}>${label}</${Btn}>`;",
+          "template": [
+            "const Disabled = ({ label, ...args }) => html`<${Btn} ...${args}>${label}</${Btn}>`;"
+          ]
+        },
+        "forms-button--icon-only": {
+          "id": "forms-button--icon-only",
+          "name": "Icon Only",
+          "snippet": "const IconOnly = (_, context) => {\n  const t = words(context);\n  return html`<div class=\"sb-row\">\n      <${IconBtn} n=\"pencil\" label=${t('Umbenennen', 'Rename')} /><${IconBtn}\n        n=\"trash-2\"\n        label=${t('Löschen', 'Delete')}\n      /><${IconBtn} n=\"x\" label=${t('Schließen', 'Close')} disabled=${true} />\n    </div>`;\n};",
+          "template": [
+            "const IconOnly = (_, context) => {\n  const t = words(context);\n  return html`<div class=\"sb-row\">\n      <${IconBtn} n=\"pencil\" label=${t('Umbenennen', 'Rename')} /><${IconBtn}\n        n=\"trash-2\"\n        label=${t('Löschen', 'Delete')}\n      /><${IconBtn} n=\"x\" label=${t('Schließen', 'Close')} disabled=${true} />\n    </div>`;\n};"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

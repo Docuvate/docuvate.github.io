@@ -1,0 +1,20 @@
+{
+  "components": {
+    "layout-page": {
+      "id": "layout-page",
+      "name": "Page",
+      "path": "./stories/layout/Page.stories.js",
+      "stories": {
+        "layout-page--header-and-rows": {
+          "id": "layout-page--header-and-rows",
+          "name": "Header And Rows",
+          "snippet": "const HeaderAndRows = (_, context) => {\n  const t = words(context);\n  return html`<div><${Head} title=${t('Einstellungen', 'Settings')} text=${t('Sprache, Aussehen und Erinnerungen.', 'Language, appearance and reminders.')}><${Btn} kind=\"primary\" icon=\"check\">${t('Speichern', 'Save')}</${Btn}></${Head}>\n      <div class=\"rows\">\n        <div class=\"row\"><div><b>${t('Darstellung', 'Appearance')}</b><small>${t('„System“ folgt Ihrem Gerät.', '“System” follows your device.')}</small></div><${Seg} label=${t('Darstellung', 'Appearance')} value=\"system\" set=${() => {}} items=${[\n        ['light', t('Hell', 'Light')],\n        ['dark', t('Dunkel', 'Dark')],\n        ['system', 'System'],\n      ]} /></div>\n        <div class=\"row\"><div><b>${t('Erinnerung', 'Reminder')}</b><small>${t('Eine Woche vor jeder Frist, per E-Mail.', 'One week before every deadline, by email.')}</small></div><${Switch} on=${true} set=${() => {}} label=${t('Erinnerung', 'Reminder')} /></div>\n      </div></div>`;\n};",
+          "template": [
+            "const HeaderAndRows = (_, context) => {\n  const t = words(context);\n  return html`<div><${Head} title=${t('Einstellungen', 'Settings')} text=${t('Sprache, Aussehen und Erinnerungen.', 'Language, appearance and reminders.')}><${Btn} kind=\"primary\" icon=\"check\">${t('Speichern', 'Save')}</${Btn}></${Head}>\n      <div class=\"rows\">\n        <div class=\"row\"><div><b>${t('Darstellung', 'Appearance')}</b><small>${t('„System“ folgt Ihrem Gerät.', '“System” follows your device.')}</small></div><${Seg} label=${t('Darstellung', 'Appearance')} value=\"system\" set=${() => {}} items=${[\n        ['light', t('Hell', 'Light')],\n        ['dark', t('Dunkel', 'Dark')],\n        ['system', 'System'],\n      ]} /></div>\n        <div class=\"row\"><div><b>${t('Erinnerung', 'Reminder')}</b><small>${t('Eine Woche vor jeder Frist, per E-Mail.', 'One week before every deadline, by email.')}</small></div><${Switch} on=${true} set=${() => {}} label=${t('Erinnerung', 'Reminder')} /></div>\n      </div></div>`;\n};"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

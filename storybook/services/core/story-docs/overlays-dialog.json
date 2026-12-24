@@ -1,0 +1,44 @@
+{
+  "components": {
+    "overlays-dialog": {
+      "id": "overlays-dialog",
+      "name": "Dialog",
+      "path": "./stories/overlays/Dialog.stories.js",
+      "stories": {
+        "overlays-dialog--form": {
+          "id": "overlays-dialog--form",
+          "name": "Form",
+          "snippet": "const Form = (_, context) =>\n  html`<${Demo} t=${words(context)}>${form(words(context), false)}</${Demo}>`;",
+          "template": [
+            "const Form = (_, context) =>\n  html`<${Demo} t=${words(context)}>${form(words(context), false)}</${Demo}>`;"
+          ]
+        },
+        "overlays-dialog--drawer": {
+          "id": "overlays-dialog--drawer",
+          "name": "Drawer",
+          "snippet": "const Drawer = (_, context) =>\n  html`<${Demo} t=${words(context)}>${form(words(context), true)}</${Demo}>`;",
+          "template": [
+            "const Drawer = (_, context) =>\n  html`<${Demo} t=${words(context)}>${form(words(context), true)}</${Demo}>`;"
+          ]
+        },
+        "overlays-dialog--escape-closes": {
+          "id": "overlays-dialog--escape-closes",
+          "name": "Escape Closes",
+          "snippet": "const EscapeCloses = (_, context) =>\n  html`<${Demo} t=${words(context)} start=${false}>${form(words(context), false)}</${Demo}>`;",
+          "template": [
+            "const EscapeCloses = (_, context) =>\n  html`<${Demo} t=${words(context)} start=${false}>${form(words(context), false)}</${Demo}>`;"
+          ]
+        },
+        "overlays-dialog--confirm-delete": {
+          "id": "overlays-dialog--confirm-delete",
+          "name": "Confirm Delete",
+          "snippet": "const ConfirmDelete = (_, context) => {\n  const t = words(context);\n  return html`<${Demo} t=${t}>${(close) => html`<${Ask} onClose=${close} o=${{ title: t('Ordner löschen', 'Delete folder'), cta: t('Ordner löschen', 'Delete folder'), text: t('Die Dokumente darin bleiben erhalten.', 'The documents in it are kept.'), run }} />`}</${Demo}>`;\n};",
+          "template": [
+            "const ConfirmDelete = (_, context) => {\n  const t = words(context);\n  return html`<${Demo} t=${t}>${(close) => html`<${Ask} onClose=${close} o=${{ title: t('Ordner löschen', 'Delete folder'), cta: t('Ordner löschen', 'Delete folder'), text: t('Die Dokumente darin bleiben erhalten.', 'The documents in it are kept.'), run }} />`}</${Demo}>`;\n};"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

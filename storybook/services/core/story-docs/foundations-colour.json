@@ -1,0 +1,20 @@
+{
+  "components": {
+    "foundations-colour": {
+      "id": "foundations-colour",
+      "name": "Colour",
+      "path": "./stories/foundations/Colour.stories.js",
+      "stories": {
+        "foundations-colour--roles": {
+          "id": "foundations-colour--roles",
+          "name": "Roles",
+          "snippet": "const Roles = (_, { globals }) => {\n  const t = words({ globals });\n  const { colors } = themeCatalog.find((t) => t.id === globals.theme) ?? themeCatalog[0];\n  const left = new Set(Object.keys(colors));\n  const groups = GROUPS.map(([de, en, match]) => {\n    const roles = [...left].filter((role) => match.test(role));\n    roles.forEach((role) => left.delete(role));\n    return [t(de, en), roles];\n  });\n  return html`<div class=\"sb-stack\">\n      ${[...groups, [t('Weitere', 'Other'), [...left]]].map(\n      ([name, roles]) =>\n        html`<section key=${name}>\n            <h3>${name}</h3>\n            <div class=\"sb-grid\">\n              ${roles.map(\n              (role) =>\n                html`<div key=${role} class=\"sb-token\">\n                    <div class=\"sb-swatch\" style=${{ background: `var(--dv-color-${role})` }}></div>\n                    <code>--dv-color-${role}</code><span>${colors[role]}</span>\n                  </div>`\n            )}\n            </div>\n          </section>`\n    )}\n    </div>`;\n};",
+          "template": [
+            "const Roles = (_, { globals }) => {\n  const t = words({ globals });\n  const { colors } = themeCatalog.find((t) => t.id === globals.theme) ?? themeCatalog[0];\n  const left = new Set(Object.keys(colors));\n  const groups = GROUPS.map(([de, en, match]) => {\n    const roles = [...left].filter((role) => match.test(role));\n    roles.forEach((role) => left.delete(role));\n    return [t(de, en), roles];\n  });\n  return html`<div class=\"sb-stack\">\n      ${[...groups, [t('Weitere', 'Other'), [...left]]].map(\n      ([name, roles]) =>\n        html`<section key=${name}>\n            <h3>${name}</h3>\n            <div class=\"sb-grid\">\n              ${roles.map(\n              (role) =>\n                html`<div key=${role} class=\"sb-token\">\n                    <div class=\"sb-swatch\" style=${{ background: `var(--dv-color-${role})` }}></div>\n                    <code>--dv-color-${role}</code><span>${colors[role]}</span>\n                  </div>`\n            )}\n            </div>\n          </section>`\n    )}\n    </div>`;\n};"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

@@ -1,0 +1,17 @@
+{
+  "components": {
+    "overview-themes--docs": {
+      "id": "overview-themes--docs",
+      "name": "overview-themes--docs",
+      "docs": {
+        "overview-themes--docs": {
+          "id": "overview-themes--docs",
+          "name": "Docs",
+          "path": "./stories/overview/Themes.mdx",
+          "title": "Overview/Themes",
+          "content": "import { Meta } from '@storybook/addon-docs/blocks';\n\nimport { Page } from '../../.storybook/page.js';\n\n<Meta title=\"Overview/Themes\" />\n\n<Page title=\"Overview/Themes\" />\n"
+        }
+      }
+    }
+  }
+}

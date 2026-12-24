@@ -1,0 +1,20 @@
+{
+  "components": {
+    "foundations-theme-comparison": {
+      "id": "foundations-theme-comparison",
+      "name": "Themecomparison",
+      "path": "./stories/foundations/ThemeComparison.stories.js",
+      "stories": {
+        "foundations-theme-comparison--side-by-side": {
+          "id": "foundations-theme-comparison--side-by-side",
+          "name": "Side By Side",
+          "snippet": "const SideBySide = (_, context) => {\n  const t = words(context);\n  return html`<div class=\"sb-grid\">\n      ${themeCatalog.map(\n      (theme) =>\n        html`<section key=${theme.id} class=\"sb-theme\" ...${{ [docuvateThemeAttribute]: theme.id }}>\n          <h3>${theme.label}</h3>\n          <p class=\"muted\">${t('Fällig am 14. März', 'Due on 14 March')}</p>\n          <div class=\"sb-row\"><${Badge} tone=\"ok\">${t('Bereit', 'Ready')}</${Badge}><${Badge} tone=\"warn\">${t('Unsicher', 'Uncertain')}</${Badge}></div>\n          <${Field} label=${t('Titel', 'Title')} hint=${t('So finden Sie es wieder.', 'This is how you find it again.')}><input defaultValue=${t('Rechnung Stadtwerke', 'City utilities invoice')} /></${Field}>\n          <div class=\"sb-row\"><${Switch} on=${true} set=${() => {}} label=${t('Erinnerung', 'Reminder') + ', ' + theme.label} />${t('Erinnerung', 'Reminder')}</div>\n          <div class=\"sb-row\"><${Btn} kind=\"primary\">${t('Speichern', 'Save')}</${Btn}><${Btn}>${t('Abbrechen', 'Cancel')}</${Btn}></div>\n        </section>`\n    )}\n    </div>`;\n};",
+          "template": [
+            "const SideBySide = (_, context) => {\n  const t = words(context);\n  return html`<div class=\"sb-grid\">\n      ${themeCatalog.map(\n      (theme) =>\n        html`<section key=${theme.id} class=\"sb-theme\" ...${{ [docuvateThemeAttribute]: theme.id }}>\n          <h3>${theme.label}</h3>\n          <p class=\"muted\">${t('Fällig am 14. März', 'Due on 14 March')}</p>\n          <div class=\"sb-row\"><${Badge} tone=\"ok\">${t('Bereit', 'Ready')}</${Badge}><${Badge} tone=\"warn\">${t('Unsicher', 'Uncertain')}</${Badge}></div>\n          <${Field} label=${t('Titel', 'Title')} hint=${t('So finden Sie es wieder.', 'This is how you find it again.')}><input defaultValue=${t('Rechnung Stadtwerke', 'City utilities invoice')} /></${Field}>\n          <div class=\"sb-row\"><${Switch} on=${true} set=${() => {}} label=${t('Erinnerung', 'Reminder') + ', ' + theme.label} />${t('Erinnerung', 'Reminder')}</div>\n          <div class=\"sb-row\"><${Btn} kind=\"primary\">${t('Speichern', 'Save')}</${Btn}><${Btn}>${t('Abbrechen', 'Cancel')}</${Btn}></div>\n        </section>`\n    )}\n    </div>`;\n};"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

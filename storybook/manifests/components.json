@@ -1,0 +1,149 @@
+{
+  "v": 1,
+  "components": {
+    "foundations-colour": {
+      "id": "foundations-colour",
+      "name": "Colour",
+      "docgen": {
+        "$ref": "../services/core/docgen/foundations-colour.json#/components/foundations-colour"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/foundations-colour.json#/components/foundations-colour"
+      }
+    },
+    "foundations-typography": {
+      "id": "foundations-typography",
+      "name": "Typography",
+      "docgen": {
+        "$ref": "../services/core/docgen/foundations-typography.json#/components/foundations-typography"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/foundations-typography.json#/components/foundations-typography"
+      }
+    },
+    "foundations-space-shape-and-motion": {
+      "id": "foundations-space-shape-and-motion",
+      "name": "Space,shapeandmotion",
+      "docgen": {
+        "$ref": "../services/core/docgen/foundations-space-shape-and-motion.json#/components/foundations-space-shape-and-motion"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/foundations-space-shape-and-motion.json#/components/foundations-space-shape-and-motion"
+      }
+    },
+    "foundations-icons": {
+      "id": "foundations-icons",
+      "name": "Icons",
+      "docgen": {
+        "$ref": "../services/core/docgen/foundations-icons.json#/components/foundations-icons"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/foundations-icons.json#/components/foundations-icons"
+      }
+    },
+    "foundations-theme-comparison": {
+      "id": "foundations-theme-comparison",
+      "name": "Themecomparison",
+      "docgen": {
+        "$ref": "../services/core/docgen/foundations-theme-comparison.json#/components/foundations-theme-comparison"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/foundations-theme-comparison.json#/components/foundations-theme-comparison"
+      }
+    },
+    "forms-button": {
+      "id": "forms-button",
+      "name": "Button",
+      "docgen": {
+        "$ref": "../services/core/docgen/forms-button.json#/components/forms-button"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/forms-button.json#/components/forms-button"
+      }
+    },
+    "forms-choice": {
+      "id": "forms-choice",
+      "name": "Choice",
+      "docgen": {
+        "$ref": "../services/core/docgen/forms-choice.json#/components/forms-choice"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/forms-choice.json#/components/forms-choice"
+      }
+    },
+    "forms-field": {
+      "id": "forms-field",
+      "name": "Field",
+      "docgen": {
+        "$ref": "../services/core/docgen/forms-field.json#/components/forms-field"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/forms-field.json#/components/forms-field"
+      }
+    },
+    "information-empty-state": {
+      "id": "information-empty-state",
+      "name": "Emptystate",
+      "docgen": {
+        "$ref": "../services/core/docgen/information-empty-state.json#/components/information-empty-state"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/information-empty-state.json#/components/information-empty-state"
+      }
+    },
+    "information-status": {
+      "id": "information-status",
+      "name": "Status",
+      "docgen": {
+        "$ref": "../services/core/docgen/information-status.json#/components/information-status"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/information-status.json#/components/information-status"
+      }
+    },
+    "overlays-dialog": {
+      "id": "overlays-dialog",
+      "name": "Dialog",
+      "docgen": {
+        "$ref": "../services/core/docgen/overlays-dialog.json#/components/overlays-dialog"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/overlays-dialog.json#/components/overlays-dialog"
+      }
+    },
+    "overlays-menu": {
+      "id": "overlays-menu",
+      "name": "Menu",
+      "docgen": {
+        "$ref": "../services/core/docgen/overlays-menu.json#/components/overlays-menu"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/overlays-menu.json#/components/overlays-menu"
+      }
+    },
+    "layout-page": {
+      "id": "layout-page",
+      "name": "Page",
+      "docgen": {
+        "$ref": "../services/core/docgen/layout-page.json#/components/layout-page"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/layout-page.json#/components/layout-page"
+      }
+    },
+    "patterns-document-panel": {
+      "id": "patterns-document-panel",
+      "name": "Documentpanel",
+      "docgen": {
+        "$ref": "../services/core/docgen/patterns-document-panel.json#/components/patterns-document-panel"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/patterns-document-panel.json#/components/patterns-document-panel"
+      }
+    }
+  },
+  "meta": {
+    "docgen": "react-component-meta",
+    "durationMs": 0
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "components": {
+    "foundations-colour": {
+      "id": "foundations-colour",
+      "path": "./stories/foundations/Colour.stories.js",
+      "name": "Colour",
+      "jsDocTags": {},
+      "error": {
+        "name": "No component found",
+        "message": "We could not detect the component from your story file. Specify meta.component.\nstories/foundations/Colour.stories.js: (20:0)\n> 20 | export default {\n     | ^\n\n./stories/foundations/Colour.stories.js:\n// SPDX-FileCopyrightText: 2026 Thomas Faust\n// SPDX-License-Identifier: LicenseRef-Docuvate-SUL-1.0\nimport { themeCatalog } from '@docuvate/tokens';\nimport { html } from '@docuvate/web-next/src/lib/html.js';\n\nimport { words } from '../../.storybook/globals.js';\n\n/** Families in the order they matter; a role that fits none is shown at the end. */\nconst GROUPS = [\n  ['Flächen', 'Surfaces', /^(bg|paper|scene-bg|scrim|overlay-)/],\n  ['Text', 'Text', /^text/],\n  ['Rahmen und Fokus', 'Borders and focus', /^(border|focus)/],\n  ['Akzent', 'Accent', /^(accent|on-accent)/],\n  ['Status', 'Status', /^(ok|warn|danger|error|on-danger|inbox|suggest|progress)/],\n  ['Objekte im Dokument', 'Objects in a document', /^object-/],\n  ['Labels', 'Labels', /^(label|chip|tag)/],\n  ['Diagramme', 'Charts', /^chart-/],\n];\n\nexport default {\n  title: 'Foundations/Colour',\n};\n\nexport const Roles = {\n  parameters: { text: { de: ['Farbrollen'], en: ['Colour roles'] } },\n  render: (_, { globals }) => {\n    const t = words({ globals });\n    const { colors } = themeCatalog.find((t) => t.id === globals.theme) ?? themeCatalog[0];\n    const left = new Set(Object.keys(colors));\n    const groups = GROUPS.map(([de, en, match]) => {\n      const roles = [...left].filter((role) => match.test(role));\n      roles.forEach((role) => left.delete(role));\n      return [t(de, en), roles];\n    });\n    return html`<div class=\"sb-stack\">\n      ${[...groups, [t('Weitere', 'Other'), [...left]]].map(\n        ([name, roles]) =>\n          html`<section key=${name}>\n            <h3>${name}</h3>\n            <div class=\"sb-grid\">\n              ${roles.map(\n                (role) =>\n                  html`<div key=${role} class=\"sb-token\">\n                    <div class=\"sb-swatch\" style=${{ background: `var(--dv-color-${role})` }}></div>\n                    <code>--dv-color-${role}</code><span>${colors[role]}</span>\n                  </div>`\n              )}\n            </div>\n          </section>`\n      )}\n    </div>`;\n  },\n};\n"
+      }
+    }
+  }
+}

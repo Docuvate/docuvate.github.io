@@ -1,0 +1,17 @@
+{
+  "components": {
+    "overview-voice-and-tone--docs": {
+      "id": "overview-voice-and-tone--docs",
+      "name": "overview-voice-and-tone--docs",
+      "docs": {
+        "overview-voice-and-tone--docs": {
+          "id": "overview-voice-and-tone--docs",
+          "name": "Docs",
+          "path": "./stories/overview/VoiceAndTone.mdx",
+          "title": "Overview/Voice and tone",
+          "content": "import { Meta } from '@storybook/addon-docs/blocks';\n\nimport { Page } from '../../.storybook/page.js';\n\n<Meta title=\"Overview/Voice and tone\" />\n\n<Page title=\"Overview/Voice and tone\" />\n"
+        }
+      }
+    }
+  }
+}

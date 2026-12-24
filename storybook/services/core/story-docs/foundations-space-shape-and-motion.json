@@ -1,0 +1,60 @@
+{
+  "components": {
+    "foundations-space-shape-and-motion": {
+      "id": "foundations-space-shape-and-motion",
+      "name": "Space,shapeandmotion",
+      "path": "./stories/foundations/Shape.stories.js",
+      "stories": {
+        "foundations-space-shape-and-motion--spacing": {
+          "id": "foundations-space-shape-and-motion--spacing",
+          "name": "Spacing",
+          "error": {
+            "name": "SyntaxError",
+            "message": "Expected render to be an arrow function or function expression\nstories/foundations/Shape.stories.js: (37:10)\n> 37 |   render: table(\n     |           ^"
+          }
+        },
+        "foundations-space-shape-and-motion--control-sizes": {
+          "id": "foundations-space-shape-and-motion--control-sizes",
+          "name": "Control Sizes",
+          "error": {
+            "name": "SyntaxError",
+            "message": "Expected render to be an arrow function or function expression\nstories/foundations/Shape.stories.js: (44:10)\n> 44 |   render: table('control'),\n     |           ^"
+          }
+        },
+        "foundations-space-shape-and-motion--radii": {
+          "id": "foundations-space-shape-and-motion--radii",
+          "name": "Radii",
+          "error": {
+            "name": "SyntaxError",
+            "message": "Expected render to be an arrow function or function expression\nstories/foundations/Shape.stories.js: (48:10)\n> 48 |   render: boxes('radius', (v) => ({ borderRadius: v })),\n     |           ^"
+          }
+        },
+        "foundations-space-shape-and-motion--elevation": {
+          "id": "foundations-space-shape-and-motion--elevation",
+          "name": "Elevation",
+          "error": {
+            "name": "SyntaxError",
+            "message": "Expected render to be an arrow function or function expression\nstories/foundations/Shape.stories.js: (52:10)\n> 52 |   render: boxes('elevation', (v) => ({ boxShadow: v })),\n     |           ^"
+          }
+        },
+        "foundations-space-shape-and-motion--layers": {
+          "id": "foundations-space-shape-and-motion--layers",
+          "name": "Layers",
+          "error": {
+            "name": "SyntaxError",
+            "message": "Expected render to be an arrow function or function expression\nstories/foundations/Shape.stories.js: (56:10)\n> 56 |   render: table('z'),\n     |           ^"
+          }
+        },
+        "foundations-space-shape-and-motion--motion": {
+          "id": "foundations-space-shape-and-motion--motion",
+          "name": "Motion",
+          "error": {
+            "name": "SyntaxError",
+            "message": "Expected render to be an arrow function or function expression\nstories/foundations/Shape.stories.js: (60:10)\n> 60 |   render: table('motion'),\n     |           ^"
+          }
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

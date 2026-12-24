@@ -1,0 +1,17 @@
+{
+  "components": {
+    "overview-design-language--docs": {
+      "id": "overview-design-language--docs",
+      "name": "overview-design-language--docs",
+      "docs": {
+        "overview-design-language--docs": {
+          "id": "overview-design-language--docs",
+          "name": "Docs",
+          "path": "./stories/overview/DesignLanguage.mdx",
+          "title": "Overview/Design language",
+          "content": "import { Meta } from '@storybook/addon-docs/blocks';\n\nimport { Page } from '../../.storybook/page.js';\n\n<Meta title=\"Overview/Design language\" />\n\n<Page title=\"Overview/Design language\" />\n"
+        }
+      }
+    }
+  }
+}

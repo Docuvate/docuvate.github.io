@@ -58,13 +58,13 @@
             "bearerAuth": []
           }
         ],
-        "summary": "List personal access tokens",
+        "summary": "Zugriffsschlüssel auflisten",
         "tags": [
-          "access-tokens"
+          "Zugriffsschlüssel"
         ]
       },
       "post": {
-        "description": "The token is returned once and stored only as a hash.",
+        "description": "Der Schlüssel wird einmal ausgegeben und nur als Hash gespeichert.",
         "operationId": "createAccessToken",
         "parameters": [],
         "requestBody": {
@@ -130,9 +130,9 @@
             "bearerAuth": []
           }
         ],
-        "summary": "Create a personal access token for the API and MCP",
+        "summary": "Zugriffsschlüssel für API und MCP anlegen",
         "tags": [
-          "access-tokens"
+          "Zugriffsschlüssel"
         ]
       }
     },
@@ -202,9 +202,9 @@
             "bearerAuth": []
           }
         ],
-        "summary": "Revoke a personal access token",
+        "summary": "Zugriffsschlüssel widerrufen",
         "tags": [
-          "access-tokens"
+          "Zugriffsschlüssel"
         ]
       }
     },
@@ -342,7 +342,7 @@
             "bearerAuth": []
           }
         ],
-        "summary": "Audit log: administration, access tokens and sign-ins (newest first)",
+        "summary": "Protokoll abrufen (neueste zuerst)",
         "tags": [
           "Benutzerverwaltung"
         ]
@@ -412,7 +412,7 @@
             "bearerAuth": []
           }
         ],
-        "summary": "Read passkey and OIDC sign-in settings (admin)",
+        "summary": "Anmeldeeinstellungen abrufen (Passkey, OIDC)",
         "tags": [
           "Benutzerverwaltung"
         ]
@@ -492,7 +492,7 @@
             "bearerAuth": []
           }
         ],
-        "summary": "Create an OIDC SSO provider (admin-managed)",
+        "summary": "OIDC-Anbieter anlegen",
         "tags": [
           "Benutzerverwaltung"
         ]
@@ -582,7 +582,7 @@
             "bearerAuth": []
           }
         ],
-        "summary": "Update an admin-managed OIDC provider",
+        "summary": "OIDC-Anbieter aktualisieren",
         "tags": [
           "Benutzerverwaltung"
         ]
@@ -653,7 +653,7 @@
             "bearerAuth": []
           }
         ],
-        "summary": "Delete an admin-managed OIDC provider",
+        "summary": "OIDC-Anbieter löschen",
         "tags": [
           "Benutzerverwaltung"
         ]
@@ -723,7 +723,7 @@
             "bearerAuth": []
           }
         ],
-        "summary": "Read instance password policy (admin)",
+        "summary": "Passwortregeln abrufen",
         "tags": [
           "Benutzerverwaltung"
         ]
@@ -801,7 +801,7 @@
             "bearerAuth": []
           }
         ],
-        "summary": "Update instance password policy (admin)",
+        "summary": "Passwortregeln speichern",
         "tags": [
           "Benutzerverwaltung"
         ]
@@ -827,7 +827,7 @@
             "name": "cursor",
             "required": false,
             "in": "query",
-            "description": "Opaque keyset cursor from a previous response",
+            "description": "Cursor aus einer vorherigen Antwort",
             "schema": {
               "type": "string"
             }
@@ -1152,7 +1152,7 @@
             "bearerAuth": []
           }
         ],
-        "summary": "Set a per-tenant feature flag override",
+        "summary": "Funktion für einen Mandanten umschalten",
         "tags": [
           "Benutzerverwaltung"
         ]
@@ -1600,13 +1600,13 @@
             "bearerAuth": []
           }
         ],
-        "summary": "Connected agents",
+        "summary": "Agenten auflisten",
         "tags": [
-          "agents"
+          "Agenten"
         ]
       },
       "post": {
-        "description": "Returns the key of the agent once. It works on the MCP endpoint only.",
+        "description": "Gibt den Schlüssel des Agenten einmal aus. Er gilt nur für den MCP-Endpunkt.",
         "operationId": "createAgent",
         "parameters": [],
         "requestBody": {
@@ -1672,9 +1672,9 @@
             "bearerAuth": []
           }
         ],
-        "summary": "Connect an agent",
+        "summary": "Agent verbinden",
         "tags": [
-          "agents"
+          "Agenten"
         ]
       }
     },
@@ -1761,9 +1761,9 @@
             "bearerAuth": []
           }
         ],
-        "summary": "Accept or reject the result of an agent",
+        "summary": "Ergebnis annehmen oder ablehnen",
         "tags": [
-          "agents"
+          "Agenten"
         ]
       }
     },
@@ -1850,9 +1850,9 @@
             "bearerAuth": []
           }
         ],
-        "summary": "Change rights or access of an agent",
+        "summary": "Rechte oder Zugriff ändern",
         "tags": [
-          "agents"
+          "Agenten"
         ]
       },
       "delete": {
@@ -1920,9 +1920,9 @@
             "bearerAuth": []
           }
         ],
-        "summary": "Remove an agent and its key",
+        "summary": "Agent und Schlüssel entfernen",
         "tags": [
-          "agents"
+          "Agenten"
         ]
       }
     },
@@ -2002,9 +2002,9 @@
             "bearerAuth": []
           }
         ],
-        "summary": "Orders of an agent",
+        "summary": "Aufträge auflisten",
         "tags": [
-          "agents"
+          "Agenten"
         ]
       },
       "post": {
@@ -2089,9 +2089,9 @@
             "bearerAuth": []
           }
         ],
-        "summary": "Give an agent an order",
+        "summary": "Auftrag erteilen",
         "tags": [
-          "agents"
+          "Agenten"
         ]
       }
     },
@@ -2152,9 +2152,9 @@
             "bearerAuth": []
           }
         ],
-        "summary": "Automations and everything they can refer to",
+        "summary": "Automationen auflisten",
         "tags": [
-          "automations"
+          "Automationen"
         ]
       },
       "post": {
@@ -2230,9 +2230,9 @@
             "bearerAuth": []
           }
         ],
-        "summary": "Create an automation",
+        "summary": "Automation anlegen",
         "tags": [
-          "automations"
+          "Automationen"
         ]
       }
     },
@@ -2303,9 +2303,9 @@
             "bearerAuth": []
           }
         ],
-        "summary": "Open questions of automations and agent results waiting for approval",
+        "summary": "Offene Fragen und Freigaben auflisten",
         "tags": [
-          "automations"
+          "Automationen"
         ]
       }
     },
@@ -2385,9 +2385,9 @@
             "bearerAuth": []
           }
         ],
-        "summary": "Answer the question of an automation",
+        "summary": "Frage einer Automation beantworten",
         "tags": [
-          "automations"
+          "Automationen"
         ]
       }
     },
@@ -2474,9 +2474,9 @@
             "bearerAuth": []
           }
         ],
-        "summary": "Change an automation or switch it on or off",
+        "summary": "Automation ändern, ein- oder ausschalten",
         "tags": [
-          "automations"
+          "Automationen"
         ]
       },
       "delete": {
@@ -2544,9 +2544,9 @@
             "bearerAuth": []
           }
         ],
-        "summary": "Delete an automation",
+        "summary": "Automation löschen",
         "tags": [
-          "automations"
+          "Automationen"
         ]
       }
     },
@@ -2616,9 +2616,9 @@
             "bearerAuth": []
           }
         ],
-        "summary": "Apply an automation to documents that were already there",
+        "summary": "Auf vorhandene Dokumente anwenden",
         "tags": [
-          "automations"
+          "Automationen"
         ]
       }
     },
@@ -2698,9 +2698,9 @@
             "bearerAuth": []
           }
         ],
-        "summary": "What an automation has done",
+        "summary": "Verlauf einer Automation abrufen",
         "tags": [
-          "automations"
+          "Automationen"
         ]
       }
     },
@@ -2768,9 +2768,9 @@
             "bearerAuth": []
           }
         ],
-        "summary": "Whether a calendar link exists",
+        "summary": "Kalender-Link prüfen",
         "tags": [
-          "schemas"
+          "Fristen"
         ]
       },
       "post": {
@@ -2836,9 +2836,9 @@
             "bearerAuth": []
           }
         ],
-        "summary": "Create a calendar link (replaces and revokes the previous one); shown once",
+        "summary": "Kalender-Link anlegen oder ersetzen",
         "tags": [
-          "schemas"
+          "Fristen"
         ]
       },
       "delete": {
@@ -2897,9 +2897,9 @@
             "bearerAuth": []
           }
         ],
-        "summary": "Revoke the calendar link",
+        "summary": "Kalender-Link widerrufen",
         "tags": [
-          "schemas"
+          "Fristen"
         ]
       }
     },
@@ -2969,9 +2969,9 @@
             "bearerAuth": []
           }
         ],
-        "summary": "ICS calendar of deadlines for a private subscription link",
+        "summary": "Fristen als ICS-Kalender abrufen",
         "tags": [
-          "schemas"
+          "Fristen"
         ]
       }
     },
@@ -3259,7 +3259,7 @@
             "bearerAuth": []
           }
         ],
-        "summary": "Get connector installation",
+        "summary": "Connector-Installation abrufen",
         "tags": [
           "Verbindungen"
         ]
@@ -3346,7 +3346,7 @@
             "bearerAuth": []
           }
         ],
-        "summary": "Update connector installation",
+        "summary": "Connector-Installation aktualisieren",
         "tags": [
           "Verbindungen"
         ]
@@ -3738,7 +3738,7 @@
             "bearerAuth": []
           }
         ],
-        "summary": "Get Paperless connector settings (no secrets)",
+        "summary": "Paperless-Einstellungen abrufen",
         "tags": [
           "Verbindungen"
         ]
@@ -3819,7 +3819,7 @@
             "bearerAuth": []
           }
         ],
-        "summary": "Update Paperless connector installation",
+        "summary": "Paperless-Einstellungen speichern",
         "tags": [
           "Verbindungen"
         ]
@@ -3892,7 +3892,7 @@
             "bearerAuth": []
           }
         ],
-        "summary": "Preview Paperless import counts",
+        "summary": "Paperless-Import vorab zählen",
         "tags": [
           "Verbindungen"
         ]
@@ -3965,7 +3965,7 @@
             "bearerAuth": []
           }
         ],
-        "summary": "Start Paperless bulk import",
+        "summary": "Paperless-Import starten",
         "tags": [
           "Verbindungen"
         ]
@@ -4038,7 +4038,7 @@
             "bearerAuth": []
           }
         ],
-        "summary": "Get latest Paperless import run",
+        "summary": "Letzten Paperless-Import abrufen",
         "tags": [
           "Verbindungen"
         ]
@@ -4111,7 +4111,7 @@
             "bearerAuth": []
           }
         ],
-        "summary": "Retry failed documents from the latest Paperless import run",
+        "summary": "Fehlgeschlagene Dokumente erneut importieren",
         "tags": [
           "Verbindungen"
         ]
@@ -4193,7 +4193,7 @@
             "bearerAuth": []
           }
         ],
-        "summary": "Get Paperless import run status",
+        "summary": "Status eines Paperless-Imports abrufen",
         "tags": [
           "Verbindungen"
         ]
@@ -4276,7 +4276,7 @@
             "bearerAuth": []
           }
         ],
-        "summary": "Validate Paperless credentials for an installation",
+        "summary": "Paperless-Zugang einer Installation prüfen",
         "tags": [
           "Verbindungen"
         ]
@@ -4356,7 +4356,7 @@
             "bearerAuth": []
           }
         ],
-        "summary": "List remote source nodes for a connector installation",
+        "summary": "Quellordner einer Installation auflisten",
         "tags": [
           "Verbindungen"
         ]
@@ -4419,7 +4419,7 @@
             "bearerAuth": []
           }
         ],
-        "summary": "Google and Microsoft client credentials of the mail connectors (administrators)",
+        "summary": "OAuth-Zugänge für E-Mail auflisten",
         "tags": [
           "Verbindungen"
         ]
@@ -4505,7 +4505,7 @@
             "bearerAuth": []
           }
         ],
-        "summary": "Store the client credentials of Google or Microsoft (administrators)",
+        "summary": "OAuth-Zugang für E-Mail speichern",
         "tags": [
           "Verbindungen"
         ]
@@ -4579,7 +4579,7 @@
             "bearerAuth": []
           }
         ],
-        "summary": "Remove client credentials entered in the app (administrators)",
+        "summary": "OAuth-Zugang für E-Mail entfernen",
         "tags": [
           "Verbindungen"
         ]
@@ -4824,7 +4824,7 @@
             "bearerAuth": []
           }
         ],
-        "summary": "Validate Paperless-ngx credentials",
+        "summary": "Paperless-Zugang prüfen",
         "tags": [
           "Verbindungen"
         ]
@@ -4894,7 +4894,7 @@
             "bearerAuth": []
           }
         ],
-        "summary": "Probe remote SFTP host key fingerprint",
+        "summary": "SFTP-Host-Schlüssel abfragen",
         "tags": [
           "Verbindungen"
         ]
@@ -5073,7 +5073,7 @@
             "bearerAuth": []
           }
         ],
-        "summary": "Preview remote source nodes before saving credentials",
+        "summary": "Quellordner vor dem Speichern ansehen",
         "tags": [
           "Verbindungen"
         ]
@@ -5143,9 +5143,9 @@
             "bearerAuth": []
           }
         ],
-        "summary": "Get personal dashboard layout",
+        "summary": "Eigene Übersicht abrufen",
         "tags": [
-          "workspace"
+          "Ansichten"
         ]
       },
       "put": {
@@ -5221,9 +5221,9 @@
             "bearerAuth": []
           }
         ],
-        "summary": "Replace personal dashboard layout",
+        "summary": "Eigene Übersicht ersetzen",
         "tags": [
-          "workspace"
+          "Ansichten"
         ]
       }
     },
@@ -5284,9 +5284,9 @@
             "bearerAuth": []
           }
         ],
-        "summary": "Whether the current user is an installation admin (ADR 019)",
+        "summary": "Eigene Administratorrechte prüfen",
         "tags": [
-          "workspace"
+          "Ansichten"
         ]
       }
     },
@@ -5354,9 +5354,9 @@
             "bearerAuth": []
           }
         ],
-        "summary": "Installation default dashboard template",
+        "summary": "Standardübersicht abrufen",
         "tags": [
-          "workspace"
+          "Ansichten"
         ]
       },
       "put": {
@@ -5432,9 +5432,9 @@
             "bearerAuth": []
           }
         ],
-        "summary": "Set installation default dashboard (admin)",
+        "summary": "Standardübersicht festlegen",
         "tags": [
-          "workspace"
+          "Ansichten"
         ]
       }
     },
@@ -5502,9 +5502,9 @@
             "bearerAuth": []
           }
         ],
-        "summary": "Dashboard document statistics",
+        "summary": "Dokumentstatistik abrufen",
         "tags": [
-          "workspace"
+          "Ansichten"
         ]
       }
     },
@@ -5605,9 +5605,9 @@
             "bearerAuth": []
           }
         ],
-        "summary": "Limited document rows for dashboard widgets",
+        "summary": "Dokumentvorschau für Widgets abrufen",
         "tags": [
-          "workspace"
+          "Ansichten"
         ]
       }
     },
@@ -5675,9 +5675,9 @@
             "bearerAuth": []
           }
         ],
-        "summary": "E-mail reminder settings",
+        "summary": "E-Mail-Erinnerungen abrufen",
         "tags": [
-          "schemas"
+          "Fristen"
         ]
       },
       "put": {
@@ -5753,9 +5753,9 @@
             "bearerAuth": []
           }
         ],
-        "summary": "Turn e-mail reminders for deadlines on or off, or set the time zone",
+        "summary": "E-Mail-Erinnerungen einstellen",
         "tags": [
-          "schemas"
+          "Fristen"
         ]
       }
     },
@@ -5823,15 +5823,15 @@
             "bearerAuth": []
           }
         ],
-        "summary": "Due dates, notice deadlines and other dated values with a field role in a range",
+        "summary": "Fristen in einem Zeitraum auflisten",
         "tags": [
-          "schemas"
+          "Fristen"
         ]
       }
     },
     "/document-pipeline/modules": {
       "get": {
-        "description": "Read-only module descriptors for OCR and post-OCR steps (order not persisted yet).",
+        "description": "Beschreibung der Schritte für und nach der Texterkennung, nur lesend.",
         "operationId": "listDocumentPipelineModules",
         "parameters": [],
         "responses": {
@@ -5908,7 +5908,7 @@
             "name": "fieldFilters",
             "required": false,
             "in": "query",
-            "description": "JSON array of { fieldKey, valueText } recognized field filters (AND).",
+            "description": "JSON-Array aus { fieldKey, valueText }, alle Filter müssen zutreffen.",
             "schema": {
               "type": "string"
             }
@@ -5917,7 +5917,7 @@
             "name": "withoutNonInboxLabel",
             "required": false,
             "in": "query",
-            "description": "When true, only documents without a non-inbox label are returned.",
+            "description": "Bei true nur Dokumente, die außer dem Eingang kein Label haben.",
             "schema": {
               "type": "boolean"
             }
@@ -5926,7 +5926,7 @@
             "name": "unfiled",
             "required": false,
             "in": "query",
-            "description": "When true, only documents without a folder assignment are returned.",
+            "description": "Bei true nur Dokumente ohne Ordner.",
             "schema": {
               "type": "boolean"
             }
@@ -5935,7 +5935,7 @@
             "name": "inbox",
             "required": false,
             "in": "query",
-            "description": "When true, only documents in the inbox label are returned.",
+            "description": "Bei true nur Dokumente im Eingang.",
             "schema": {
               "type": "boolean"
             }
@@ -5944,7 +5944,7 @@
             "name": "includeTagSuggestions",
             "required": false,
             "in": "query",
-            "description": "When true, include open tag suggestions on each document.",
+            "description": "Bei true enthält jedes Dokument seine offenen Label-Vorschläge.",
             "schema": {
               "type": "boolean"
             }
@@ -5953,7 +5953,7 @@
             "name": "limit",
             "required": false,
             "in": "query",
-            "description": "Maximum documents per page (default 50, max 200).",
+            "description": "Dokumente je Seite (Standard 50, höchstens 200).",
             "schema": {
               "minimum": 1,
               "maximum": 200,
@@ -5965,7 +5965,7 @@
             "name": "cursor",
             "required": false,
             "in": "query",
-            "description": "Opaque cursor from a previous response `nextCursor` for the next page.",
+            "description": "Wert aus `nextCursor` der vorherigen Antwort für die nächste Seite.",
             "schema": {
               "type": "string"
             }
@@ -6338,7 +6338,7 @@
             "name": "fieldFilters",
             "required": false,
             "in": "query",
-            "description": "JSON array of { fieldKey, valueText } recognized field filters (AND).",
+            "description": "JSON-Array aus { fieldKey, valueText }, alle Filter müssen zutreffen.",
             "schema": {
               "type": "string"
             }
@@ -6347,7 +6347,7 @@
             "name": "withoutNonInboxLabel",
             "required": false,
             "in": "query",
-            "description": "When true, only documents without a non-inbox label are returned.",
+            "description": "Bei true nur Dokumente, die außer dem Eingang kein Label haben.",
             "schema": {
               "type": "boolean"
             }
@@ -6356,7 +6356,7 @@
             "name": "unfiled",
             "required": false,
             "in": "query",
-            "description": "When true, only documents without a folder assignment are returned.",
+            "description": "Bei true nur Dokumente ohne Ordner.",
             "schema": {
               "type": "boolean"
             }
@@ -6365,7 +6365,7 @@
             "name": "inbox",
             "required": false,
             "in": "query",
-            "description": "When true, only documents in the inbox label are returned.",
+            "description": "Bei true nur Dokumente im Eingang.",
             "schema": {
               "type": "boolean"
             }
@@ -6374,7 +6374,7 @@
             "name": "includeTagSuggestions",
             "required": false,
             "in": "query",
-            "description": "When true, include open tag suggestions on each document.",
+            "description": "Bei true enthält jedes Dokument seine offenen Label-Vorschläge.",
             "schema": {
               "type": "boolean"
             }
@@ -6383,7 +6383,7 @@
             "name": "limit",
             "required": false,
             "in": "query",
-            "description": "Maximum documents per page (default 50, max 200).",
+            "description": "Dokumente je Seite (Standard 50, höchstens 200).",
             "schema": {
               "minimum": 1,
               "maximum": 200,
@@ -6395,7 +6395,7 @@
             "name": "cursor",
             "required": false,
             "in": "query",
-            "description": "Opaque cursor from a previous response `nextCursor` for the next page.",
+            "description": "Wert aus `nextCursor` der vorherigen Antwort für die nächste Seite.",
             "schema": {
               "type": "string"
             }
@@ -6404,7 +6404,7 @@
             "name": "format",
             "required": true,
             "in": "query",
-            "description": "Download format for field values.",
+            "description": "Dateiformat für die Feldwerte.",
             "schema": {
               "type": "string",
               "enum": [
@@ -6417,7 +6417,7 @@
             "name": "ids",
             "required": false,
             "in": "query",
-            "description": "Optional comma-separated document UUIDs; when set, list filters are ignored.",
+            "description": "Dokument-IDs, durch Komma getrennt. Damit gelten die Listenfilter nicht.",
             "schema": {
               "type": "string"
             }
@@ -6599,7 +6599,7 @@
             "bearerAuth": []
           }
         ],
-        "summary": "Export field values for the current library filter (or selected ids) as CSV or JSON",
+        "summary": "Feldwerte als CSV oder JSON exportieren",
         "tags": [
           "Dokumente"
         ]
@@ -6679,7 +6679,7 @@
             "bearerAuth": []
           }
         ],
-        "summary": "Move documents to a folder",
+        "summary": "Dokumente in einen Ordner verschieben",
         "tags": [
           "Dokumente"
         ]
@@ -6742,7 +6742,7 @@
             "bearerAuth": []
           }
         ],
-        "summary": "Tag suggestions batch endpoint does not support GET",
+        "summary": "Nicht unterstützt, bitte POST verwenden",
         "tags": [
           "Dokumente"
         ]
@@ -6820,7 +6820,7 @@
             "bearerAuth": []
           }
         ],
-        "summary": "Load open tag suggestions for multiple documents (batch)",
+        "summary": "Label-Vorschläge gesammelt laden",
         "tags": [
           "Dokumente"
         ]
@@ -6909,7 +6909,7 @@
             "bearerAuth": []
           }
         ],
-        "summary": "One-click label correction with immediate SPARK propagation",
+        "summary": "Label korrigieren",
         "tags": [
           "Dokumente"
         ]
@@ -6996,7 +6996,7 @@
             "bearerAuth": []
           }
         ],
-        "summary": "Undo a label correction within the grace window",
+        "summary": "Label-Korrektur zurücknehmen",
         "tags": [
           "Dokumente"
         ]
@@ -7670,7 +7670,7 @@
             "bearerAuth": []
           }
         ],
-        "summary": "Create, move or remove a manual structure block (heading, text, image)",
+        "summary": "Strukturblock anlegen, verschieben, entfernen",
         "tags": [
           "Dokumente"
         ]
@@ -7748,7 +7748,7 @@
             "bearerAuth": []
           }
         ],
-        "summary": "Inhalt",
+        "summary": "Dokumentinhalt abrufen",
         "tags": [
           "Dokumente"
         ]
@@ -7837,7 +7837,7 @@
             "bearerAuth": []
           }
         ],
-        "summary": "Create or update a field region correction",
+        "summary": "Feldkorrektur speichern",
         "tags": [
           "Dokumente"
         ]
@@ -7924,7 +7924,7 @@
             "bearerAuth": []
           }
         ],
-        "summary": "Withdraw a field correction",
+        "summary": "Feldkorrektur zurücknehmen",
         "tags": [
           "Dokumente"
         ]
@@ -7996,7 +7996,7 @@
             "bearerAuth": []
           }
         ],
-        "summary": "Duplikat-Kandidaten",
+        "summary": "Duplikat-Kandidaten auflisten",
         "tags": [
           "Dokumente"
         ]
@@ -8148,7 +8148,7 @@
             "bearerAuth": []
           }
         ],
-        "summary": "Duplikat-Stack",
+        "summary": "Duplikat-Stack abrufen",
         "tags": [
           "Dokumente"
         ]
@@ -8408,7 +8408,7 @@
             "bearerAuth": []
           }
         ],
-        "summary": "Duplicate Stack Restore Pair",
+        "summary": "Duplikat-Stack: Paar wiederherstellen",
         "tags": [
           "Dokumente"
         ]
@@ -8570,7 +8570,7 @@
             "bearerAuth": []
           }
         ],
-        "summary": "Thumbnail for an extracted document image",
+        "summary": "Vorschaubild eines erkannten Bildes",
         "tags": [
           "Dokumente"
         ]
@@ -8916,7 +8916,7 @@
             "bearerAuth": []
           }
         ],
-        "summary": "Confirm a field value without recording a correction",
+        "summary": "Feldwert bestätigen",
         "tags": [
           "Dokumente"
         ]
@@ -8995,7 +8995,7 @@
             "bearerAuth": []
           }
         ],
-        "summary": "Active field suggestion decisions (rejects) for a document",
+        "summary": "Abgelehnte Feldvorschläge auflisten",
         "tags": [
           "Dokumente"
         ]
@@ -9090,7 +9090,7 @@
             "bearerAuth": []
           }
         ],
-        "summary": "Per-page SSIM metrics for layout reconstruction compare",
+        "summary": "Layoutvergleich: Werte je Seite",
         "tags": [
           "Dokumente"
         ]
@@ -9185,7 +9185,7 @@
             "bearerAuth": []
           }
         ],
-        "summary": "Raster compare payload for one layout reconstruction page",
+        "summary": "Layoutvergleich: eine Seite abrufen",
         "tags": [
           "Dokumente"
         ]
@@ -9264,7 +9264,7 @@
             "bearerAuth": []
           }
         ],
-        "summary": "SSIM category and page count for layout reconstruction compare",
+        "summary": "Layoutvergleich: Zusammenfassung",
         "tags": [
           "Dokumente"
         ]
@@ -9343,7 +9343,7 @@
             "bearerAuth": []
           }
         ],
-        "summary": "Rendered layout HTML",
+        "summary": "Layout als HTML abrufen",
         "tags": [
           "Dokumente"
         ]
@@ -9422,7 +9422,7 @@
             "bearerAuth": []
           }
         ],
-        "summary": "Layout IR for document re-render",
+        "summary": "Layoutmodell abrufen",
         "tags": [
           "Dokumente"
         ]
@@ -9507,7 +9507,7 @@
             "bearerAuth": []
           }
         ],
-        "summary": "Typst source for layout export",
+        "summary": "Layout als Typst-Quelltext abrufen",
         "tags": [
           "Dokumente"
         ]
@@ -9595,7 +9595,7 @@
             "bearerAuth": []
           }
         ],
-        "summary": "Layout IR tokens for a document page",
+        "summary": "Textbausteine einer Seite auflisten",
         "tags": [
           "Dokumente"
         ]
@@ -9677,7 +9677,7 @@
             "bearerAuth": []
           }
         ],
-        "summary": "Field values proposed for review, with their source box",
+        "summary": "Vorgeschlagene Feldwerte auflisten",
         "tags": [
           "Dokumente"
         ]
@@ -9764,7 +9764,7 @@
             "bearerAuth": []
           }
         ],
-        "summary": "Take over a proposed value",
+        "summary": "Vorgeschlagenen Wert übernehmen",
         "tags": [
           "Dokumente"
         ]
@@ -9851,7 +9851,7 @@
             "bearerAuth": []
           }
         ],
-        "summary": "Dismiss a proposed value",
+        "summary": "Vorgeschlagenen Wert verwerfen",
         "tags": [
           "Dokumente"
         ]
@@ -9930,7 +9930,7 @@
             "bearerAuth": []
           }
         ],
-        "summary": "Per-page orientation transforms",
+        "summary": "Seitenausrichtung auflisten",
         "tags": [
           "Dokumente"
         ]
@@ -10017,7 +10017,7 @@
             "bearerAuth": []
           }
         ],
-        "summary": "Persist a manual page orientation (no re-OCR)",
+        "summary": "Seitenausrichtung speichern",
         "tags": [
           "Dokumente"
         ]
@@ -10089,7 +10089,7 @@
             "bearerAuth": []
           }
         ],
-        "summary": "PDF preview for office uploads",
+        "summary": "PDF-Vorschau für Office-Dateien abrufen",
         "tags": [
           "Dokumente"
         ]
@@ -10182,7 +10182,7 @@
             "bearerAuth": []
           }
         ],
-        "summary": "Active document regions",
+        "summary": "Bereiche eines Dokuments auflisten",
         "tags": [
           "Dokumente"
         ]
@@ -10271,7 +10271,7 @@
             "bearerAuth": []
           }
         ],
-        "summary": "Create or update a table region correction",
+        "summary": "Tabellenkorrektur speichern",
         "tags": [
           "Dokumente"
         ]
@@ -10358,7 +10358,7 @@
             "bearerAuth": []
           }
         ],
-        "summary": "Withdraw a table correction",
+        "summary": "Tabellenkorrektur zurücknehmen",
         "tags": [
           "Dokumente"
         ]
@@ -10462,7 +10462,7 @@
             "name": "cursor",
             "required": false,
             "in": "query",
-            "description": "Opaque keyset cursor from a previous response",
+            "description": "Cursor aus einer vorherigen Antwort",
             "schema": {
               "type": "string"
             }
@@ -10537,9 +10537,9 @@
             "bearerAuth": []
           }
         ],
-        "summary": "List duplicate suggestion sets",
+        "summary": "Duplikat-Gruppen auflisten",
         "tags": [
-          "duplicates"
+          "Duplikate"
         ]
       }
     },
@@ -10607,9 +10607,9 @@
             "bearerAuth": []
           }
         ],
-        "summary": "Apply duplicate set decisions in batch",
+        "summary": "Mehrere Entscheidungen anwenden",
         "tags": [
-          "duplicates"
+          "Duplikate"
         ]
       }
     },
@@ -10686,9 +10686,9 @@
             "bearerAuth": []
           }
         ],
-        "summary": "Keep newest document and archive other set members",
+        "summary": "Neuestes behalten, übrige archivieren",
         "tags": [
-          "duplicates"
+          "Duplikate"
         ]
       }
     },
@@ -10765,9 +10765,9 @@
             "bearerAuth": []
           }
         ],
-        "summary": "Dismiss duplicate set (not duplicates)",
+        "summary": "Gruppe verwerfen (keine Duplikate)",
         "tags": [
-          "duplicates"
+          "Duplikate"
         ]
       }
     },
@@ -10916,7 +10916,7 @@
             "bearerAuth": []
           }
         ],
-        "summary": "List extraction schemas",
+        "summary": "Schemas auflisten",
         "tags": [
           "Einstellungen"
         ]
@@ -10994,7 +10994,7 @@
             "bearerAuth": []
           }
         ],
-        "summary": "Create an extraction schema",
+        "summary": "Schema anlegen",
         "tags": [
           "Einstellungen"
         ]
@@ -11073,7 +11073,7 @@
             "bearerAuth": []
           }
         ],
-        "summary": "Get an extraction schema",
+        "summary": "Schema abrufen",
         "tags": [
           "Einstellungen"
         ]
@@ -11160,7 +11160,7 @@
             "bearerAuth": []
           }
         ],
-        "summary": "Update name, description or draft of an extraction schema",
+        "summary": "Schema oder Entwurf aktualisieren",
         "tags": [
           "Einstellungen"
         ]
@@ -11230,7 +11230,7 @@
             "bearerAuth": []
           }
         ],
-        "summary": "Delete an extraction schema",
+        "summary": "Schema löschen",
         "tags": [
           "Einstellungen"
         ]
@@ -11319,7 +11319,7 @@
             "bearerAuth": []
           }
         ],
-        "summary": "Make an earlier version active again",
+        "summary": "Frühere Version wieder aktivieren",
         "tags": [
           "Einstellungen"
         ]
@@ -11410,7 +11410,7 @@
             "bearerAuth": []
           }
         ],
-        "summary": "Structured data of the documents a schema applies to (current or published)",
+        "summary": "Daten eines Schemas abrufen",
         "tags": [
           "Einstellungen"
         ]
@@ -11499,7 +11499,7 @@
             "bearerAuth": []
           }
         ],
-        "summary": "Publish current values of documents as immutable revisions",
+        "summary": "Daten eines Schemas veröffentlichen",
         "tags": [
           "Einstellungen"
         ]
@@ -11579,7 +11579,7 @@
             "bearerAuth": []
           }
         ],
-        "summary": "Published revisions of one document for a schema",
+        "summary": "Veröffentlichte Fassungen auflisten",
         "tags": [
           "Einstellungen"
         ]
@@ -11658,7 +11658,7 @@
             "bearerAuth": []
           }
         ],
-        "summary": "Stop recognition for the schema",
+        "summary": "Schema deaktivieren",
         "tags": [
           "Einstellungen"
         ]
@@ -11747,7 +11747,7 @@
             "bearerAuth": []
           }
         ],
-        "summary": "Publish the draft as a new active version",
+        "summary": "Entwurf als neue Version veröffentlichen",
         "tags": [
           "Einstellungen"
         ]
@@ -11826,7 +11826,7 @@
             "bearerAuth": []
           }
         ],
-        "summary": "Extraction quality per field, measured on confirmations and corrections",
+        "summary": "Erkennungsqualität je Feld abrufen",
         "tags": [
           "Einstellungen"
         ]
@@ -11896,9 +11896,9 @@
             "bearerAuth": []
           }
         ],
-        "summary": "Current field values of all documents, in pages of 500",
+        "summary": "Feldwerte aller Dokumente auflisten",
         "tags": [
-          "schemas"
+          "Fristen"
         ]
       }
     },
@@ -12308,7 +12308,7 @@
             "name": "cursor",
             "required": false,
             "in": "query",
-            "description": "Opaque keyset cursor from a previous response",
+            "description": "Cursor aus einer vorherigen Antwort",
             "schema": {
               "type": "string"
             }
@@ -12374,7 +12374,7 @@
             "bearerAuth": []
           }
         ],
-        "summary": "Ready-document label assignment inventory (paginated documents)",
+        "summary": "Label-Bestand je Dokument auflisten",
         "tags": [
           "Labels"
         ]
@@ -12444,7 +12444,7 @@
             "bearerAuth": []
           }
         ],
-        "summary": "Label assignment inventory aggregates without document rows",
+        "summary": "Label-Bestand zusammenfassen",
         "tags": [
           "Labels"
         ]
@@ -12514,7 +12514,7 @@
             "bearerAuth": []
           }
         ],
-        "summary": "Zuordnung",
+        "summary": "Label-Karte abrufen",
         "tags": [
           "Labels"
         ]
@@ -12584,7 +12584,7 @@
             "bearerAuth": []
           }
         ],
-        "summary": "Blockliste",
+        "summary": "Blockliste abrufen",
         "tags": [
           "Labels"
         ]
@@ -12963,7 +12963,7 @@
             "bearerAuth": []
           }
         ],
-        "summary": "Empfehlungen",
+        "summary": "Label-Empfehlungen auflisten",
         "tags": [
           "Labels"
         ]
@@ -13211,7 +13211,7 @@
             "bearerAuth": []
           }
         ],
-        "summary": "Schemas and label sets in the marketplace with adoption counts",
+        "summary": "Marktplatz abrufen",
         "tags": [
           "Einstellungen"
         ]
@@ -13300,7 +13300,7 @@
             "bearerAuth": []
           }
         ],
-        "summary": "Create the labels of a label set that the workspace does not have yet",
+        "summary": "Label-Set übernehmen",
         "tags": [
           "Einstellungen"
         ]
@@ -13380,7 +13380,7 @@
             "bearerAuth": []
           }
         ],
-        "summary": "Submit a schema or a set of labels to the marketplace for review",
+        "summary": "Schema oder Labels einreichen",
         "tags": [
           "Einstellungen"
         ]
@@ -13453,7 +13453,7 @@
             "bearerAuth": []
           }
         ],
-        "summary": "Your submissions and their review status",
+        "summary": "Eigene Einreichungen auflisten",
         "tags": [
           "Einstellungen"
         ]
@@ -13526,7 +13526,7 @@
             "bearerAuth": []
           }
         ],
-        "summary": "Submissions waiting for review (instance administrators)",
+        "summary": "Offene Einreichungen auflisten",
         "tags": [
           "Einstellungen"
         ]
@@ -13608,7 +13608,7 @@
             "bearerAuth": []
           }
         ],
-        "summary": "Publish or reject a submission (instance administrators)",
+        "summary": "Einreichung veröffentlichen oder ablehnen",
         "tags": [
           "Einstellungen"
         ]
@@ -13616,7 +13616,7 @@
     },
     "/mcp": {
       "post": {
-        "description": "Tools for searching documents, reading extracted data and, with a write token, labelling, confirming values and uploading. Authenticate with a personal access token.",
+        "description": "Werkzeuge zum Suchen von Dokumenten und Lesen erkannter Daten, mit Schreibrecht auch zum Vergeben von Labels, Bestätigen von Werten und Hochladen. Anmeldung mit einem persönlichen Zugriffsschlüssel.",
         "operationId": "mcp",
         "parameters": [],
         "responses": {
@@ -13672,9 +13672,9 @@
             "bearerAuth": []
           }
         ],
-        "summary": "Model Context Protocol (JSON-RPC over Streamable HTTP)",
+        "summary": "MCP-Anfrage senden (JSON-RPC)",
         "tags": [
-          "mcp"
+          "MCP"
         ]
       },
       "get": {
@@ -13733,9 +13733,9 @@
             "bearerAuth": []
           }
         ],
-        "summary": "No server-initiated stream: clients fall back to plain request/response.",
+        "summary": "Nicht unterstützt: kein Server-Stream",
         "tags": [
-          "mcp"
+          "MCP"
         ]
       },
       "delete": {
@@ -13794,9 +13794,9 @@
             "bearerAuth": []
           }
         ],
-        "summary": "Not supported (stateless server)",
+        "summary": "Nicht unterstützt: Server ohne Sitzung",
         "tags": [
-          "mcp"
+          "MCP"
         ]
       }
     },
@@ -13864,7 +13864,7 @@
             "bearerAuth": []
           }
         ],
-        "summary": "Familien",
+        "summary": "Modellfamilien auflisten",
         "tags": [
           "Erweiterungen"
         ]
@@ -13943,7 +13943,7 @@
             "bearerAuth": []
           }
         ],
-        "summary": "Versionen",
+        "summary": "Modellversionen auflisten",
         "tags": [
           "Erweiterungen"
         ]
@@ -14032,7 +14032,7 @@
             "bearerAuth": []
           }
         ],
-        "summary": "Lebenszyklus aktualisieren",
+        "summary": "Modellstatus ändern",
         "tags": [
           "Erweiterungen"
         ]
@@ -14199,7 +14199,7 @@
             "bearerAuth": []
           }
         ],
-        "summary": "Jobs",
+        "summary": "Trainingsläufe auflisten",
         "tags": [
           "Erweiterungen"
         ]
@@ -14332,7 +14332,7 @@
             "bearerAuth": []
           }
         ],
-        "summary": "Marketplace entries for a public website, without adoption counts",
+        "summary": "Öffentlichen Marktplatz abrufen",
         "tags": [
           "Einstellungen"
         ]
@@ -14571,7 +14571,7 @@
             "bearerAuth": []
           }
         ],
-        "summary": "Distinct recognized field values for library filters",
+        "summary": "Filterwerte erkannter Felder auflisten",
         "tags": [
           "Einstellungen"
         ]
@@ -14641,9 +14641,9 @@
             "bearerAuth": []
           }
         ],
-        "summary": "Resolved feature flags for the current tenant",
+        "summary": "Aktive Funktionen des Mandanten abrufen",
         "tags": [
-          "remote-config"
+          "Funktionen"
         ]
       }
     },
@@ -14666,7 +14666,7 @@
             "name": "cursor",
             "required": false,
             "in": "query",
-            "description": "Opaque keyset cursor from a previous response",
+            "description": "Cursor aus einer vorherigen Antwort",
             "schema": {
               "type": "string"
             }
@@ -14732,9 +14732,9 @@
             "bearerAuth": []
           }
         ],
-        "summary": "List documents pending label, field, or duplicate review",
+        "summary": "Dokumente mit offener Prüfung auflisten",
         "tags": [
-          "review-queue"
+          "Prüfung"
         ]
       }
     },
@@ -14812,9 +14812,9 @@
             "bearerAuth": []
           }
         ],
-        "summary": "Accept suggestions at or above a confidence threshold across the queue",
+        "summary": "Sichere Vorschläge gesammelt übernehmen",
         "tags": [
-          "review-queue"
+          "Prüfung"
         ]
       }
     },
@@ -14875,9 +14875,9 @@
             "bearerAuth": []
           }
         ],
-        "summary": "Archive all hash-identical duplicate sets (keep newest in each set)",
+        "summary": "Identische Duplikate archivieren",
         "tags": [
-          "review-queue"
+          "Prüfung"
         ]
       }
     },
@@ -14954,9 +14954,9 @@
             "bearerAuth": []
           }
         ],
-        "summary": "Accept all open suggestions on one document",
+        "summary": "Alle Vorschläge eines Dokuments übernehmen",
         "tags": [
-          "review-queue"
+          "Prüfung"
         ]
       }
     },
@@ -15024,9 +15024,9 @@
             "bearerAuth": []
           }
         ],
-        "summary": "Count documents with open review suggestions",
+        "summary": "Offene Prüfungen zählen",
         "tags": [
-          "review-queue"
+          "Prüfung"
         ]
       }
     },
@@ -15049,7 +15049,7 @@
             "name": "cursor",
             "required": false,
             "in": "query",
-            "description": "Opaque keyset cursor from a previous response",
+            "description": "Cursor aus einer vorherigen Antwort",
             "schema": {
               "type": "string"
             }
@@ -15115,9 +15115,9 @@
             "bearerAuth": []
           }
         ],
-        "summary": "List saved document views",
+        "summary": "Gespeicherte Ansichten auflisten",
         "tags": [
-          "workspace"
+          "Ansichten"
         ]
       },
       "post": {
@@ -15193,9 +15193,9 @@
             "bearerAuth": []
           }
         ],
-        "summary": "Create saved document view",
+        "summary": "Ansicht speichern",
         "tags": [
-          "workspace"
+          "Ansichten"
         ]
       }
     },
@@ -15273,9 +15273,9 @@
             "bearerAuth": []
           }
         ],
-        "summary": "Reorder owned saved views",
+        "summary": "Ansichten sortieren",
         "tags": [
-          "workspace"
+          "Ansichten"
         ]
       }
     },
@@ -15352,9 +15352,9 @@
             "bearerAuth": []
           }
         ],
-        "summary": "Get one saved document view",
+        "summary": "Ansicht abrufen",
         "tags": [
-          "workspace"
+          "Ansichten"
         ]
       },
       "patch": {
@@ -15439,9 +15439,9 @@
             "bearerAuth": []
           }
         ],
-        "summary": "Update saved document view",
+        "summary": "Ansicht aktualisieren",
         "tags": [
-          "workspace"
+          "Ansichten"
         ]
       },
       "delete": {
@@ -15516,15 +15516,15 @@
             "bearerAuth": []
           }
         ],
-        "summary": "Delete saved document view",
+        "summary": "Ansicht löschen",
         "tags": [
-          "workspace"
+          "Ansichten"
         ]
       }
     },
     "/search": {
       "get": {
-        "description": "Combines Postgres FTS, pg_trgm, and unaccent with optional semantic ranking over document_embeddings JSONB (bounded lexical candidates + in-API cosine, ADR 016). ABAC: only the caller’s own data.",
+        "description": "Verbindet Volltextsuche, Ähnlichkeitssuche und optional semantische Suche. Gefunden werden nur eigene Daten.",
         "operationId": "globalSearch",
         "parameters": [
           {
@@ -15614,7 +15614,7 @@
             "bearerAuth": []
           }
         ],
-        "summary": "Hybrid global search (FTS, trigram, semantic)",
+        "summary": "Dokumente und Inhalte durchsuchen",
         "tags": [
           "Suche"
         ]
@@ -15832,7 +15832,7 @@
             "bearerAuth": []
           }
         ],
-        "summary": "Background document encoder re-index progress for the signed-in tenant",
+        "summary": "Fortschritt der Neuindizierung abrufen",
         "tags": [
           "Einstellungen"
         ]
@@ -16042,7 +16042,7 @@
             "bearerAuth": []
           }
         ],
-        "summary": "ML framework profiles and state",
+        "summary": "Erkennungsprofile und Status abrufen",
         "tags": [
           "Einstellungen"
         ]
@@ -16122,7 +16122,7 @@
             "bearerAuth": []
           }
         ],
-        "summary": "Activate or roll back to a profile revision",
+        "summary": "Profilversion aktivieren oder zurücksetzen",
         "tags": [
           "Einstellungen"
         ]
@@ -16202,7 +16202,7 @@
             "bearerAuth": []
           }
         ],
-        "summary": "Run a revision in shadow or review",
+        "summary": "Profilversion testweise mitlaufen lassen",
         "tags": [
           "Einstellungen"
         ]
@@ -16282,7 +16282,7 @@
             "bearerAuth": []
           }
         ],
-        "summary": "Save a new profile revision",
+        "summary": "Neue Profilversion speichern",
         "tags": [
           "Einstellungen"
         ]
@@ -16361,7 +16361,7 @@
             "bearerAuth": []
           }
         ],
-        "summary": "Check a profile revision",
+        "summary": "Profilversion prüfen",
         "tags": [
           "Einstellungen"
         ]
@@ -16431,7 +16431,7 @@
             "bearerAuth": []
           }
         ],
-        "summary": "Get workspace automation and recognition settings",
+        "summary": "Automatik und Erkennung abrufen",
         "tags": [
           "Einstellungen"
         ]
@@ -16509,7 +16509,7 @@
             "bearerAuth": []
           }
         ],
-        "summary": "Update workspace automation and recognition settings (installation admins)",
+        "summary": "Automatik und Erkennung einstellen",
         "tags": [
           "Einstellungen"
         ]
@@ -16572,9 +16572,9 @@
             "bearerAuth": []
           }
         ],
-        "summary": "List SFTP scanner ingress accounts",
+        "summary": "SFTP-Konten auflisten",
         "tags": [
-          "sftp-ingress"
+          "SFTP-Eingang"
         ]
       },
       "post": {
@@ -16650,9 +16650,9 @@
             "bearerAuth": []
           }
         ],
-        "summary": "Create SFTP scanner ingress account",
+        "summary": "SFTP-Konto anlegen",
         "tags": [
-          "sftp-ingress"
+          "SFTP-Eingang"
         ]
       }
     },
@@ -16722,9 +16722,9 @@
             "bearerAuth": []
           }
         ],
-        "summary": "Revoke SFTP scanner ingress account",
+        "summary": "SFTP-Konto widerrufen",
         "tags": [
-          "sftp-ingress"
+          "SFTP-Eingang"
         ]
       }
     },
@@ -16802,9 +16802,9 @@
             "bearerAuth": []
           }
         ],
-        "summary": "List SFTP ingress events for account",
+        "summary": "Ereignisse eines SFTP-Kontos auflisten",
         "tags": [
-          "sftp-ingress"
+          "SFTP-Eingang"
         ]
       }
     },
@@ -16872,9 +16872,9 @@
             "bearerAuth": []
           }
         ],
-        "summary": "SFTP scanner ingress server info",
+        "summary": "SFTP-Serverdaten abrufen",
         "tags": [
-          "sftp-ingress"
+          "SFTP-Eingang"
         ]
       }
     },
@@ -17117,7 +17117,7 @@
             "bearerAuth": []
           }
         ],
-        "summary": "Search tags (paginated)",
+        "summary": "Labels suchen",
         "tags": [
           "Labels"
         ]
@@ -17467,17 +17467,12 @@
   },
   "tags": [
     {
-      "name": "System",
-      "description": "API-Beschreibung und Metadaten"
+      "name": "Dokumente",
+      "description": "Hochladen, Lesen und Suchen"
     },
     {
       "name": "Suche",
-      "description": "Globale Suche (Volltext, Ähnlichkeit, semantisch)",
-      "x-displayName": "Suche"
-    },
-    {
-      "name": "Dokumente",
-      "description": "Hochladen, Lesen und Suchen"
+      "description": "Globale Suche (Volltext, Ähnlichkeit, semantisch)"
     },
     {
       "name": "Labels",
@@ -17488,16 +17483,52 @@
       "description": "Ordner und Ablageorte"
     },
     {
-      "name": "Einstellungen",
-      "description": "Kontoeinstellungen"
+      "name": "Ansichten",
+      "description": "Übersicht und gespeicherte Ansichten"
+    },
+    {
+      "name": "Prüfung",
+      "description": "Offene Vorschläge prüfen und übernehmen"
+    },
+    {
+      "name": "Duplikate",
+      "description": "Mehrfach vorhandene Dokumente zusammenführen"
+    },
+    {
+      "name": "Fristen",
+      "description": "Fristen, Erinnerungen, Kalender-Link und Feldwerte"
+    },
+    {
+      "name": "Automationen",
+      "description": "Abläufe anlegen, ausführen und Rückfragen beantworten"
+    },
+    {
+      "name": "Agenten",
+      "description": "KI-Assistenten verbinden und beauftragen"
+    },
+    {
+      "name": "MCP",
+      "description": "Model Context Protocol für KI-Assistenten"
     },
     {
       "name": "Verbindungen",
       "description": "Anbindungen an externe Quellen"
     },
     {
+      "name": "SFTP-Eingang",
+      "description": "Dokumente vom Scanner per SFTP annehmen"
+    },
+    {
+      "name": "Einstellungen",
+      "description": "Konto, Schemas, Marktplatz und Erkennung"
+    },
+    {
       "name": "Erweiterungen",
       "description": "Modellbetrieb (optional)"
+    },
+    {
+      "name": "Zugriffsschlüssel",
+      "description": "Persönliche Schlüssel für API und MCP"
     },
     {
       "name": "Benutzerverwaltung",
@@ -17506,11 +17537,19 @@
     {
       "name": "Einladungen",
       "description": "Einladungen annehmen und Passwort setzen"
+    },
+    {
+      "name": "Funktionen",
+      "description": "Aktive Funktionen des Mandanten"
+    },
+    {
+      "name": "System",
+      "description": "API-Beschreibung und Metadaten"
     }
   ],
   "servers": [
     {
-      "url": "https://ihre-instanz.example/v1",
+      "url": "https://ihre-instanz.example/api/v1",
       "description": "Beispiel-URL Ihrer selbst gehosteten API (in Docker Compose durch Ihre Domain ersetzen)."
     }
   ],
@@ -22503,6 +22542,15 @@
               "de",
               "en"
             ]
+          },
+          "documentsView": {
+            "type": "string",
+            "enum": [
+              "list",
+              "folders",
+              "data",
+              "deadlines"
+            ]
           }
         }
       },
@@ -22581,6 +22629,16 @@
             "enum": [
               "de",
               "en"
+            ],
+            "type": "string"
+          },
+          "documentsView": {
+            "nullable": true,
+            "enum": [
+              "list",
+              "folders",
+              "data",
+              "deadlines"
             ],
             "type": "string"
           }

@@ -1,0 +1,36 @@
+{
+  "components": {
+    "foundations-icons": {
+      "id": "foundations-icons",
+      "name": "Icons",
+      "path": "./stories/foundations/Icons.stories.js",
+      "stories": {
+        "foundations-icons--choosable": {
+          "id": "foundations-icons--choosable",
+          "name": "Choosable",
+          "snippet": "const Choosable = () => icons(SCHEMA_ICONS.map((n) => [n, n]));",
+          "template": [
+            "const Choosable = () => icons(SCHEMA_ICONS.map((n) => [n, n]));"
+          ]
+        },
+        "foundations-icons--field-types": {
+          "id": "foundations-icons--field-types",
+          "name": "Field Types",
+          "snippet": "const FieldTypes = () => icons(FIELD_TYPES.map((t) => [t.icon, t.label]));",
+          "template": [
+            "const FieldTypes = () => icons(FIELD_TYPES.map((t) => [t.icon, t.label]));"
+          ]
+        },
+        "foundations-icons--sizes": {
+          "id": "foundations-icons--sizes",
+          "name": "Sizes",
+          "snippet": "const Sizes = () =>\n  html`<div class=\"sb-row\">\n      ${[14, 16, 18, 24].map((s) => html`<span key=${s} class=\"sb-row\"><${Icon} n=\"receipt\" s=${s} />${s}px</span>`)}\n    </div>`;",
+          "template": [
+            "const Sizes = () =>\n  html`<div class=\"sb-row\">\n      ${[14, 16, 18, 24].map((s) => html`<span key=${s} class=\"sb-row\"><${Icon} n=\"receipt\" s=${s} />${s}px</span>`)}\n    </div>`;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

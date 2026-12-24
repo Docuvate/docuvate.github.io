@@ -1,0 +1,1 @@
+let a=[],s=[];const t=["receipt","zap","file-signature","shield","truck","wallet","wrench","file-text","landmark","house","gauge","car","heart-pulse","package","building-2","hand-coins","shopping-cart","hammer","calendar-clock","briefcase","flame","receipt-euro"];function c(e){s=e}function l(e){a=e}export{a as L,t as S,s as a,c as b,l as s};
