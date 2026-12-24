@@ -38,6 +38,14 @@
             "const Ghost = ({ label, ...args }) => html`<${Btn} ...${args}>${label}</${Btn}>`;"
           ]
         },
+        "forms-button--large": {
+          "id": "forms-button--large",
+          "name": "Large",
+          "snippet": "const Large = ({ label, ...args }) => html`<${Btn} ...${args}>${label}</${Btn}>`;",
+          "template": [
+            "const Large = ({ label, ...args }) => html`<${Btn} ...${args}>${label}</${Btn}>`;"
+          ]
+        },
         "forms-button--danger": {
           "id": "forms-button--danger",
           "name": "Danger",
