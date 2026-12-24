@@ -1,0 +1,14 @@
+{
+  "components": {
+    "foundations-icons": {
+      "id": "foundations-icons",
+      "path": "./stories/foundations/Icons.stories.js",
+      "name": "Icons",
+      "jsDocTags": {},
+      "error": {
+        "name": "No component found",
+        "message": "We could not detect the component from your story file. Specify meta.component.\nstories/foundations/Icons.stories.js: (7:0)\n> 7 | export default {\n    | ^\n\n./stories/foundations/Icons.stories.js:\n// SPDX-FileCopyrightText: 2026 Thomas Faust\n// SPDX-License-Identifier: LicenseRef-Docuvate-SUL-1.0\nimport { Icon, html } from '@docuvate/web-next/src/lib/html.js';\nimport { FIELD_TYPES } from '@docuvate/web-next/src/state/fieldTypes.js';\nimport { SCHEMA_ICONS } from '@docuvate/web-next/src/state/workspace.js';\n\nexport default {\n  title: 'Foundations/Icons',\n};\n\nconst icons = (list) =>\n  html`<div class=\"sb-grid\">\n    ${list.map(([n, text]) => html`<div key=${n} class=\"sb-row\"><${Icon} n=${n} s=${20} /><span>${text}</span></div>`)}\n  </div>`;\n\nexport const Choosable = {\n  parameters: {\n    text: {\n      de: ['Zur Auswahl', 'Was Menschen für ein Schema oder eine Automation wählen können.'],\n      en: ['To choose from', 'What people can pick for a schema or an automation.'],\n    },\n  },\n  render: () => icons(SCHEMA_ICONS.map((n) => [n, n])),\n};\nexport const FieldTypes = {\n  parameters: {\n    text: {\n      de: ['Arten von Feldern'],\n      en: ['Kinds of fields', 'The names come from the app and are in German.'],\n    },\n  },\n  render: () => icons(FIELD_TYPES.map((t) => [t.icon, t.label])),\n};\nexport const Sizes = {\n  parameters: { text: { de: ['Größen'], en: ['Sizes'] } },\n  render: () =>\n    html`<div class=\"sb-row\">\n      ${[14, 16, 18, 24].map((s) => html`<span key=${s} class=\"sb-row\"><${Icon} n=\"receipt\" s=${s} />${s}px</span>`)}\n    </div>`,\n};\n"
+      }
+    }
+  }
+}

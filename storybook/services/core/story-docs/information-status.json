@@ -1,0 +1,52 @@
+{
+  "components": {
+    "information-status": {
+      "id": "information-status",
+      "name": "Status",
+      "path": "./stories/information/Status.stories.js",
+      "stories": {
+        "information-status--badges": {
+          "id": "information-status--badges",
+          "name": "Badges",
+          "snippet": "const Badges = (_, context) => {\n  const t = words(context);\n  return html`<div class=\"sb-row\"><${Badge}>${t('Entwurf', 'Draft')}</${Badge}><${Badge} tone=\"ok\">${t('Aktiv', 'Active')}</${Badge}><${Badge} tone=\"warn\">${t('Unsicher', 'Uncertain')}</${Badge}><${Badge} tone=\"err\">${t('Fehlgeschlagen', 'Failed')}</${Badge}><${Badge} tone=\"info\">${t('Neu', 'New')}</${Badge}></div>`;\n};",
+          "template": [
+            "const Badges = (_, context) => {\n  const t = words(context);\n  return html`<div class=\"sb-row\"><${Badge}>${t('Entwurf', 'Draft')}</${Badge}><${Badge} tone=\"ok\">${t('Aktiv', 'Active')}</${Badge}><${Badge} tone=\"warn\">${t('Unsicher', 'Uncertain')}</${Badge}><${Badge} tone=\"err\">${t('Fehlgeschlagen', 'Failed')}</${Badge}><${Badge} tone=\"info\">${t('Neu', 'New')}</${Badge}></div>`;\n};"
+          ]
+        },
+        "information-status--document-states": {
+          "id": "information-status--document-states",
+          "name": "Document States",
+          "snippet": "const DocumentStates = () =>\n  html`<div class=\"sb-row\">\n      ${Object.keys(STATE).map((s) => html`<${StateBadge} key=${s} state=${s} />`)}\n    </div>`;",
+          "template": [
+            "const DocumentStates = () =>\n  html`<div class=\"sb-row\">\n      ${Object.keys(STATE).map((s) => html`<${StateBadge} key=${s} state=${s} />`)}\n    </div>`;"
+          ]
+        },
+        "information-status--value-states": {
+          "id": "information-status--value-states",
+          "name": "Value States",
+          "snippet": "const ValueStates = (_, context) => {\n  const t = words(context);\n  return html`<div class=\"sb-stack\">\n      ${[\n      ['confirmed', 1, t('Bestätigt', 'Confirmed')],\n      ['extracted', 0.95, t('Erkannt', 'Read')],\n      ['extracted', 0.6, t('Unsicher', 'Uncertain')],\n      ['suggested', 1, t('Vorschlag', 'Suggested')],\n      ['missing', 1, t('Fehlt', 'Missing')],\n      ['rejected', 1, t('Verworfen', 'Rejected')],\n    ].map(\n      ([st, conf, text]) =>\n        html`<div key=${text} class=\"sb-row\"><${ValState} st=${st} conf=${conf} />${text}</div>`\n    )}\n    </div>`;\n};",
+          "template": [
+            "const ValueStates = (_, context) => {\n  const t = words(context);\n  return html`<div class=\"sb-stack\">\n      ${[\n      ['confirmed', 1, t('Bestätigt', 'Confirmed')],\n      ['extracted', 0.95, t('Erkannt', 'Read')],\n      ['extracted', 0.6, t('Unsicher', 'Uncertain')],\n      ['suggested', 1, t('Vorschlag', 'Suggested')],\n      ['missing', 1, t('Fehlt', 'Missing')],\n      ['rejected', 1, t('Verworfen', 'Rejected')],\n    ].map(\n      ([st, conf, text]) =>\n        html`<div key=${text} class=\"sb-row\"><${ValState} st=${st} conf=${conf} />${text}</div>`\n    )}\n    </div>`;\n};"
+          ]
+        },
+        "information-status--labels": {
+          "id": "information-status--labels",
+          "name": "Labels",
+          "snippet": "const Labels = (_, context) => {\n  const t = words(context);\n  return html`<div class=\"chips\">\n      <span class=\"tagc\"><${Dot} c=\"var(--dv-color-label-preset-blue)\" />${t('Steuer', 'Tax')}</span\n      ><span class=\"tagc\"\n        ><${Dot}\n          c=\"var(--dv-color-label-preset-emerald)\"\n        />${t('Haus und Garten', 'House and garden')}</span\n      >\n    </div>`;\n};",
+          "template": [
+            "const Labels = (_, context) => {\n  const t = words(context);\n  return html`<div class=\"chips\">\n      <span class=\"tagc\"><${Dot} c=\"var(--dv-color-label-preset-blue)\" />${t('Steuer', 'Tax')}</span\n      ><span class=\"tagc\"\n        ><${Dot}\n          c=\"var(--dv-color-label-preset-emerald)\"\n        />${t('Haus und Garten', 'House and garden')}</span\n      >\n    </div>`;\n};"
+          ]
+        },
+        "information-status--notice": {
+          "id": "information-status--notice",
+          "name": "Notice",
+          "snippet": "const Notice = (_, context) => {\n  const t = words(context);\n  return html`<div class=\"reason\">\n      <${Icon} n=\"info\" /><span\n        >${t('Der Entwurf gilt erst, wenn Sie ihn aktivieren.', 'The draft only counts once you activate it.')}</span\n      >\n    </div>`;\n};",
+          "template": [
+            "const Notice = (_, context) => {\n  const t = words(context);\n  return html`<div class=\"reason\">\n      <${Icon} n=\"info\" /><span\n        >${t('Der Entwurf gilt erst, wenn Sie ihn aktivieren.', 'The draft only counts once you activate it.')}</span\n      >\n    </div>`;\n};"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

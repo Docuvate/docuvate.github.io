@@ -1,0 +1,52 @@
+{
+  "components": {
+    "forms-field": {
+      "id": "forms-field",
+      "name": "Field",
+      "path": "./stories/forms/Field.stories.js",
+      "stories": {
+        "forms-field--text": {
+          "id": "forms-field--text",
+          "name": "Text",
+          "snippet": "const Text = (args, context) =>\n  html`<${Field} ...${args}><input key=${context.globals.locale} defaultValue=${words(context)('Rechnung Stadtwerke', 'City utilities invoice')} /></${Field}>`;",
+          "template": [
+            "const Text = (args, context) =>\n  html`<${Field} ...${args}><input key=${context.globals.locale} defaultValue=${words(context)('Rechnung Stadtwerke', 'City utilities invoice')} /></${Field}>`;"
+          ]
+        },
+        "forms-field--with-hint": {
+          "id": "forms-field--with-hint",
+          "name": "With Hint",
+          "snippet": "const WithHint = (args, context) =>\n  html`<${Field} ...${args}><input key=${context.globals.locale} defaultValue=${words(context)('Rechnung Stadtwerke', 'City utilities invoice')} /></${Field}>`;",
+          "template": [
+            "const WithHint = (args, context) =>\n  html`<${Field} ...${args}><input key=${context.globals.locale} defaultValue=${words(context)('Rechnung Stadtwerke', 'City utilities invoice')} /></${Field}>`;"
+          ]
+        },
+        "forms-field--with-error": {
+          "id": "forms-field--with-error",
+          "name": "With Error",
+          "snippet": "const WithError = (args) => html`<${Field} ...${args}><input aria-invalid=\"true\" /></${Field}>`;",
+          "template": [
+            "const WithError = (args) => html`<${Field} ...${args}><input aria-invalid=\"true\" /></${Field}>`;"
+          ]
+        },
+        "forms-field--all-kinds": {
+          "id": "forms-field--all-kinds",
+          "name": "All Kinds",
+          "snippet": "const AllKinds = (_, context) => {\n  const t = words(context);\n  return html`<div class=\"sb-stack\" style=${{ maxWidth: '360px' }}>\n      <${Field} label=${t('Titel', 'Title')}><input placeholder=${t('Rechnung', 'Invoice')} /></${Field}>\n      <${Field} label=${t('Datum', 'Date')}><input type=\"date\" defaultValue=\"2026-03-14\" /></${Field}>\n      <${Field} label=${t('Ordner', 'Folder')}><select><option>${t('Haus und Garten', 'House and garden')}</option><option>${t('Steuer', 'Tax')}</option></select></${Field}>\n      <${Field} label=${t('Suche', 'Search')}><input type=\"search\" defaultValue=${t('Strom', 'Electricity')} /></${Field}>\n      <${Field} label=${t('Notiz', 'Note')}><textarea rows=\"3\" defaultValue=${t('Zahlung per Lastschrift.', 'Paid by direct debit.')}></textarea></${Field}>\n      <${Field} label=${t('Kennung', 'Reference')}><input disabled defaultValue=\"R-2026-104\" /></${Field}>\n    </div>`;\n};",
+          "template": [
+            "const AllKinds = (_, context) => {\n  const t = words(context);\n  return html`<div class=\"sb-stack\" style=${{ maxWidth: '360px' }}>\n      <${Field} label=${t('Titel', 'Title')}><input placeholder=${t('Rechnung', 'Invoice')} /></${Field}>\n      <${Field} label=${t('Datum', 'Date')}><input type=\"date\" defaultValue=\"2026-03-14\" /></${Field}>\n      <${Field} label=${t('Ordner', 'Folder')}><select><option>${t('Haus und Garten', 'House and garden')}</option><option>${t('Steuer', 'Tax')}</option></select></${Field}>\n      <${Field} label=${t('Suche', 'Search')}><input type=\"search\" defaultValue=${t('Strom', 'Electricity')} /></${Field}>\n      <${Field} label=${t('Notiz', 'Note')}><textarea rows=\"3\" defaultValue=${t('Zahlung per Lastschrift.', 'Paid by direct debit.')}></textarea></${Field}>\n      <${Field} label=${t('Kennung', 'Reference')}><input disabled defaultValue=\"R-2026-104\" /></${Field}>\n    </div>`;\n};"
+          ]
+        },
+        "forms-field--inline-name-error": {
+          "id": "forms-field--inline-name-error",
+          "name": "Inline Name Error",
+          "snippet": "const InlineNameError = (_, context) => {\n  const t = words(context);\n  return html`<${InlineName}\n      label=${t('Name des Ordners', 'Name of the folder')}\n      value=${t('Steuer', 'Tax')}\n      save=${async () => t('Diesen Ordner gibt es schon.', 'This folder already exists.')}\n      close=${() => {}}\n    />`;\n};",
+          "template": [
+            "const InlineNameError = (_, context) => {\n  const t = words(context);\n  return html`<${InlineName}\n      label=${t('Name des Ordners', 'Name of the folder')}\n      value=${t('Steuer', 'Tax')}\n      save=${async () => t('Diesen Ordner gibt es schon.', 'This folder already exists.')}\n      close=${() => {}}\n    />`;\n};"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

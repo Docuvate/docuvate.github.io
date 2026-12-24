@@ -1,0 +1,36 @@
+{
+  "components": {
+    "overlays-menu": {
+      "id": "overlays-menu",
+      "name": "Menu",
+      "path": "./stories/overlays/Menu.stories.js",
+      "stories": {
+        "overlays-menu--open": {
+          "id": "overlays-menu--open",
+          "name": "Open",
+          "snippet": "const Open = (args, context) => {\n  const t = words(context);\n  return html`<${Menu}\n      ...${args}\n      items=${[\n      { t: t('Umbenennen', 'Rename'), icon: 'pencil', run: rename },\n      { t: t('Verschieben', 'Move'), icon: 'folder-input', run: () => {} },\n      {\n        t: t('Veröffentlichen', 'Publish'),\n        icon: 'lock',\n        off: t('Zuerst alle Werte bestätigen', 'Confirm all values first'),\n        run: () => {},\n      },\n      { t: t('Löschen', 'Delete'), icon: 'trash-2', red: true, run: () => {} },\n    ]}\n    />`;\n};",
+          "template": [
+            "const Open = (args, context) => {\n  const t = words(context);\n  return html`<${Menu}\n      ...${args}\n      items=${[\n      { t: t('Umbenennen', 'Rename'), icon: 'pencil', run: rename },\n      { t: t('Verschieben', 'Move'), icon: 'folder-input', run: () => {} },\n      {\n        t: t('Veröffentlichen', 'Publish'),\n        icon: 'lock',\n        off: t('Zuerst alle Werte bestätigen', 'Confirm all values first'),\n        run: () => {},\n      },\n      { t: t('Löschen', 'Delete'), icon: 'trash-2', red: true, run: () => {} },\n    ]}\n    />`;\n};"
+          ]
+        },
+        "overlays-menu--keyboard": {
+          "id": "overlays-menu--keyboard",
+          "name": "Keyboard",
+          "snippet": "const Keyboard = (args, context) => {\n  const t = words(context);\n  return html`<${Menu}\n      ...${args}\n      items=${[\n      { t: t('Umbenennen', 'Rename'), icon: 'pencil', run: rename },\n      { t: t('Verschieben', 'Move'), icon: 'folder-input', run: () => {} },\n      {\n        t: t('Veröffentlichen', 'Publish'),\n        icon: 'lock',\n        off: t('Zuerst alle Werte bestätigen', 'Confirm all values first'),\n        run: () => {},\n      },\n      { t: t('Löschen', 'Delete'), icon: 'trash-2', red: true, run: () => {} },\n    ]}\n    />`;\n};",
+          "template": [
+            "const Keyboard = (args, context) => {\n  const t = words(context);\n  return html`<${Menu}\n      ...${args}\n      items=${[\n      { t: t('Umbenennen', 'Rename'), icon: 'pencil', run: rename },\n      { t: t('Verschieben', 'Move'), icon: 'folder-input', run: () => {} },\n      {\n        t: t('Veröffentlichen', 'Publish'),\n        icon: 'lock',\n        off: t('Zuerst alle Werte bestätigen', 'Confirm all values first'),\n        run: () => {},\n      },\n      { t: t('Löschen', 'Delete'), icon: 'trash-2', red: true, run: () => {} },\n    ]}\n    />`;\n};"
+          ]
+        },
+        "overlays-menu--long-list": {
+          "id": "overlays-menu--long-list",
+          "name": "Long List",
+          "snippet": "const LongList = (_, context) => {\n  const t = words(context);\n  return html`<${Menu}\n      label=${t('Label wählen', 'Choose a label')}\n      align=\"left\"\n      items=${t(\n      'Auto Bank Garten Gesundheit Haus Reisen Steuer Strom Versicherung',\n      'Bank Car Garden Health House Insurance Stocks Studies Travel'\n    )\n      .split(' ')\n      .map((name, i) => ({ t: name, on: i === 6, run: () => {} }))}\n    />`;\n};",
+          "template": [
+            "const LongList = (_, context) => {\n  const t = words(context);\n  return html`<${Menu}\n      label=${t('Label wählen', 'Choose a label')}\n      align=\"left\"\n      items=${t(\n      'Auto Bank Garten Gesundheit Haus Reisen Steuer Strom Versicherung',\n      'Bank Car Garden Health House Insurance Stocks Studies Travel'\n    )\n      .split(' ')\n      .map((name, i) => ({ t: name, on: i === 6, run: () => {} }))}\n    />`;\n};"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

@@ -1,0 +1,14 @@
+{
+  "components": {
+    "foundations-space-shape-and-motion": {
+      "id": "foundations-space-shape-and-motion",
+      "path": "./stories/foundations/Shape.stories.js",
+      "name": "Space,shapeandmotion",
+      "jsDocTags": {},
+      "error": {
+        "name": "No component found",
+        "message": "We could not detect the component from your story file. Specify meta.component.\nstories/foundations/Shape.stories.js: (6:0)\n> 6 | export default {\n    | ^\n\n./stories/foundations/Shape.stories.js:\n// SPDX-FileCopyrightText: 2026 Thomas Faust\n// SPDX-License-Identifier: LicenseRef-Docuvate-SUL-1.0\nimport { tokenCatalog } from '@docuvate/tokens';\nimport { html } from '@docuvate/web-next/src/lib/html.js';\n\nexport default {\n  title: 'Foundations/Space, shape and motion',\n};\n\nconst of = (prefix) => tokenCatalog.filter((t) => t.id.startsWith(prefix + '.'));\nconst table = (prefix, sample) => () =>\n  html`<table class=\"sb-table\">\n    <tbody>\n      ${of(prefix).map(\n        (t) =>\n          html`<tr key=${t.id}>\n            <td><code>${t.cssVar}</code></td>\n            <td>${t.resolved}</td>\n            <td>${sample?.(t)}</td>\n          </tr>`\n      )}\n    </tbody>\n  </table>`;\nconst boxes = (prefix, style) => () =>\n  html`<div class=\"sb-grid\">\n    ${of(prefix).map(\n      (t) =>\n        html`<div key=${t.id} class=\"sb-token\">\n          <div class=\"sb-box\" style=${style(`var(${t.cssVar})`)}></div>\n          <code>${t.cssVar}</code><span>${t.aliasOf ? `= ${t.aliasOf}` : t.resolved}</span>\n        </div>`\n    )}\n  </div>`;\n\nexport const Spacing = {\n  parameters: { text: { de: ['Abstände'], en: ['Spacing'] } },\n  render: table(\n    'space',\n    (t) => html`<div class=\"sb-bar\" style=${{ width: `var(${t.cssVar})` }}></div>`\n  ),\n};\nexport const ControlSizes = {\n  parameters: { text: { de: ['Größe der Bedienelemente'], en: ['Control sizes'] } },\n  render: table('control'),\n};\nexport const Radii = {\n  parameters: { text: { de: ['Radien'], en: ['Radii'] } },\n  render: boxes('radius', (v) => ({ borderRadius: v })),\n};\nexport const Elevation = {\n  parameters: { text: { de: ['Schatten'], en: ['Elevation'] } },\n  render: boxes('elevation', (v) => ({ boxShadow: v })),\n};\nexport const Layers = {\n  parameters: { text: { de: ['Ebenen'], en: ['Layers'] } },\n  render: table('z'),\n};\nexport const Motion = {\n  parameters: { text: { de: ['Bewegung'], en: ['Motion'] } },\n  render: table('motion'),\n};\n"
+      }
+    }
+  }
+}

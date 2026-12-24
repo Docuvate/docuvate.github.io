@@ -1,0 +1,44 @@
+{
+  "components": {
+    "forms-choice": {
+      "id": "forms-choice",
+      "name": "Choice",
+      "path": "./stories/forms/Choice.stories.js",
+      "stories": {
+        "forms-choice--on-off": {
+          "id": "forms-choice--on-off",
+          "name": "On Off",
+          "snippet": "const OnOff = (_, context) => html`<${SwitchDemo} t=${words(context)} />`;",
+          "template": [
+            "const OnOff = (_, context) => html`<${SwitchDemo} t=${words(context)} />`;"
+          ]
+        },
+        "forms-choice--on-off-disabled": {
+          "id": "forms-choice--on-off-disabled",
+          "name": "On Off Disabled",
+          "snippet": "const OnOffDisabled = (_, context) =>\n  html`<${SwitchDemo} t=${words(context)} start=${true} disabled=${true} />`;",
+          "template": [
+            "const OnOffDisabled = (_, context) =>\n  html`<${SwitchDemo} t=${words(context)} start=${true} disabled=${true} />`;"
+          ]
+        },
+        "forms-choice--segmented": {
+          "id": "forms-choice--segmented",
+          "name": "Segmented",
+          "snippet": "const Segmented = (_, context) => html`<${SegDemo} t=${words(context)} />`;",
+          "template": [
+            "const Segmented = (_, context) => html`<${SegDemo} t=${words(context)} />`;"
+          ]
+        },
+        "forms-choice--checkbox": {
+          "id": "forms-choice--checkbox",
+          "name": "Checkbox",
+          "snippet": "const Checkbox = (_, context) =>\n  html`<label class=\"sb-row\"\n      ><input\n        type=\"checkbox\"\n        defaultChecked=${true}\n      />${words(context)('Auch Unterordner durchsuchen', 'Search subfolders too')}</label\n    >`;",
+          "template": [
+            "const Checkbox = (_, context) =>\n  html`<label class=\"sb-row\"\n      ><input\n        type=\"checkbox\"\n        defaultChecked=${true}\n      />${words(context)('Auch Unterordner durchsuchen', 'Search subfolders too')}</label\n    >`;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

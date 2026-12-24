@@ -1,0 +1,14 @@
+{
+  "components": {
+    "foundations-typography": {
+      "id": "foundations-typography",
+      "path": "./stories/foundations/Typography.stories.js",
+      "name": "Typography",
+      "jsDocTags": {},
+      "error": {
+        "name": "No component found",
+        "message": "We could not detect the component from your story file. Specify meta.component.\nstories/foundations/Typography.stories.js: (8:0)\n> 8 | export default {\n    | ^\n\n./stories/foundations/Typography.stories.js:\n// SPDX-FileCopyrightText: 2026 Thomas Faust\n// SPDX-License-Identifier: LicenseRef-Docuvate-SUL-1.0\nimport { tokenCatalog } from '@docuvate/tokens';\nimport { html } from '@docuvate/web-next/src/lib/html.js';\n\nimport { words } from '../../.storybook/globals.js';\n\nexport default {\n  title: 'Foundations/Typography',\n};\n\nconst ROLES = [\n  ...new Set(tokenCatalog.filter((t) => t.group === 'type').map((t) => t.id.split('.')[1])),\n];\n\nexport const Roles = {\n  parameters: { text: { de: ['Schriftrollen'], en: ['Type roles'] } },\n  render: (_, context) =>\n    html`<div class=\"sb-stack\">\n      ${ROLES.map(\n        (role) =>\n          html`<div key=${role} class=\"sb-token\">\n            <div\n              style=${{\n                fontSize: `var(--dv-type-${role}-size)`,\n                lineHeight: `var(--dv-type-${role}-line-height)`,\n                fontWeight: `var(--dv-type-${role}-weight)`,\n                letterSpacing: `var(--dv-type-${role}-tracking)`,\n              }}\n            >\n              ${words(context)('Rechnung Stadtwerke, 128,40 €', 'City utilities invoice, €128.40')}\n            </div>\n            <code>--dv-type-${role}-*</code>\n          </div>`\n      )}\n    </div>`,\n};\n\nexport const Sizes = {\n  parameters: { text: { de: ['Größen'], en: ['Sizes'] } },\n  render: (_, context) =>\n    html`<table class=\"sb-table\">\n      <tbody>\n        ${tokenCatalog\n          .filter((t) => t.id.startsWith('font.size.'))\n          .map(\n            (t) =>\n              html`<tr key=${t.id}>\n                <td><code>${t.cssVar}</code></td>\n                <td>${t.resolved}</td>\n                <td style=${{ fontSize: `var(${t.cssVar})` }}>\n                  ${words(context)('Mietvertrag', 'Tenancy agreement')}\n                </td>\n              </tr>`\n          )}\n      </tbody>\n    </table>`,\n};\n"
+      }
+    }
+  }
+}

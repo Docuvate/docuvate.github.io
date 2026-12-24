@@ -1,0 +1,14 @@
+{
+  "components": {
+    "layout-page": {
+      "id": "layout-page",
+      "path": "./stories/layout/Page.stories.js",
+      "name": "Page",
+      "jsDocTags": {},
+      "error": {
+        "name": "No component found",
+        "message": "We could not detect the component from your story file. Specify meta.component.\nstories/layout/Page.stories.js: (8:0)\n> 8 | export default {\n    | ^\n\n./stories/layout/Page.stories.js:\n// SPDX-FileCopyrightText: 2026 Thomas Faust\n// SPDX-License-Identifier: LicenseRef-Docuvate-SUL-1.0\nimport { Btn, Head, Seg, Switch } from '@docuvate/web-next/src/components/kit.js';\nimport { html } from '@docuvate/web-next/src/lib/html.js';\n\nimport { words } from '../../.storybook/globals.js';\n\nexport default {\n  title: 'Layout/Page',\n};\n\nexport const HeaderAndRows = {\n  parameters: { text: { de: ['Kopf und Einstellungen'], en: ['Header and settings'] } },\n  render: (_, context) => {\n    const t = words(context);\n    return html`<div><${Head} title=${t('Einstellungen', 'Settings')} text=${t('Sprache, Aussehen und Erinnerungen.', 'Language, appearance and reminders.')}><${Btn} kind=\"primary\" icon=\"check\">${t('Speichern', 'Save')}</${Btn}></${Head}>\n      <div class=\"rows\">\n        <div class=\"row\"><div><b>${t('Darstellung', 'Appearance')}</b><small>${t('„System“ folgt Ihrem Gerät.', '“System” follows your device.')}</small></div><${Seg} label=${t('Darstellung', 'Appearance')} value=\"system\" set=${() => {}} items=${[\n          ['light', t('Hell', 'Light')],\n          ['dark', t('Dunkel', 'Dark')],\n          ['system', 'System'],\n        ]} /></div>\n        <div class=\"row\"><div><b>${t('Erinnerung', 'Reminder')}</b><small>${t('Eine Woche vor jeder Frist, per E-Mail.', 'One week before every deadline, by email.')}</small></div><${Switch} on=${true} set=${() => {}} label=${t('Erinnerung', 'Reminder')} /></div>\n      </div></div>`;\n  },\n};\n"
+      }
+    }
+  }
+}

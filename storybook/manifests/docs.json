@@ -1,0 +1,45 @@
+{
+  "v": 1,
+  "docs": {
+    "overview-introduction--docs": {
+      "id": "overview-introduction--docs",
+      "name": "Docs",
+      "mdx": {
+        "$ref": "../services/addon-docs/mdx/overview-introduction--docs.json#/components/overview-introduction--docs/docs/overview-introduction--docs"
+      },
+      "title": "Overview/Introduction"
+    },
+    "overview-design-language--docs": {
+      "id": "overview-design-language--docs",
+      "name": "Docs",
+      "mdx": {
+        "$ref": "../services/addon-docs/mdx/overview-design-language--docs.json#/components/overview-design-language--docs/docs/overview-design-language--docs"
+      },
+      "title": "Overview/Design language"
+    },
+    "overview-voice-and-tone--docs": {
+      "id": "overview-voice-and-tone--docs",
+      "name": "Docs",
+      "mdx": {
+        "$ref": "../services/addon-docs/mdx/overview-voice-and-tone--docs.json#/components/overview-voice-and-tone--docs/docs/overview-voice-and-tone--docs"
+      },
+      "title": "Overview/Voice and tone"
+    },
+    "overview-accessibility--docs": {
+      "id": "overview-accessibility--docs",
+      "name": "Docs",
+      "mdx": {
+        "$ref": "../services/addon-docs/mdx/overview-accessibility--docs.json#/components/overview-accessibility--docs/docs/overview-accessibility--docs"
+      },
+      "title": "Overview/Accessibility"
+    },
+    "overview-themes--docs": {
+      "id": "overview-themes--docs",
+      "name": "Docs",
+      "mdx": {
+        "$ref": "../services/addon-docs/mdx/overview-themes--docs.json#/components/overview-themes--docs/docs/overview-themes--docs"
+      },
+      "title": "Overview/Themes"
+    }
+  }
+}

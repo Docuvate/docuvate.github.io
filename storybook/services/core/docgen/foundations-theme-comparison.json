@@ -1,0 +1,14 @@
+{
+  "components": {
+    "foundations-theme-comparison": {
+      "id": "foundations-theme-comparison",
+      "path": "./stories/foundations/ThemeComparison.stories.js",
+      "name": "Themecomparison",
+      "jsDocTags": {},
+      "error": {
+        "name": "No component found",
+        "message": "We could not detect the component from your story file. Specify meta.component.\nstories/foundations/ThemeComparison.stories.js: (9:0)\n> 9 | export default {\n    | ^\n\n./stories/foundations/ThemeComparison.stories.js:\n// SPDX-FileCopyrightText: 2026 Thomas Faust\n// SPDX-License-Identifier: LicenseRef-Docuvate-SUL-1.0\nimport { docuvateThemeAttribute, themeCatalog } from '@docuvate/tokens';\nimport { Badge, Btn, Field, Switch } from '@docuvate/web-next/src/components/kit.js';\nimport { html } from '@docuvate/web-next/src/lib/html.js';\n\nimport { words } from '../../.storybook/globals.js';\n\nexport default {\n  title: 'Foundations/Theme comparison',\n};\n\nexport const SideBySide = {\n  parameters: { text: { de: ['Nebeneinander'], en: ['Side by side'] } },\n  render: (_, context) => {\n    const t = words(context);\n    return html`<div class=\"sb-grid\">\n      ${themeCatalog.map(\n        (theme) =>\n          html`<section key=${theme.id} class=\"sb-theme\" ...${{ [docuvateThemeAttribute]: theme.id }}>\n          <h3>${theme.label}</h3>\n          <p class=\"muted\">${t('Fällig am 14. März', 'Due on 14 March')}</p>\n          <div class=\"sb-row\"><${Badge} tone=\"ok\">${t('Bereit', 'Ready')}</${Badge}><${Badge} tone=\"warn\">${t('Unsicher', 'Uncertain')}</${Badge}></div>\n          <${Field} label=${t('Titel', 'Title')} hint=${t('So finden Sie es wieder.', 'This is how you find it again.')}><input defaultValue=${t('Rechnung Stadtwerke', 'City utilities invoice')} /></${Field}>\n          <div class=\"sb-row\"><${Switch} on=${true} set=${() => {}} label=${t('Erinnerung', 'Reminder') + ', ' + theme.label} />${t('Erinnerung', 'Reminder')}</div>\n          <div class=\"sb-row\"><${Btn} kind=\"primary\">${t('Speichern', 'Save')}</${Btn}><${Btn}>${t('Abbrechen', 'Cancel')}</${Btn}></div>\n        </section>`\n      )}\n    </div>`;\n  },\n};\n"
+      }
+    }
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "components": {
+    "patterns-document-panel": {
+      "id": "patterns-document-panel",
+      "name": "Documentpanel",
+      "path": "./stories/patterns/DocumentPanel.stories.js",
+      "stories": {
+        "patterns-document-panel--fields": {
+          "id": "patterns-document-panel--fields",
+          "name": "Fields",
+          "snippet": "const Fields = () => html`<${Panel} />`;",
+          "template": [
+            "const Fields = () => html`<${Panel} />`;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

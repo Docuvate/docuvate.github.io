@@ -1,0 +1,14 @@
+{
+  "components": {
+    "information-empty-state": {
+      "id": "information-empty-state",
+      "path": "./stories/information/Empty.stories.js",
+      "name": "Emptystate",
+      "jsDocTags": {},
+      "error": {
+        "name": "No component found",
+        "message": "We could not detect the component from your story file. Specify meta.component.\nstories/information/Empty.stories.js: (8:0)\n> 8 | export default {\n    | ^\n\n./stories/information/Empty.stories.js:\n// SPDX-FileCopyrightText: 2026 Thomas Faust\n// SPDX-License-Identifier: LicenseRef-Docuvate-SUL-1.0\nimport { Btn, Empty } from '@docuvate/web-next/src/components/kit.js';\nimport { html } from '@docuvate/web-next/src/lib/html.js';\n\nimport { words } from '../../.storybook/globals.js';\n\nexport default {\n  title: 'Information/Empty state',\n};\n\nexport const NextStep = {\n  parameters: { text: { de: ['Mit nächstem Schritt'], en: ['With a next step'] } },\n  render: (_, context) => {\n    const t = words(context);\n    return html`<${Empty} icon=\"folder\" title=${t('Noch keine Dokumente', 'No documents yet')}><p>${t('Laden Sie das erste Dokument hoch.', 'Upload the first one.')}</p><${Btn} kind=\"primary\" icon=\"upload\">${t('Importieren', 'Import')}</${Btn}></${Empty}>`;\n  },\n};\nexport const WithMascot = {\n  parameters: { text: { de: ['Alles erledigt'], en: ['All done'] } },\n  render: (_, context) => {\n    const t = words(context);\n    return html`<${Empty} img=\"./mascot/mascot-base/mascot-base-480.webp\" title=${t('Alles erledigt', 'All done')}><p>${t('Es gibt gerade keine Aufgaben.', 'There are no tasks right now.')}</p></${Empty}>`;\n  },\n};\n"
+      }
+    }
+  }
+}
