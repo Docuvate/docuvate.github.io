@@ -1,0 +1,14 @@
+{
+  "components": {
+    "information-table": {
+      "id": "information-table",
+      "path": "./stories/information/Table.stories.js",
+      "name": "Table",
+      "jsDocTags": {},
+      "error": {
+        "name": "No component found",
+        "message": "We could not detect the component from your story file. Specify meta.component.\nstories/information/Table.stories.js: (8:0)\n> 8 | export default {\n    | ^\n\n./stories/information/Table.stories.js:\n// SPDX-FileCopyrightText: 2026 Thomas Faust\n// SPDX-License-Identifier: LicenseRef-Docuvate-SUL-1.0\nimport { Badge } from '@docuvate/web-next/src/components/kit.js';\nimport { html } from '@docuvate/web-next/src/lib/html.js';\n\nimport { words } from '../../.storybook/globals.js';\n\nexport default {\n  title: 'Information/Table',\n};\n\nexport const Rows = {\n  parameters: { text: { de: ['Dokumente'], en: ['Documents'] } },\n  render: (_, context) => {\n    const t = words(context);\n    return html`<div\n      class=\"table box0\"\n      tabindex=\"0\"\n      role=\"region\"\n      aria-label=${t('Dokumente', 'Documents')}\n    >\n      <table>\n        <thead>\n          <tr>\n            <th>${t('Dokument', 'Document')}</th>\n            <th>${t('Stand', 'State')}</th>\n            <th class=\"r\">${t('Betrag', 'Amount')}</th>\n          </tr>\n        </thead>\n        <tbody>\n          ${[\n            [\n              t('Stromrechnung', 'Electricity bill'),\n              t('Bestätigt', 'Confirmed'),\n              'ok',\n              t('84,20 €', '€84.20'),\n            ],\n            [\n              t('Wasserrechnung', 'Water bill'),\n              t('Unsicher', 'Uncertain'),\n              'warn',\n              t('31,75 €', '€31.75'),\n            ],\n            [\n              t('Handyvertrag', 'Phone contract'),\n              t('Bestätigt', 'Confirmed'),\n              'ok',\n              t('19,99 €', '€19.99'),\n            ],\n          ].map(\n            ([name, state, tone, sum]) =>\n              html`<tr key=${name}><td>${name}</td><td><${Badge} tone=${tone}>${state}</${Badge}></td><td class=\"r num\">${sum}</td></tr>`\n          )}\n        </tbody>\n      </table>\n    </div>`;\n  },\n};\n"
+      }
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "components": {
+    "overlays-commands": {
+      "id": "overlays-commands",
+      "path": "./stories/overlays/Commands.stories.js",
+      "name": "Commands",
+      "jsDocTags": {},
+      "error": {
+        "name": "No component found",
+        "message": "We could not detect the component from your story file. Specify meta.component.\nstories/overlays/Commands.stories.js: (11:0)\n> 11 | export default {\n     | ^\n\n./stories/overlays/Commands.stories.js:\n// SPDX-FileCopyrightText: 2026 Thomas Faust\n// SPDX-License-Identifier: LicenseRef-Docuvate-SUL-1.0\nimport { Btn } from '@docuvate/web-next/src/components/kit.js';\nimport { Commands } from '@docuvate/web-next/src/components/commands.js';\nimport { html } from '@docuvate/web-next/src/lib/html.js';\nimport { useState } from 'react';\nimport { expect, fn, screen, waitFor } from 'storybook/test';\n\nimport { words } from '../../.storybook/globals.js';\n\nexport default {\n  title: 'Overlays/Commands',\n};\n\nconst run = fn();\nfunction Demo({ t }) {\n  const [q, setQ] = useState('');\n  const [open, setOpen] = useState(true);\n  const all = [\n    { t: t('Importieren', 'Import'), icon: 'upload', why: t('Befehl', 'Command'), run },\n    { t: t('Kalender', 'Calendar'), icon: 'calendar-days', why: t('Befehl', 'Command'), run },\n    {\n      t: t('Stromrechnung', 'Electricity bill'),\n      icon: 'file-text',\n      why: t('Dokument', 'Document'),\n      run,\n    },\n  ];\n  return html`<${Btn} icon=\"search\" onClick=${() => setOpen(true)}>${t('Suchen', 'Search')}</${Btn}>${\n    open &&\n    html`<${Commands}\n      title=${t('Suche und Befehle', 'Search and commands')}\n      label=${t('Suchbegriff', 'Search term')}\n      placeholder=${t('Dokumente, Befehle', 'Documents, commands')}\n      closeLabel=${t('Suche schließen', 'Close search')}\n      none=${(text) => t('Keine Treffer für: ', 'No results for: ') + text}\n      keys=${t('↑↓ wählen · Enter öffnen', '↑↓ choose · Enter opens')}\n      q=${q}\n      setQ=${setQ}\n      results=${all.filter((r) => r.t.toLowerCase().includes(q.toLowerCase()))}\n      close=${() => setOpen(false)}\n    />`\n  }`;\n}\n\nexport const Keyboard = {\n  parameters: {\n    text: { de: ['Suchen und öffnen'], en: ['Searching and opening'] },\n    docs: { story: { inline: false, height: '340px' } },\n  },\n  render: (_, context) => html`<${Demo} key=${context.globals.locale} t=${words(context)} />`,\n  play: async ({ userEvent }) => {\n    const box = await screen.findByRole('textbox');\n    await waitFor(() => expect(box).toHaveFocus());\n    await userEvent.keyboard('{ArrowDown}');\n    await expect(document.querySelectorAll('.pal-r button')[1]).toHaveClass('on');\n  },\n};\n"
+      }
+    }
+  }
+}

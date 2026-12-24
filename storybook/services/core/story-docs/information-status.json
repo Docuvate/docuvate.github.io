@@ -28,22 +28,6 @@
           "template": [
             "const ValueStates = (_, context) => {\n  const t = words(context);\n  return html`<div class=\"sb-stack\">\n      ${[\n      ['confirmed', 1, t('Bestätigt', 'Confirmed')],\n      ['extracted', 0.95, t('Erkannt', 'Read')],\n      ['extracted', 0.6, t('Unsicher', 'Uncertain')],\n      ['suggested', 1, t('Vorschlag', 'Suggested')],\n      ['missing', 1, t('Fehlt', 'Missing')],\n      ['rejected', 1, t('Verworfen', 'Rejected')],\n    ].map(\n      ([st, conf, text]) =>\n        html`<div key=${text} class=\"sb-row\"><${ValState} st=${st} conf=${conf} />${text}</div>`\n    )}\n    </div>`;\n};"
           ]
-        },
-        "information-status--labels": {
-          "id": "information-status--labels",
-          "name": "Labels",
-          "snippet": "const Labels = (_, context) => {\n  const t = words(context);\n  return html`<div class=\"chips\">\n      <span class=\"tagc\"><${Dot} c=\"var(--dv-color-label-preset-blue)\" />${t('Steuer', 'Tax')}</span\n      ><span class=\"tagc\"\n        ><${Dot}\n          c=\"var(--dv-color-label-preset-emerald)\"\n        />${t('Haus und Garten', 'House and garden')}</span\n      >\n    </div>`;\n};",
-          "template": [
-            "const Labels = (_, context) => {\n  const t = words(context);\n  return html`<div class=\"chips\">\n      <span class=\"tagc\"><${Dot} c=\"var(--dv-color-label-preset-blue)\" />${t('Steuer', 'Tax')}</span\n      ><span class=\"tagc\"\n        ><${Dot}\n          c=\"var(--dv-color-label-preset-emerald)\"\n        />${t('Haus und Garten', 'House and garden')}</span\n      >\n    </div>`;\n};"
-          ]
-        },
-        "information-status--notice": {
-          "id": "information-status--notice",
-          "name": "Notice",
-          "snippet": "const Notice = (_, context) => {\n  const t = words(context);\n  return html`<div class=\"reason\">\n      <${Icon} n=\"info\" /><span\n        >${t('Der Entwurf gilt erst, wenn Sie ihn aktivieren.', 'The draft only counts once you activate it.')}</span\n      >\n    </div>`;\n};",
-          "template": [
-            "const Notice = (_, context) => {\n  const t = words(context);\n  return html`<div class=\"reason\">\n      <${Icon} n=\"info\" /><span\n        >${t('Der Entwurf gilt erst, wenn Sie ihn aktivieren.', 'The draft only counts once you activate it.')}</span\n      >\n    </div>`;\n};"
-          ]
         }
       }
     }

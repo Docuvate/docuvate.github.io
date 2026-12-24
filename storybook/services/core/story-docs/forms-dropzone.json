@@ -1,0 +1,36 @@
+{
+  "components": {
+    "forms-dropzone": {
+      "id": "forms-dropzone",
+      "name": "DropZone",
+      "path": "./stories/forms/DropZone.stories.js",
+      "stories": {
+        "forms-dropzone--ready": {
+          "id": "forms-dropzone--ready",
+          "name": "Ready",
+          "snippet": "const Ready = (_, context) => {\n  const t = words(context);\n  return html`<${DropZone}\n      title=${t('Dateien hierher ziehen', 'Drag files here')}\n      busyTitle=${t('Wird hochgeladen …', 'Uploading …')}\n      hint=${t('PDF, Bilder, Office und E-Mail', 'PDF, images, Office and email')}\n      action=${t('Dateien auswählen', 'Choose files')}\n      add=${() => {}}\n    />`;\n};",
+          "template": [
+            "const Ready = (_, context) => {\n  const t = words(context);\n  return html`<${DropZone}\n      title=${t('Dateien hierher ziehen', 'Drag files here')}\n      busyTitle=${t('Wird hochgeladen …', 'Uploading …')}\n      hint=${t('PDF, Bilder, Office und E-Mail', 'PDF, images, Office and email')}\n      action=${t('Dateien auswählen', 'Choose files')}\n      add=${() => {}}\n    />`;\n};"
+          ]
+        },
+        "forms-dropzone--over": {
+          "id": "forms-dropzone--over",
+          "name": "Over",
+          "snippet": "const Over = (_, context) => {\n  const t = words(context);\n  return html`<${DropZone}\n      over\n      title=${t('Dateien hierher ziehen', 'Drag files here')}\n      busyTitle=${t('Wird hochgeladen …', 'Uploading …')}\n      hint=${t('PDF, Bilder, Office und E-Mail', 'PDF, images, Office and email')}\n      action=${t('Dateien auswählen', 'Choose files')}\n      add=${() => {}}\n    />`;\n};",
+          "template": [
+            "const Over = (_, context) => {\n  const t = words(context);\n  return html`<${DropZone}\n      over\n      title=${t('Dateien hierher ziehen', 'Drag files here')}\n      busyTitle=${t('Wird hochgeladen …', 'Uploading …')}\n      hint=${t('PDF, Bilder, Office und E-Mail', 'PDF, images, Office and email')}\n      action=${t('Dateien auswählen', 'Choose files')}\n      add=${() => {}}\n    />`;\n};"
+          ]
+        },
+        "forms-dropzone--busy": {
+          "id": "forms-dropzone--busy",
+          "name": "Busy",
+          "snippet": "const Busy = (_, context) => {\n  const t = words(context);\n  return html`<${DropZone}\n      busy\n      title=${t('Dateien hierher ziehen', 'Drag files here')}\n      busyTitle=${t('Wird hochgeladen …', 'Uploading …')}\n      hint=${t('PDF, Bilder, Office und E-Mail', 'PDF, images, Office and email')}\n      action=${t('Dateien auswählen', 'Choose files')}\n      add=${() => {}}\n    />`;\n};",
+          "template": [
+            "const Busy = (_, context) => {\n  const t = words(context);\n  return html`<${DropZone}\n      busy\n      title=${t('Dateien hierher ziehen', 'Drag files here')}\n      busyTitle=${t('Wird hochgeladen …', 'Uploading …')}\n      hint=${t('PDF, Bilder, Office und E-Mail', 'PDF, images, Office and email')}\n      action=${t('Dateien auswählen', 'Choose files')}\n      add=${() => {}}\n    />`;\n};"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

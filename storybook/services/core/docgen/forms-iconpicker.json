@@ -1,0 +1,14 @@
+{
+  "components": {
+    "forms-iconpicker": {
+      "id": "forms-iconpicker",
+      "path": "./stories/forms/IconPicker.stories.js",
+      "name": "IconPicker",
+      "jsDocTags": {},
+      "error": {
+        "name": "No component found",
+        "message": "We could not detect the component from your story file. Specify meta.component.\nstories/forms/IconPicker.stories.js: (10:0)\n> 10 | export default {\n     | ^\n\n./stories/forms/IconPicker.stories.js:\n// SPDX-FileCopyrightText: 2026 Thomas Faust\n// SPDX-License-Identifier: LicenseRef-Docuvate-SUL-1.0\nimport { Btn, IconPick } from '@docuvate/web-next/src/components/kit.js';\nimport { html } from '@docuvate/web-next/src/lib/html.js';\nimport { useState } from 'react';\nimport { expect, screen } from 'storybook/test';\n\nimport { words } from '../../.storybook/globals.js';\n\nexport default {\n  title: 'Forms/IconPicker',\n};\n\nconst ICONS = ['receipt', 'house', 'car', 'heart-pulse', 'landmark', 'plane', 'shield', 'zap'];\nfunction Demo({ t }) {\n  const [icon, set] = useState('receipt');\n  const [open, setOpen] = useState(true);\n  return html`<${Btn} icon=${icon} onClick=${() => setOpen(true)}>${t('Symbol ändern', 'Change the icon')}</${Btn}>${open && html`<${IconPick} title=${t('Symbol wählen', 'Choose an icon')} icons=${ICONS} value=${icon} set=${set} onClose=${() => setOpen(false)} />`}`;\n}\n\nexport const Choosing = {\n  parameters: {\n    text: { de: ['Symbol wählen'], en: ['Choosing an icon'] },\n    docs: { story: { inline: false, height: '340px' } },\n  },\n  render: (_, context) => html`<${Demo} t=${words(context)} />`,\n  play: async () => {\n    await expect(await screen.findByRole('button', { name: 'receipt' })).toHaveAttribute(\n      'aria-pressed',\n      'true'\n    );\n  },\n};\n"
+      }
+    }
+  }
+}

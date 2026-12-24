@@ -1,0 +1,28 @@
+{
+  "components": {
+    "forms-search": {
+      "id": "forms-search",
+      "name": "Search",
+      "path": "./stories/forms/Search.stories.js",
+      "stories": {
+        "forms-search--search-and-filter": {
+          "id": "forms-search--search-and-filter",
+          "name": "Search And Filter",
+          "snippet": "const SearchAndFilter = (_, context) => html`<${SearchDemo} t=${words(context)} />`;",
+          "template": [
+            "const SearchAndFilter = (_, context) => html`<${SearchDemo} t=${words(context)} />`;"
+          ]
+        },
+        "forms-search--several": {
+          "id": "forms-search--several",
+          "name": "Several",
+          "snippet": "const Several = (_, context) => html`<${SeveralDemo} t=${words(context)} />`;",
+          "template": [
+            "const Several = (_, context) => html`<${SeveralDemo} t=${words(context)} />`;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

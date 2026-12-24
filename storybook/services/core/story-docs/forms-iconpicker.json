@@ -1,0 +1,20 @@
+{
+  "components": {
+    "forms-iconpicker": {
+      "id": "forms-iconpicker",
+      "name": "IconPicker",
+      "path": "./stories/forms/IconPicker.stories.js",
+      "stories": {
+        "forms-iconpicker--choosing": {
+          "id": "forms-iconpicker--choosing",
+          "name": "Choosing",
+          "snippet": "const Choosing = (_, context) => html`<${Demo} t=${words(context)} />`;",
+          "template": [
+            "const Choosing = (_, context) => html`<${Demo} t=${words(context)} />`;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

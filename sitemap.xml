@@ -36,12 +36,26 @@
   <url><loc>https://docuvate.de/docs/design/button/</loc></url>
   <url><loc>https://docuvate.de/docs/design/choice/</loc></url>
   <url><loc>https://docuvate.de/docs/design/field/</loc></url>
+  <url><loc>https://docuvate.de/docs/design/dropdown/</loc></url>
   <url><loc>https://docuvate.de/docs/design/date-field/</loc></url>
+  <url><loc>https://docuvate.de/docs/design/search/</loc></url>
+  <url><loc>https://docuvate.de/docs/design/icon-picker/</loc></url>
+  <url><loc>https://docuvate.de/docs/design/drop-zone/</loc></url>
+  <url><loc>https://docuvate.de/docs/design/code-block/</loc></url>
   <url><loc>https://docuvate.de/docs/design/empty-state/</loc></url>
   <url><loc>https://docuvate.de/docs/design/status/</loc></url>
+  <url><loc>https://docuvate.de/docs/design/notice/</loc></url>
+  <url><loc>https://docuvate.de/docs/design/message/</loc></url>
+  <url><loc>https://docuvate.de/docs/design/tag/</loc></url>
+  <url><loc>https://docuvate.de/docs/design/progress/</loc></url>
+  <url><loc>https://docuvate.de/docs/design/table/</loc></url>
   <url><loc>https://docuvate.de/docs/design/dialog/</loc></url>
   <url><loc>https://docuvate.de/docs/design/menu/</loc></url>
+  <url><loc>https://docuvate.de/docs/design/commands/</loc></url>
+  <url><loc>https://docuvate.de/docs/design/popover/</loc></url>
   <url><loc>https://docuvate.de/docs/design/page/</loc></url>
+  <url><loc>https://docuvate.de/docs/design/tabs/</loc></url>
+  <url><loc>https://docuvate.de/docs/design/list/</loc></url>
   <url><loc>https://docuvate.de/docs/design/document-panel/</loc></url>
   <url><loc>https://docuvate.de/docs/sdks/</loc></url>
   <url><loc>https://docuvate.de/impressum/</loc></url>
@@ -83,17 +97,33 @@
   <url><loc>https://docuvate.de/en/docs/design/button/</loc></url>
   <url><loc>https://docuvate.de/en/docs/design/choice/</loc></url>
   <url><loc>https://docuvate.de/en/docs/design/field/</loc></url>
+  <url><loc>https://docuvate.de/en/docs/design/dropdown/</loc></url>
   <url><loc>https://docuvate.de/en/docs/design/date-field/</loc></url>
+  <url><loc>https://docuvate.de/en/docs/design/search/</loc></url>
+  <url><loc>https://docuvate.de/en/docs/design/icon-picker/</loc></url>
+  <url><loc>https://docuvate.de/en/docs/design/drop-zone/</loc></url>
+  <url><loc>https://docuvate.de/en/docs/design/code-block/</loc></url>
   <url><loc>https://docuvate.de/en/docs/design/empty-state/</loc></url>
   <url><loc>https://docuvate.de/en/docs/design/status/</loc></url>
+  <url><loc>https://docuvate.de/en/docs/design/notice/</loc></url>
+  <url><loc>https://docuvate.de/en/docs/design/message/</loc></url>
+  <url><loc>https://docuvate.de/en/docs/design/tag/</loc></url>
+  <url><loc>https://docuvate.de/en/docs/design/progress/</loc></url>
+  <url><loc>https://docuvate.de/en/docs/design/table/</loc></url>
   <url><loc>https://docuvate.de/en/docs/design/dialog/</loc></url>
   <url><loc>https://docuvate.de/en/docs/design/menu/</loc></url>
+  <url><loc>https://docuvate.de/en/docs/design/commands/</loc></url>
+  <url><loc>https://docuvate.de/en/docs/design/popover/</loc></url>
   <url><loc>https://docuvate.de/en/docs/design/page/</loc></url>
+  <url><loc>https://docuvate.de/en/docs/design/tabs/</loc></url>
+  <url><loc>https://docuvate.de/en/docs/design/list/</loc></url>
   <url><loc>https://docuvate.de/en/docs/design/document-panel/</loc></url>
   <url><loc>https://docuvate.de/en/docs/sdks/</loc></url>
   <url><loc>https://docuvate.de/en/impressum/</loc></url>
   <url><loc>https://docuvate.de/en/datenschutz/</loc></url>
   <url><loc>https://docuvate.de/en/license/</loc></url>
+  <url><loc>https://docuvate.de/prism/</loc></url>
+  <url><loc>https://docuvate.de/en/prism/</loc></url>
   <url><loc>https://docuvate.de/vertrauen/</loc></url>
   <url><loc>https://docuvate.de/en/vertrauen/</loc></url>
   <url><loc>https://docuvate.de/marktplatz/</loc></url>

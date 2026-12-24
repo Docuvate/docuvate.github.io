@@ -1,0 +1,14 @@
+{
+  "components": {
+    "layout-tabs": {
+      "id": "layout-tabs",
+      "path": "./stories/layout/Tabs.stories.js",
+      "name": "Tabs",
+      "jsDocTags": {},
+      "error": {
+        "name": "No component found",
+        "message": "We could not detect the component from your story file. Specify meta.component.\nstories/layout/Tabs.stories.js: (9:0)\n> 9 | export default {\n    | ^\n\n./stories/layout/Tabs.stories.js:\n// SPDX-FileCopyrightText: 2026 Thomas Faust\n// SPDX-License-Identifier: LicenseRef-Docuvate-SUL-1.0\nimport { Tabs } from '@docuvate/web-next/src/components/parts.js';\nimport { html } from '@docuvate/web-next/src/lib/html.js';\nimport { expect } from 'storybook/test';\n\nimport { words } from '../../.storybook/globals.js';\n\nexport default {\n  title: 'Layout/Tabs',\n};\n\nexport const Parts = {\n  parameters: { text: { de: ['Teile einer Seite'], en: ['Parts of a page'] } },\n  render: (_, context) => {\n    const t = words(context);\n    return html`<${Tabs}\n      label=${t('Marktplatz', 'Marketplace')}\n      value=\"labels\"\n      items=${[\n        ['schemas', t('Schemas', 'Schemas'), '#schemas', 24],\n        ['labels', t('Label-Sets', 'Label sets'), '#labels', 6],\n        ['automations', t('Automationen', 'Automations'), '#automations', 9],\n      ]}\n    />`;\n  },\n  play: async ({ canvas }) => {\n    await expect(canvas.getAllByRole('link')[1]).toHaveAttribute('aria-current', 'page');\n  },\n};\n"
+      }
+    }
+  }
+}

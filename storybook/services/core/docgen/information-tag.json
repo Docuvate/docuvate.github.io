@@ -1,0 +1,14 @@
+{
+  "components": {
+    "information-tag": {
+      "id": "information-tag",
+      "path": "./stories/information/Tag.stories.js",
+      "name": "Tag",
+      "jsDocTags": {},
+      "error": {
+        "name": "No component found",
+        "message": "We could not detect the component from your story file. Specify meta.component.\nstories/information/Tag.stories.js: (10:0)\n> 10 | export default {\n     | ^\n\n./stories/information/Tag.stories.js:\n// SPDX-FileCopyrightText: 2026 Thomas Faust\n// SPDX-License-Identifier: LicenseRef-Docuvate-SUL-1.0\nimport { Tag } from '@docuvate/web-next/src/components/parts.js';\nimport { html } from '@docuvate/web-next/src/lib/html.js';\nimport { useState } from 'react';\nimport { expect } from 'storybook/test';\n\nimport { words } from '../../.storybook/globals.js';\n\nexport default {\n  title: 'Information/Tag',\n};\n\nfunction RemoveDemo({ t }) {\n  const [names, set] = useState([t('Steuer', 'Tax'), t('Haus', 'House')]);\n  return html`<div class=\"chips\">\n    ${names.map((name) => html`<${Tag} key=${name} removeLabel=${t('Label entfernen: ', 'Remove label: ') + name} remove=${() => set(names.filter((x) => x !== name))}>${name}</${Tag}>`)}\n  </div>`;\n}\n\nexport const Labels = {\n  parameters: { text: { de: ['Labels'], en: ['Labels'] } },\n  render: (_, context) => {\n    const t = words(context);\n    return html`<div class=\"chips\"><${Tag} c=\"var(--dv-color-label-preset-blue)\">${t('Steuer', 'Tax')}</${Tag}><${Tag} c=\"var(--dv-color-label-preset-emerald)\">${t('Haus und Garten', 'House and garden')}</${Tag}><${Tag}>${t('Ohne Farbe', 'No colour')}</${Tag}></div>`;\n  },\n};\nexport const Removable = {\n  parameters: { text: { de: ['Zum Entfernen'], en: ['Removable'] } },\n  render: (_, context) => html`<${RemoveDemo} key=${context.globals.locale} t=${words(context)} />`,\n  play: async ({ canvas, userEvent, globals }) => {\n    const t = words({ globals });\n    await userEvent.click(\n      canvas.getByRole('button', { name: t('Label entfernen: Steuer', 'Remove label: Tax') })\n    );\n    await expect(canvas.getAllByRole('button')).toHaveLength(1);\n  },\n};\n"
+      }
+    }
+  }
+}

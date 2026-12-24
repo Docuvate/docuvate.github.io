@@ -1,0 +1,20 @@
+{
+  "components": {
+    "layout-tabs": {
+      "id": "layout-tabs",
+      "name": "Tabs",
+      "path": "./stories/layout/Tabs.stories.js",
+      "stories": {
+        "layout-tabs--parts": {
+          "id": "layout-tabs--parts",
+          "name": "Parts",
+          "snippet": "const Parts = (_, context) => {\n  const t = words(context);\n  return html`<${Tabs}\n      label=${t('Marktplatz', 'Marketplace')}\n      value=\"labels\"\n      items=${[\n      ['schemas', t('Schemas', 'Schemas'), '#schemas', 24],\n      ['labels', t('Label-Sets', 'Label sets'), '#labels', 6],\n      ['automations', t('Automationen', 'Automations'), '#automations', 9],\n    ]}\n    />`;\n};",
+          "template": [
+            "const Parts = (_, context) => {\n  const t = words(context);\n  return html`<${Tabs}\n      label=${t('Marktplatz', 'Marketplace')}\n      value=\"labels\"\n      items=${[\n      ['schemas', t('Schemas', 'Schemas'), '#schemas', 24],\n      ['labels', t('Label-Sets', 'Label sets'), '#labels', 6],\n      ['automations', t('Automationen', 'Automations'), '#automations', 9],\n    ]}\n    />`;\n};"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

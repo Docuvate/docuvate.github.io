@@ -1,0 +1,14 @@
+{
+  "components": {
+    "information-notice": {
+      "id": "information-notice",
+      "path": "./stories/information/Notice.stories.js",
+      "name": "Notice",
+      "jsDocTags": {},
+      "error": {
+        "name": "No component found",
+        "message": "We could not detect the component from your story file. Specify meta.component.\nstories/information/Notice.stories.js: (10:0)\n> 10 | export default {\n     | ^\n\n./stories/information/Notice.stories.js:\n// SPDX-FileCopyrightText: 2026 Thomas Faust\n// SPDX-License-Identifier: LicenseRef-Docuvate-SUL-1.0\nimport { Btn } from '@docuvate/web-next/src/components/kit.js';\nimport { Note } from '@docuvate/web-next/src/components/parts.js';\nimport { html } from '@docuvate/web-next/src/lib/html.js';\nimport { expect } from 'storybook/test';\n\nimport { words } from '../../.storybook/globals.js';\n\nexport default {\n  title: 'Information/Notice',\n};\n\nexport const Neutral = {\n  parameters: { text: { de: ['Gut zu wissen'], en: ['Good to know'] } },\n  render: (_, context) => {\n    const t = words(context);\n    return html`<${Note}>${t('Der Entwurf gilt erst, wenn Sie ihn aktivieren.', 'The draft only counts once you activate it.')}</${Note}>`;\n  },\n};\nexport const WithAction = {\n  parameters: { text: { de: ['Wartet auf Sie'], en: ['Waiting for you'] } },\n  render: (_, context) => {\n    const t = words(context);\n    return html`<${Note} tone=\"warn\" icon=\"circle-help\" acts=${html`<${Btn} kind=\"primary\">${t('Prüfen', 'Review')}</${Btn}>`}>${t('Zwei Aufgaben warten auf Sie.', 'Two tasks are waiting for you.')}</${Note}>`;\n  },\n};\nexport const Failed = {\n  parameters: {\n    text: {\n      de: ['Etwas ging schief', 'Wird beim Erscheinen vorgelesen.'],\n      en: ['Something went wrong', 'Read out when it appears.'],\n    },\n  },\n  render: (_, context) => {\n    const t = words(context);\n    return html`<${Note} tone=\"err\" acts=${html`<${Btn}>${t('Noch einmal versuchen', 'Try again')}</${Btn}>`}>${t('Die Daten konnten nicht geladen werden.', 'The data could not be loaded.')}</${Note}>`;\n  },\n  play: async ({ canvas }) => {\n    await expect(canvas.getByRole('alert')).toBeVisible();\n  },\n};\n"
+      }
+    }
+  }
+}

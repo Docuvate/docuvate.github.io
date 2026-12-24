@@ -1,0 +1,20 @@
+{
+  "components": {
+    "information-table": {
+      "id": "information-table",
+      "name": "Table",
+      "path": "./stories/information/Table.stories.js",
+      "stories": {
+        "information-table--rows": {
+          "id": "information-table--rows",
+          "name": "Rows",
+          "snippet": "const Rows = (_, context) => {\n  const t = words(context);\n  return html`<div\n      class=\"table box0\"\n      tabindex=\"0\"\n      role=\"region\"\n      aria-label=${t('Dokumente', 'Documents')}\n    >\n      <table>\n        <thead>\n          <tr>\n            <th>${t('Dokument', 'Document')}</th>\n            <th>${t('Stand', 'State')}</th>\n            <th class=\"r\">${t('Betrag', 'Amount')}</th>\n          </tr>\n        </thead>\n        <tbody>\n          ${[\n          [\n            t('Stromrechnung', 'Electricity bill'),\n            t('Bestätigt', 'Confirmed'),\n            'ok',\n            t('84,20 €', '€84.20'),\n          ],\n          [\n            t('Wasserrechnung', 'Water bill'),\n            t('Unsicher', 'Uncertain'),\n            'warn',\n            t('31,75 €', '€31.75'),\n          ],\n          [\n            t('Handyvertrag', 'Phone contract'),\n            t('Bestätigt', 'Confirmed'),\n            'ok',\n            t('19,99 €', '€19.99'),\n          ],\n        ].map(\n          ([name, state, tone, sum]) =>\n            html`<tr key=${name}><td>${name}</td><td><${Badge} tone=${tone}>${state}</${Badge}></td><td class=\"r num\">${sum}</td></tr>`\n        )}\n        </tbody>\n      </table>\n    </div>`;\n};",
+          "template": [
+            "const Rows = (_, context) => {\n  const t = words(context);\n  return html`<div\n      class=\"table box0\"\n      tabindex=\"0\"\n      role=\"region\"\n      aria-label=${t('Dokumente', 'Documents')}\n    >\n      <table>\n        <thead>\n          <tr>\n            <th>${t('Dokument', 'Document')}</th>\n            <th>${t('Stand', 'State')}</th>\n            <th class=\"r\">${t('Betrag', 'Amount')}</th>\n          </tr>\n        </thead>\n        <tbody>\n          ${[\n          [\n            t('Stromrechnung', 'Electricity bill'),\n            t('Bestätigt', 'Confirmed'),\n            'ok',\n            t('84,20 €', '€84.20'),\n          ],\n          [\n            t('Wasserrechnung', 'Water bill'),\n            t('Unsicher', 'Uncertain'),\n            'warn',\n            t('31,75 €', '€31.75'),\n          ],\n          [\n            t('Handyvertrag', 'Phone contract'),\n            t('Bestätigt', 'Confirmed'),\n            'ok',\n            t('19,99 €', '€19.99'),\n          ],\n        ].map(\n          ([name, state, tone, sum]) =>\n            html`<tr key=${name}><td>${name}</td><td><${Badge} tone=${tone}>${state}</${Badge}></td><td class=\"r num\">${sum}</td></tr>`\n        )}\n        </tbody>\n      </table>\n    </div>`;\n};"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}
