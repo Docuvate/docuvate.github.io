@@ -620,7 +620,7 @@
 <header>
   <div class="wrap">
     <h1>Manifest Debugger</h1>
-    <div class="summary"><a class="filter-pill all" data-k="all" href="#filter-all">All</a><a class="filter-pill err" data-k="errors" href="#filter-errors">29/29 API errors</a><a class="filter-pill info" data-k="infos" href="#filter-infos">29/29 infos</a><a class="filter-pill err" data-k="story-errors" href="#filter-story-errors">6/77 story errors</a><a class="filter-pill ok" data-k="docs" href="#filter-docs">5 docs ok</a></div>
+    <div class="summary"><a class="filter-pill all" data-k="all" href="#filter-all">All</a><a class="filter-pill err" data-k="errors" href="#filter-errors">29/29 API errors</a><a class="filter-pill info" data-k="infos" href="#filter-infos">29/29 infos</a><a class="filter-pill err" data-k="story-errors" href="#filter-story-errors">6/78 story errors</a><a class="filter-pill ok" data-k="docs" href="#filter-docs">5 docs ok</a></div>
   </div>
 </header>
 <main>
@@ -648,7 +648,7 @@
       <div class="badges">
         <label for="c-0-forms-button-err" class="badge err as-toggle">API error</label>
         <label for="c-0-forms-button-info" class="badge info as-toggle">1 info</label>
-        <label for="c-0-forms-button-stories" class="badge ok as-toggle">7 stories</label>
+        <label for="c-0-forms-button-stories" class="badge ok as-toggle">8 stories</label>
         
         
       </div>
@@ -698,7 +698,7 @@ export default {
   argTypes: {
     kind: {
       control: &#39;select&#39;,
-      options: [&#39;&#39;, &#39;primary&#39;, &#39;ghost&#39;, &#39;danger&#39;, &#39;danger solid&#39;],
+      options: [&#39;&#39;, &#39;primary&#39;, &#39;ghost&#39;, &#39;danger&#39;, &#39;danger solid&#39;, &#39;primary lg&#39;, &#39;sm&#39;],
       text: { de: &#39;Wichtigkeit der Aktion&#39;, en: &#39;How important the action is&#39; },
     },
     icon: {
@@ -739,6 +739,16 @@ export const Ghost = {
   parameters: {
     text: { de: [&#39;Zurückhaltend&#39;], en: [&#39;Quiet&#39;] },
     samples: { de: { label: &#39;Mehr anzeigen&#39; }, en: { label: &#39;Show more&#39; } },
+  },
+};
+export const Large = {
+  args: { kind: &#39;primary lg&#39; },
+  parameters: {
+    text: {
+      de: [&#39;Groß&#39;, &#39;Für den einen Schritt, zu dem eine Seite der Website einlädt.&#39;],
+      en: [&#39;Large&#39;, &#39;For the one step a page of the website invites to.&#39;],
+    },
+    samples: { de: { label: &#39;Auf die Warteliste&#39; }, en: { label: &#39;Join the waitlist&#39; } },
   },
 };
 export const Danger = {
@@ -831,6 +841,16 @@ export const IconOnly = {
               
               
               <pre><code>const Ghost = ({ label, ...args }) =&gt; html`&lt;${Btn} ...${args}&gt;${label}&lt;/${Btn}&gt;`;</code></pre>
+              
+            </div>
+            <div class="note ok">
+              <div class="row">
+                <span class="ex-name">Large</span>
+                <span class="badge ok">story ok</span>
+              </div>
+              
+              
+              <pre><code>const Large = ({ label, ...args }) =&gt; html`&lt;${Btn} ...${args}&gt;${label}&lt;/${Btn}&gt;`;</code></pre>
               
             </div>
             <div class="note ok">
@@ -5926,7 +5946,7 @@ export const Sizes = {
       <div class="badges">
         <label for="c-error-0-forms-button-err" class="badge err as-toggle">API error</label>
         <label for="c-error-0-forms-button-info" class="badge info as-toggle">1 info</label>
-        <label for="c-error-0-forms-button-stories" class="badge ok as-toggle">7 stories</label>
+        <label for="c-error-0-forms-button-stories" class="badge ok as-toggle">8 stories</label>
         
         
       </div>
@@ -5976,7 +5996,7 @@ export default {
   argTypes: {
     kind: {
       control: &#39;select&#39;,
-      options: [&#39;&#39;, &#39;primary&#39;, &#39;ghost&#39;, &#39;danger&#39;, &#39;danger solid&#39;],
+      options: [&#39;&#39;, &#39;primary&#39;, &#39;ghost&#39;, &#39;danger&#39;, &#39;danger solid&#39;, &#39;primary lg&#39;, &#39;sm&#39;],
       text: { de: &#39;Wichtigkeit der Aktion&#39;, en: &#39;How important the action is&#39; },
     },
     icon: {
@@ -6017,6 +6037,16 @@ export const Ghost = {
   parameters: {
     text: { de: [&#39;Zurückhaltend&#39;], en: [&#39;Quiet&#39;] },
     samples: { de: { label: &#39;Mehr anzeigen&#39; }, en: { label: &#39;Show more&#39; } },
+  },
+};
+export const Large = {
+  args: { kind: &#39;primary lg&#39; },
+  parameters: {
+    text: {
+      de: [&#39;Groß&#39;, &#39;Für den einen Schritt, zu dem eine Seite der Website einlädt.&#39;],
+      en: [&#39;Large&#39;, &#39;For the one step a page of the website invites to.&#39;],
+    },
+    samples: { de: { label: &#39;Auf die Warteliste&#39; }, en: { label: &#39;Join the waitlist&#39; } },
   },
 };
 export const Danger = {
@@ -6109,6 +6139,16 @@ export const IconOnly = {
               
               
               <pre><code>const Ghost = ({ label, ...args }) =&gt; html`&lt;${Btn} ...${args}&gt;${label}&lt;/${Btn}&gt;`;</code></pre>
+              
+            </div>
+            <div class="note ok">
+              <div class="row">
+                <span class="ex-name">Large</span>
+                <span class="badge ok">story ok</span>
+              </div>
+              
+              
+              <pre><code>const Large = ({ label, ...args }) =&gt; html`&lt;${Btn} ...${args}&gt;${label}&lt;/${Btn}&gt;`;</code></pre>
               
             </div>
             <div class="note ok">
