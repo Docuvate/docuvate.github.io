@@ -25,9 +25,9 @@
         "forms-dropdown--long-list": {
           "id": "forms-dropdown--long-list",
           "name": "Long List",
-          "snippet": "const LongList = (args, context) =>\n  html`<${Kept}\n      label=${words(context)('Jahr', 'Year')}\n      set=${args.set}\n      value=${2026}\n      options=${years}\n    />`;",
+          "snippet": "const LongList = (args, context) =>\n  html`<${Kept}\n      label=${words(context)('Jahr', 'Year')}\n      set=${args.set}\n      value=${2026}\n      options=${years}\n      locale=${context.globals.locale}\n    />`;",
           "template": [
-            "const LongList = (args, context) =>\n  html`<${Kept}\n      label=${words(context)('Jahr', 'Year')}\n      set=${args.set}\n      value=${2026}\n      options=${years}\n    />`;"
+            "const LongList = (args, context) =>\n  html`<${Kept}\n      label=${words(context)('Jahr', 'Year')}\n      set=${args.set}\n      value=${2026}\n      options=${years}\n      locale=${context.globals.locale}\n    />`;"
           ]
         },
         "forms-dropdown--adding": {
