@@ -620,13 +620,13 @@
 <header>
   <div class="wrap">
     <h1>Manifest Debugger</h1>
-    <div class="summary"><a class="filter-pill all" data-k="all" href="#filter-all">All</a><a class="filter-pill err" data-k="errors" href="#filter-errors">14/14 API errors</a><a class="filter-pill info" data-k="infos" href="#filter-infos">14/14 infos</a><a class="filter-pill err" data-k="story-errors" href="#filter-story-errors">6/45 story errors</a><a class="filter-pill ok" data-k="docs" href="#filter-docs">5 docs ok</a></div>
+    <div class="summary"><a class="filter-pill all" data-k="all" href="#filter-all">All</a><a class="filter-pill err" data-k="errors" href="#filter-errors">15/15 API errors</a><a class="filter-pill info" data-k="infos" href="#filter-infos">15/15 infos</a><a class="filter-pill err" data-k="story-errors" href="#filter-story-errors">6/49 story errors</a><a class="filter-pill ok" data-k="docs" href="#filter-docs">5 docs ok</a></div>
   </div>
 </header>
 <main>
   <div class="wrap">
     <div class="note ok" style="margin-bottom: 16px;">
-              Using <code>react-component-meta</code>. Generation took <strong>0.0s</strong>.
+              Using <code>react-component-meta</code>. Generation took <strong>0.1s</strong>.
             </div>
     <h2 class="section-title">Components</h2>
     <div class="grid" role="list">
@@ -1243,6 +1243,238 @@ export const Roles = {
   </div>
 </article>
 <article
+  id="forms-date-field"
+  class="card 
+  has-error
+  has-info
+  no-story-error
+  no-story-warning
+  
+  no-doc-error"
+  role="listitem"
+  aria-label="Datefield">
+  <div class="head">
+    <div class="title">
+      <h2><span class="status-dot dot-err"></span> Datefield</h2>
+      <div class="badges">
+        <label for="c-3-forms-date-field-err" class="badge err as-toggle">API error</label>
+        <label for="c-3-forms-date-field-info" class="badge info as-toggle">1 info</label>
+        <label for="c-3-forms-date-field-stories" class="badge ok as-toggle">4 stories</label>
+        
+        
+      </div>
+    </div>
+    <div class="meta" title="./stories/forms/DateField.stories.js">forms-date-field · ./stories/forms/DateField.stories.js</div>
+    
+    
+    
+  </div>
+
+  <!-- ⬇️ Hidden toggles must be siblings BEFORE .panels -->
+  <input id="c-3-forms-date-field-err" class="tg tg-err" type="checkbox" hidden />
+  <input id="c-3-forms-date-field-info" class="tg tg-info" type="checkbox" hidden />
+  <input id="c-3-forms-date-field-stories" class="tg tg-stories" type="checkbox" hidden />
+  
+  
+  
+
+  <div class="panels">
+    
+        <div class="panel panel-err">
+          
+    <div class="note err">
+      <div class="note-title">API error</div>
+      <div class="note-body"><pre><code>We could not detect the component from your story file. Specify meta.component.
+stories/forms/DateField.stories.js: (10:0)
+&gt; 10 | export default {
+     | ^
+
+./stories/forms/DateField.stories.js:
+// SPDX-FileCopyrightText: 2026 Thomas Faust
+// SPDX-License-Identifier: LicenseRef-Docuvate-SUL-1.0
+import { DateField } from &#39;@docuvate/web-next/src/components/dateField.js&#39;;
+import { Field } from &#39;@docuvate/web-next/src/components/kit.js&#39;;
+import { html } from &#39;@docuvate/web-next/src/lib/html.js&#39;;
+import { expect, fn, screen, waitFor } from &#39;storybook/test&#39;;
+
+import { words } from &#39;../../.storybook/globals.js&#39;;
+
+export default {
+  title: &#39;Forms/Date field&#39;,
+  parameters: {
+    controls: { disable: false },
+    samples: { de: { label: &#39;Rechnungsdatum&#39; }, en: { label: &#39;Invoice date&#39; } },
+  },
+  render: (args) =&gt;
+    html`&lt;div style=${{ maxWidth: &#39;360px&#39; }}&gt;&lt;${Field} label=${args.label}&gt;&lt;${DateField} ...${args} /&gt;&lt;/${Field}&gt;&lt;/div&gt;`,
+  args: { label: undefined, value: &#39;2026-12-10&#39;, error: undefined, disabled: false, set: fn() },
+  argTypes: {
+    label: {
+      control: &#39;text&#39;,
+      text: { de: &#39;Name für Screenreader&#39;, en: &#39;Name for screen readers&#39; },
+    },
+    value: {
+      control: &#39;text&#39;,
+      text: { de: &#39;ISO-Datum oder leer&#39;, en: &#39;ISO date or empty&#39; },
+    },
+    error: {
+      control: &#39;text&#39;,
+      text: { de: &#39;Steht unter dem Feld&#39;, en: &#39;Shown below the field&#39; },
+    },
+    disabled: { control: &#39;boolean&#39;, text: { de: &#39;Nicht bedienbar&#39;, en: &#39;Not usable&#39; } },
+    set: {
+      control: false,
+      text: {
+        de: &#39;Läuft bei jeder Änderung: ISO-Datum, leer oder null&#39;,
+        en: &#39;Runs with every change: ISO date, empty or null&#39;,
+      },
+    },
+    commit: {
+      control: false,
+      text: {
+        de: &#39;Läuft, wenn die Eingabe fertig ist, für Stellen, die sofort speichern&#39;,
+        en: &#39;Runs once an entry is finished, for places that save at once&#39;,
+      },
+    },
+  },
+};
+
+const field = (canvas, globals) =&gt;
+  canvas.getByRole(&#39;textbox&#39;, { name: words({ globals })(&#39;Rechnungsdatum&#39;, &#39;Invoice date&#39;) });
+
+export const Typing = {
+  parameters: { text: { de: [&#39;Datum&#39;], en: [&#39;Date&#39;] } },
+  play: async ({ canvas, userEvent, args, globals }) =&gt; {
+    const input = field(canvas, globals);
+    await userEvent.clear(input);
+    await userEvent.type(input, &#39;31012027&#39;);
+    await expect(args.set).toHaveBeenLastCalledWith(&#39;2027-01-31&#39;, &#39;31.01.2027&#39;);
+    await userEvent.tab();
+    await userEvent.tab();
+    await expect(input).toHaveValue(&#39;31.01.2027&#39;);
+  },
+};
+
+export const Picking = {
+  parameters: {
+    text: {
+      de: [&#39;Kalender&#39;, &#39;Pfeiltasten wechseln den Tag, Bild auf und ab den Monat.&#39;],
+      en: [&#39;Calendar&#39;, &#39;Arrow keys change the day, Page Up and Page Down the month.&#39;],
+    },
+  },
+  play: async ({ canvas, userEvent, args, globals }) =&gt; {
+    const input = field(canvas, globals);
+    await userEvent.click(canvas.getByRole(&#39;button&#39;, { name: /Kalender öffnen/ }));
+    const day = (name) =&gt; screen.getByRole(&#39;gridcell&#39;, { name });
+    await waitFor(() =&gt; expect(day(&#39;Donnerstag, 10. Dezember 2026&#39;)).toHaveFocus());
+    await userEvent.keyboard(&#39;{PageDown}{ArrowDown}&#39;);
+    await expect(day(&#39;Sonntag, 17. Januar 2027&#39;)).toHaveFocus();
+    await userEvent.keyboard(&#39;{Enter}&#39;);
+    await expect(args.set).toHaveBeenLastCalledWith(&#39;2027-01-17&#39;, &#39;17.01.2027&#39;);
+    await expect(input).toHaveValue(&#39;17.01.2027&#39;);
+    await userEvent.click(canvas.getByRole(&#39;button&#39;, { name: /Kalender öffnen/ }));
+    await userEvent.keyboard(&#39;{Escape}&#39;);
+    await expect(screen.queryByRole(&#39;dialog&#39;)).toBeNull();
+    await userEvent.click(canvas.getByRole(&#39;button&#39;, { name: /Kalender öffnen/ }));
+    await waitFor(() =&gt; expect(day(&#39;Sonntag, 17. Januar 2027&#39;)).toHaveFocus());
+  },
+};
+
+export const NotADate = {
+  parameters: {
+    text: {
+      de: [&#39;Kein Datum&#39;, &#39;Das Feld prüft die Eingabe beim Verlassen und sagt, was erwartet wird.&#39;],
+      en: [&#39;Not a date&#39;, &#39;The field checks the entry when you leave it and says what it expects.&#39;],
+    },
+  },
+  args: { value: &#39;&#39; },
+  play: async ({ canvas, userEvent, args, globals }) =&gt; {
+    await userEvent.type(field(canvas, globals), &#39;31.02.2027&#39;);
+    await expect(args.set).toHaveBeenLastCalledWith(null, &#39;31.02.2027&#39;);
+    await userEvent.click(document.body);
+    await expect(await canvas.findByRole(&#39;alert&#39;)).toHaveTextContent(&#39;kein gültiges Datum&#39;);
+  },
+};
+
+export const Disabled = {
+  parameters: { text: { de: [&#39;Gesperrt&#39;], en: [&#39;Disabled&#39;] } },
+  args: { disabled: true },
+};
+</code></pre></div>
+    </div>
+        </div>
+    
+        <div class="panel panel-info">
+          
+    <div class="note info">
+      <div class="note-title">Info</div>
+      <div class="note-body">No description found. Write a jsdoc comment such as /** Component description */.</div>
+    </div>
+        </div>
+    
+    
+        <div class="panel panel-stories">
+          
+          
+          
+          <div class="note ok">
+                <div class="row">
+                  <span class="ex-name">Imports</span>
+                </div>
+                <pre><code>import { fn } from 'storybook/test';</code></pre>
+              </div>
+          
+          
+            <div class="note ok">
+              <div class="row">
+                <span class="ex-name">Typing</span>
+                <span class="badge ok">story ok</span>
+              </div>
+              
+              
+              <pre><code>const Typing = (args) =&gt;
+  html`&lt;div style=${{ maxWidth: &#39;360px&#39; }}&gt;&lt;${Field} label=${args.label}&gt;&lt;${DateField} ...${args} /&gt;&lt;/${Field}&gt;&lt;/div&gt;`;</code></pre>
+              
+            </div>
+            <div class="note ok">
+              <div class="row">
+                <span class="ex-name">Picking</span>
+                <span class="badge ok">story ok</span>
+              </div>
+              
+              
+              <pre><code>const Picking = (args) =&gt;
+  html`&lt;div style=${{ maxWidth: &#39;360px&#39; }}&gt;&lt;${Field} label=${args.label}&gt;&lt;${DateField} ...${args} /&gt;&lt;/${Field}&gt;&lt;/div&gt;`;</code></pre>
+              
+            </div>
+            <div class="note ok">
+              <div class="row">
+                <span class="ex-name">Not A Date</span>
+                <span class="badge ok">story ok</span>
+              </div>
+              
+              
+              <pre><code>const NotADate = (args) =&gt;
+  html`&lt;div style=${{ maxWidth: &#39;360px&#39; }}&gt;&lt;${Field} label=${args.label}&gt;&lt;${DateField} ...${args} /&gt;&lt;/${Field}&gt;&lt;/div&gt;`;</code></pre>
+              
+            </div>
+            <div class="note ok">
+              <div class="row">
+                <span class="ex-name">Disabled</span>
+                <span class="badge ok">story ok</span>
+              </div>
+              
+              
+              <pre><code>const Disabled = (args) =&gt;
+  html`&lt;div style=${{ maxWidth: &#39;360px&#39; }}&gt;&lt;${Field} label=${args.label}&gt;&lt;${DateField} ...${args} /&gt;&lt;/${Field}&gt;&lt;/div&gt;`;</code></pre>
+              
+            </div>
+        </div>
+    
+    
+  </div>
+</article>
+<article
   id="overlays-dialog"
   class="card 
   has-error
@@ -1257,9 +1489,9 @@ export const Roles = {
     <div class="title">
       <h2><span class="status-dot dot-err"></span> Dialog</h2>
       <div class="badges">
-        <label for="c-3-overlays-dialog-err" class="badge err as-toggle">API error</label>
-        <label for="c-3-overlays-dialog-info" class="badge info as-toggle">2 infos</label>
-        <label for="c-3-overlays-dialog-stories" class="badge ok as-toggle">4 stories</label>
+        <label for="c-4-overlays-dialog-err" class="badge err as-toggle">API error</label>
+        <label for="c-4-overlays-dialog-info" class="badge info as-toggle">2 infos</label>
+        <label for="c-4-overlays-dialog-stories" class="badge ok as-toggle">4 stories</label>
         
         
       </div>
@@ -1271,9 +1503,9 @@ export const Roles = {
   </div>
 
   <!-- ⬇️ Hidden toggles must be siblings BEFORE .panels -->
-  <input id="c-3-overlays-dialog-err" class="tg tg-err" type="checkbox" hidden />
-  <input id="c-3-overlays-dialog-info" class="tg tg-info" type="checkbox" hidden />
-  <input id="c-3-overlays-dialog-stories" class="tg tg-stories" type="checkbox" hidden />
+  <input id="c-4-overlays-dialog-err" class="tg tg-err" type="checkbox" hidden />
+  <input id="c-4-overlays-dialog-info" class="tg tg-info" type="checkbox" hidden />
+  <input id="c-4-overlays-dialog-stories" class="tg tg-stories" type="checkbox" hidden />
   
   
   
@@ -1457,9 +1689,9 @@ export const ConfirmDelete = {
     <div class="title">
       <h2><span class="status-dot dot-err"></span> Documentpanel</h2>
       <div class="badges">
-        <label for="c-4-patterns-document-panel-err" class="badge err as-toggle">API error</label>
-        <label for="c-4-patterns-document-panel-info" class="badge info as-toggle">2 infos</label>
-        <label for="c-4-patterns-document-panel-stories" class="badge ok as-toggle">1 story</label>
+        <label for="c-5-patterns-document-panel-err" class="badge err as-toggle">API error</label>
+        <label for="c-5-patterns-document-panel-info" class="badge info as-toggle">2 infos</label>
+        <label for="c-5-patterns-document-panel-stories" class="badge ok as-toggle">1 story</label>
         
         
       </div>
@@ -1471,9 +1703,9 @@ export const ConfirmDelete = {
   </div>
 
   <!-- ⬇️ Hidden toggles must be siblings BEFORE .panels -->
-  <input id="c-4-patterns-document-panel-err" class="tg tg-err" type="checkbox" hidden />
-  <input id="c-4-patterns-document-panel-info" class="tg tg-info" type="checkbox" hidden />
-  <input id="c-4-patterns-document-panel-stories" class="tg tg-stories" type="checkbox" hidden />
+  <input id="c-5-patterns-document-panel-err" class="tg tg-err" type="checkbox" hidden />
+  <input id="c-5-patterns-document-panel-info" class="tg tg-info" type="checkbox" hidden />
+  <input id="c-5-patterns-document-panel-stories" class="tg tg-stories" type="checkbox" hidden />
   
   
   
@@ -1598,9 +1830,9 @@ export const Fields = {
     <div class="title">
       <h2><span class="status-dot dot-err"></span> Emptystate</h2>
       <div class="badges">
-        <label for="c-5-information-empty-state-err" class="badge err as-toggle">API error</label>
-        <label for="c-5-information-empty-state-info" class="badge info as-toggle">2 infos</label>
-        <label for="c-5-information-empty-state-stories" class="badge ok as-toggle">2 stories</label>
+        <label for="c-6-information-empty-state-err" class="badge err as-toggle">API error</label>
+        <label for="c-6-information-empty-state-info" class="badge info as-toggle">2 infos</label>
+        <label for="c-6-information-empty-state-stories" class="badge ok as-toggle">2 stories</label>
         
         
       </div>
@@ -1612,9 +1844,9 @@ export const Fields = {
   </div>
 
   <!-- ⬇️ Hidden toggles must be siblings BEFORE .panels -->
-  <input id="c-5-information-empty-state-err" class="tg tg-err" type="checkbox" hidden />
-  <input id="c-5-information-empty-state-info" class="tg tg-info" type="checkbox" hidden />
-  <input id="c-5-information-empty-state-stories" class="tg tg-stories" type="checkbox" hidden />
+  <input id="c-6-information-empty-state-err" class="tg tg-err" type="checkbox" hidden />
+  <input id="c-6-information-empty-state-info" class="tg tg-info" type="checkbox" hidden />
+  <input id="c-6-information-empty-state-stories" class="tg tg-stories" type="checkbox" hidden />
   
   
   
@@ -1726,9 +1958,9 @@ export const WithMascot = {
     <div class="title">
       <h2><span class="status-dot dot-err"></span> Field</h2>
       <div class="badges">
-        <label for="c-6-forms-field-err" class="badge err as-toggle">API error</label>
-        <label for="c-6-forms-field-info" class="badge info as-toggle">2 infos</label>
-        <label for="c-6-forms-field-stories" class="badge ok as-toggle">5 stories</label>
+        <label for="c-7-forms-field-err" class="badge err as-toggle">API error</label>
+        <label for="c-7-forms-field-info" class="badge info as-toggle">2 infos</label>
+        <label for="c-7-forms-field-stories" class="badge ok as-toggle">5 stories</label>
         
         
       </div>
@@ -1740,9 +1972,9 @@ export const WithMascot = {
   </div>
 
   <!-- ⬇️ Hidden toggles must be siblings BEFORE .panels -->
-  <input id="c-6-forms-field-err" class="tg tg-err" type="checkbox" hidden />
-  <input id="c-6-forms-field-info" class="tg tg-info" type="checkbox" hidden />
-  <input id="c-6-forms-field-stories" class="tg tg-stories" type="checkbox" hidden />
+  <input id="c-7-forms-field-err" class="tg tg-err" type="checkbox" hidden />
+  <input id="c-7-forms-field-info" class="tg tg-info" type="checkbox" hidden />
+  <input id="c-7-forms-field-stories" class="tg tg-stories" type="checkbox" hidden />
   
   
   
@@ -1754,13 +1986,14 @@ export const WithMascot = {
     <div class="note err">
       <div class="note-title">API error</div>
       <div class="note-body"><pre><code>We could not detect the component from your story file. Specify meta.component.
-stories/forms/Field.stories.js: (9:0)
-&gt; 9 | export default {
-    | ^
+stories/forms/Field.stories.js: (10:0)
+&gt; 10 | export default {
+     | ^
 
 ./stories/forms/Field.stories.js:
 // SPDX-FileCopyrightText: 2026 Thomas Faust
 // SPDX-License-Identifier: LicenseRef-Docuvate-SUL-1.0
+import { DateField } from &#39;@docuvate/web-next/src/components/dateField.js&#39;;
 import { Field, InlineName } from &#39;@docuvate/web-next/src/components/kit.js&#39;;
 import { html } from &#39;@docuvate/web-next/src/lib/html.js&#39;;
 import { expect } from &#39;storybook/test&#39;;
@@ -1828,7 +2061,7 @@ export const AllKinds = {
     const t = words(context);
     return html`&lt;div class=&quot;sb-stack&quot; style=${{ maxWidth: &#39;360px&#39; }}&gt;
       &lt;${Field} label=${t(&#39;Titel&#39;, &#39;Title&#39;)}&gt;&lt;input placeholder=${t(&#39;Rechnung&#39;, &#39;Invoice&#39;)} /&gt;&lt;/${Field}&gt;
-      &lt;${Field} label=${t(&#39;Datum&#39;, &#39;Date&#39;)}&gt;&lt;input type=&quot;date&quot; defaultValue=&quot;2026-03-14&quot; /&gt;&lt;/${Field}&gt;
+      &lt;${Field} label=${t(&#39;Datum&#39;, &#39;Date&#39;)}&gt;&lt;${DateField} label=${t(&#39;Datum&#39;, &#39;Date&#39;)} value=&quot;2026-03-14&quot; /&gt;&lt;/${Field}&gt;
       &lt;${Field} label=${t(&#39;Ordner&#39;, &#39;Folder&#39;)}&gt;&lt;select&gt;&lt;option&gt;${t(&#39;Haus und Garten&#39;, &#39;House and garden&#39;)}&lt;/option&gt;&lt;option&gt;${t(&#39;Steuer&#39;, &#39;Tax&#39;)}&lt;/option&gt;&lt;/select&gt;&lt;/${Field}&gt;
       &lt;${Field} label=${t(&#39;Suche&#39;, &#39;Search&#39;)}&gt;&lt;input type=&quot;search&quot; defaultValue=${t(&#39;Strom&#39;, &#39;Electricity&#39;)} /&gt;&lt;/${Field}&gt;
       &lt;${Field} label=${t(&#39;Notiz&#39;, &#39;Note&#39;)}&gt;&lt;textarea rows=&quot;3&quot; defaultValue=${t(&#39;Zahlung per Lastschrift.&#39;, &#39;Paid by direct debit.&#39;)}&gt;&lt;/textarea&gt;&lt;/${Field}&gt;
@@ -1929,7 +2162,7 @@ export const InlineNameError = {
   const t = words(context);
   return html`&lt;div class=&quot;sb-stack&quot; style=${{ maxWidth: &#39;360px&#39; }}&gt;
       &lt;${Field} label=${t(&#39;Titel&#39;, &#39;Title&#39;)}&gt;&lt;input placeholder=${t(&#39;Rechnung&#39;, &#39;Invoice&#39;)} /&gt;&lt;/${Field}&gt;
-      &lt;${Field} label=${t(&#39;Datum&#39;, &#39;Date&#39;)}&gt;&lt;input type=&quot;date&quot; defaultValue=&quot;2026-03-14&quot; /&gt;&lt;/${Field}&gt;
+      &lt;${Field} label=${t(&#39;Datum&#39;, &#39;Date&#39;)}&gt;&lt;${DateField} label=${t(&#39;Datum&#39;, &#39;Date&#39;)} value=&quot;2026-03-14&quot; /&gt;&lt;/${Field}&gt;
       &lt;${Field} label=${t(&#39;Ordner&#39;, &#39;Folder&#39;)}&gt;&lt;select&gt;&lt;option&gt;${t(&#39;Haus und Garten&#39;, &#39;House and garden&#39;)}&lt;/option&gt;&lt;option&gt;${t(&#39;Steuer&#39;, &#39;Tax&#39;)}&lt;/option&gt;&lt;/select&gt;&lt;/${Field}&gt;
       &lt;${Field} label=${t(&#39;Suche&#39;, &#39;Search&#39;)}&gt;&lt;input type=&quot;search&quot; defaultValue=${t(&#39;Strom&#39;, &#39;Electricity&#39;)} /&gt;&lt;/${Field}&gt;
       &lt;${Field} label=${t(&#39;Notiz&#39;, &#39;Note&#39;)}&gt;&lt;textarea rows=&quot;3&quot; defaultValue=${t(&#39;Zahlung per Lastschrift.&#39;, &#39;Paid by direct debit.&#39;)}&gt;&lt;/textarea&gt;&lt;/${Field}&gt;
@@ -1976,9 +2209,9 @@ export const InlineNameError = {
     <div class="title">
       <h2><span class="status-dot dot-err"></span> Icons</h2>
       <div class="badges">
-        <label for="c-7-foundations-icons-err" class="badge err as-toggle">API error</label>
-        <label for="c-7-foundations-icons-info" class="badge info as-toggle">2 infos</label>
-        <label for="c-7-foundations-icons-stories" class="badge ok as-toggle">3 stories</label>
+        <label for="c-8-foundations-icons-err" class="badge err as-toggle">API error</label>
+        <label for="c-8-foundations-icons-info" class="badge info as-toggle">2 infos</label>
+        <label for="c-8-foundations-icons-stories" class="badge ok as-toggle">3 stories</label>
         
         
       </div>
@@ -1990,9 +2223,9 @@ export const InlineNameError = {
   </div>
 
   <!-- ⬇️ Hidden toggles must be siblings BEFORE .panels -->
-  <input id="c-7-foundations-icons-err" class="tg tg-err" type="checkbox" hidden />
-  <input id="c-7-foundations-icons-info" class="tg tg-info" type="checkbox" hidden />
-  <input id="c-7-foundations-icons-stories" class="tg tg-stories" type="checkbox" hidden />
+  <input id="c-8-foundations-icons-err" class="tg tg-err" type="checkbox" hidden />
+  <input id="c-8-foundations-icons-info" class="tg tg-info" type="checkbox" hidden />
+  <input id="c-8-foundations-icons-stories" class="tg tg-stories" type="checkbox" hidden />
   
   
   
@@ -2126,9 +2359,9 @@ export const Sizes = {
     <div class="title">
       <h2><span class="status-dot dot-err"></span> Menu</h2>
       <div class="badges">
-        <label for="c-8-overlays-menu-err" class="badge err as-toggle">API error</label>
-        <label for="c-8-overlays-menu-info" class="badge info as-toggle">2 infos</label>
-        <label for="c-8-overlays-menu-stories" class="badge ok as-toggle">3 stories</label>
+        <label for="c-9-overlays-menu-err" class="badge err as-toggle">API error</label>
+        <label for="c-9-overlays-menu-info" class="badge info as-toggle">2 infos</label>
+        <label for="c-9-overlays-menu-stories" class="badge ok as-toggle">3 stories</label>
         
         
       </div>
@@ -2140,9 +2373,9 @@ export const Sizes = {
   </div>
 
   <!-- ⬇️ Hidden toggles must be siblings BEFORE .panels -->
-  <input id="c-8-overlays-menu-err" class="tg tg-err" type="checkbox" hidden />
-  <input id="c-8-overlays-menu-info" class="tg tg-info" type="checkbox" hidden />
-  <input id="c-8-overlays-menu-stories" class="tg tg-stories" type="checkbox" hidden />
+  <input id="c-9-overlays-menu-err" class="tg tg-err" type="checkbox" hidden />
+  <input id="c-9-overlays-menu-info" class="tg tg-info" type="checkbox" hidden />
+  <input id="c-9-overlays-menu-stories" class="tg tg-stories" type="checkbox" hidden />
   
   
   
@@ -2366,9 +2599,9 @@ export const LongList = {
     <div class="title">
       <h2><span class="status-dot dot-err"></span> Page</h2>
       <div class="badges">
-        <label for="c-9-layout-page-err" class="badge err as-toggle">API error</label>
-        <label for="c-9-layout-page-info" class="badge info as-toggle">2 infos</label>
-        <label for="c-9-layout-page-stories" class="badge ok as-toggle">1 story</label>
+        <label for="c-10-layout-page-err" class="badge err as-toggle">API error</label>
+        <label for="c-10-layout-page-info" class="badge info as-toggle">2 infos</label>
+        <label for="c-10-layout-page-stories" class="badge ok as-toggle">1 story</label>
         
         
       </div>
@@ -2380,9 +2613,9 @@ export const LongList = {
   </div>
 
   <!-- ⬇️ Hidden toggles must be siblings BEFORE .panels -->
-  <input id="c-9-layout-page-err" class="tg tg-err" type="checkbox" hidden />
-  <input id="c-9-layout-page-info" class="tg tg-info" type="checkbox" hidden />
-  <input id="c-9-layout-page-stories" class="tg tg-stories" type="checkbox" hidden />
+  <input id="c-10-layout-page-err" class="tg tg-err" type="checkbox" hidden />
+  <input id="c-10-layout-page-info" class="tg tg-info" type="checkbox" hidden />
+  <input id="c-10-layout-page-stories" class="tg tg-stories" type="checkbox" hidden />
   
   
   
@@ -2490,9 +2723,9 @@ export const HeaderAndRows = {
     <div class="title">
       <h2><span class="status-dot dot-err"></span> Space,shapeandmotion</h2>
       <div class="badges">
-        <label for="c-10-foundations-space-shape-and-motion-err" class="badge err as-toggle">API error</label>
-        <label for="c-10-foundations-space-shape-and-motion-info" class="badge info as-toggle">2 infos</label>
-        <label for="c-10-foundations-space-shape-and-motion-stories" class="badge err as-toggle">6/6 story errors</label>
+        <label for="c-11-foundations-space-shape-and-motion-err" class="badge err as-toggle">API error</label>
+        <label for="c-11-foundations-space-shape-and-motion-info" class="badge info as-toggle">2 infos</label>
+        <label for="c-11-foundations-space-shape-and-motion-stories" class="badge err as-toggle">6/6 story errors</label>
         
         
       </div>
@@ -2504,9 +2737,9 @@ export const HeaderAndRows = {
   </div>
 
   <!-- ⬇️ Hidden toggles must be siblings BEFORE .panels -->
-  <input id="c-10-foundations-space-shape-and-motion-err" class="tg tg-err" type="checkbox" hidden />
-  <input id="c-10-foundations-space-shape-and-motion-info" class="tg tg-info" type="checkbox" hidden />
-  <input id="c-10-foundations-space-shape-and-motion-stories" class="tg tg-stories" type="checkbox" hidden />
+  <input id="c-11-foundations-space-shape-and-motion-err" class="tg tg-err" type="checkbox" hidden />
+  <input id="c-11-foundations-space-shape-and-motion-info" class="tg tg-info" type="checkbox" hidden />
+  <input id="c-11-foundations-space-shape-and-motion-stories" class="tg tg-stories" type="checkbox" hidden />
   
   
   
@@ -2718,9 +2951,9 @@ stories/foundations/Shape.stories.js: (60:10)
     <div class="title">
       <h2><span class="status-dot dot-err"></span> Status</h2>
       <div class="badges">
-        <label for="c-11-information-status-err" class="badge err as-toggle">API error</label>
-        <label for="c-11-information-status-info" class="badge info as-toggle">2 infos</label>
-        <label for="c-11-information-status-stories" class="badge ok as-toggle">5 stories</label>
+        <label for="c-12-information-status-err" class="badge err as-toggle">API error</label>
+        <label for="c-12-information-status-info" class="badge info as-toggle">2 infos</label>
+        <label for="c-12-information-status-stories" class="badge ok as-toggle">5 stories</label>
         
         
       </div>
@@ -2732,9 +2965,9 @@ stories/foundations/Shape.stories.js: (60:10)
   </div>
 
   <!-- ⬇️ Hidden toggles must be siblings BEFORE .panels -->
-  <input id="c-11-information-status-err" class="tg tg-err" type="checkbox" hidden />
-  <input id="c-11-information-status-info" class="tg tg-info" type="checkbox" hidden />
-  <input id="c-11-information-status-stories" class="tg tg-stories" type="checkbox" hidden />
+  <input id="c-12-information-status-err" class="tg tg-err" type="checkbox" hidden />
+  <input id="c-12-information-status-info" class="tg tg-info" type="checkbox" hidden />
+  <input id="c-12-information-status-stories" class="tg tg-stories" type="checkbox" hidden />
   
   
   
@@ -2972,9 +3205,9 @@ export const Notice = {
     <div class="title">
       <h2><span class="status-dot dot-err"></span> Themecomparison</h2>
       <div class="badges">
-        <label for="c-12-foundations-theme-comparison-err" class="badge err as-toggle">API error</label>
-        <label for="c-12-foundations-theme-comparison-info" class="badge info as-toggle">2 infos</label>
-        <label for="c-12-foundations-theme-comparison-stories" class="badge ok as-toggle">1 story</label>
+        <label for="c-13-foundations-theme-comparison-err" class="badge err as-toggle">API error</label>
+        <label for="c-13-foundations-theme-comparison-info" class="badge info as-toggle">2 infos</label>
+        <label for="c-13-foundations-theme-comparison-stories" class="badge ok as-toggle">1 story</label>
         
         
       </div>
@@ -2986,9 +3219,9 @@ export const Notice = {
   </div>
 
   <!-- ⬇️ Hidden toggles must be siblings BEFORE .panels -->
-  <input id="c-12-foundations-theme-comparison-err" class="tg tg-err" type="checkbox" hidden />
-  <input id="c-12-foundations-theme-comparison-info" class="tg tg-info" type="checkbox" hidden />
-  <input id="c-12-foundations-theme-comparison-stories" class="tg tg-stories" type="checkbox" hidden />
+  <input id="c-13-foundations-theme-comparison-err" class="tg tg-err" type="checkbox" hidden />
+  <input id="c-13-foundations-theme-comparison-info" class="tg tg-info" type="checkbox" hidden />
+  <input id="c-13-foundations-theme-comparison-stories" class="tg tg-stories" type="checkbox" hidden />
   
   
   
@@ -3105,9 +3338,9 @@ export const SideBySide = {
     <div class="title">
       <h2><span class="status-dot dot-err"></span> Typography</h2>
       <div class="badges">
-        <label for="c-13-foundations-typography-err" class="badge err as-toggle">API error</label>
-        <label for="c-13-foundations-typography-info" class="badge info as-toggle">2 infos</label>
-        <label for="c-13-foundations-typography-stories" class="badge ok as-toggle">2 stories</label>
+        <label for="c-14-foundations-typography-err" class="badge err as-toggle">API error</label>
+        <label for="c-14-foundations-typography-info" class="badge info as-toggle">2 infos</label>
+        <label for="c-14-foundations-typography-stories" class="badge ok as-toggle">2 stories</label>
         
         
       </div>
@@ -3119,9 +3352,9 @@ export const SideBySide = {
   </div>
 
   <!-- ⬇️ Hidden toggles must be siblings BEFORE .panels -->
-  <input id="c-13-foundations-typography-err" class="tg tg-err" type="checkbox" hidden />
-  <input id="c-13-foundations-typography-info" class="tg tg-info" type="checkbox" hidden />
-  <input id="c-13-foundations-typography-stories" class="tg tg-stories" type="checkbox" hidden />
+  <input id="c-14-foundations-typography-err" class="tg tg-err" type="checkbox" hidden />
+  <input id="c-14-foundations-typography-info" class="tg tg-info" type="checkbox" hidden />
+  <input id="c-14-foundations-typography-stories" class="tg tg-stories" type="checkbox" hidden />
   
   
   
@@ -3286,7 +3519,7 @@ export const Sizes = {
           <label for="no-component-found-toggle" class="group-header">
             <span class="caret">▸</span>
             <span class="group-title">No component found</span>
-            <span class="group-count">14</span>
+            <span class="group-count">15</span>
           </label>
           <div class="group-cards">
 <article
@@ -3910,14 +4143,246 @@ export const Roles = {
   
   no-doc-error"
   role="listitem"
+  aria-label="Datefield">
+  <div class="head">
+    <div class="title">
+      <h2><span class="status-dot dot-err"></span> Datefield</h2>
+      <div class="badges">
+        <label for="c-error-3-forms-date-field-err" class="badge err as-toggle">API error</label>
+        <label for="c-error-3-forms-date-field-info" class="badge info as-toggle">1 info</label>
+        <label for="c-error-3-forms-date-field-stories" class="badge ok as-toggle">4 stories</label>
+        
+        
+      </div>
+    </div>
+    <div class="meta" title="./stories/forms/DateField.stories.js">forms-date-field · ./stories/forms/DateField.stories.js</div>
+    
+    
+    
+  </div>
+
+  <!-- ⬇️ Hidden toggles must be siblings BEFORE .panels -->
+  <input id="c-error-3-forms-date-field-err" class="tg tg-err" type="checkbox" hidden />
+  <input id="c-error-3-forms-date-field-info" class="tg tg-info" type="checkbox" hidden />
+  <input id="c-error-3-forms-date-field-stories" class="tg tg-stories" type="checkbox" hidden />
+  
+  
+  
+
+  <div class="panels">
+    
+        <div class="panel panel-err">
+          
+    <div class="note err">
+      <div class="note-title">API error</div>
+      <div class="note-body"><pre><code>We could not detect the component from your story file. Specify meta.component.
+stories/forms/DateField.stories.js: (10:0)
+&gt; 10 | export default {
+     | ^
+
+./stories/forms/DateField.stories.js:
+// SPDX-FileCopyrightText: 2026 Thomas Faust
+// SPDX-License-Identifier: LicenseRef-Docuvate-SUL-1.0
+import { DateField } from &#39;@docuvate/web-next/src/components/dateField.js&#39;;
+import { Field } from &#39;@docuvate/web-next/src/components/kit.js&#39;;
+import { html } from &#39;@docuvate/web-next/src/lib/html.js&#39;;
+import { expect, fn, screen, waitFor } from &#39;storybook/test&#39;;
+
+import { words } from &#39;../../.storybook/globals.js&#39;;
+
+export default {
+  title: &#39;Forms/Date field&#39;,
+  parameters: {
+    controls: { disable: false },
+    samples: { de: { label: &#39;Rechnungsdatum&#39; }, en: { label: &#39;Invoice date&#39; } },
+  },
+  render: (args) =&gt;
+    html`&lt;div style=${{ maxWidth: &#39;360px&#39; }}&gt;&lt;${Field} label=${args.label}&gt;&lt;${DateField} ...${args} /&gt;&lt;/${Field}&gt;&lt;/div&gt;`,
+  args: { label: undefined, value: &#39;2026-12-10&#39;, error: undefined, disabled: false, set: fn() },
+  argTypes: {
+    label: {
+      control: &#39;text&#39;,
+      text: { de: &#39;Name für Screenreader&#39;, en: &#39;Name for screen readers&#39; },
+    },
+    value: {
+      control: &#39;text&#39;,
+      text: { de: &#39;ISO-Datum oder leer&#39;, en: &#39;ISO date or empty&#39; },
+    },
+    error: {
+      control: &#39;text&#39;,
+      text: { de: &#39;Steht unter dem Feld&#39;, en: &#39;Shown below the field&#39; },
+    },
+    disabled: { control: &#39;boolean&#39;, text: { de: &#39;Nicht bedienbar&#39;, en: &#39;Not usable&#39; } },
+    set: {
+      control: false,
+      text: {
+        de: &#39;Läuft bei jeder Änderung: ISO-Datum, leer oder null&#39;,
+        en: &#39;Runs with every change: ISO date, empty or null&#39;,
+      },
+    },
+    commit: {
+      control: false,
+      text: {
+        de: &#39;Läuft, wenn die Eingabe fertig ist, für Stellen, die sofort speichern&#39;,
+        en: &#39;Runs once an entry is finished, for places that save at once&#39;,
+      },
+    },
+  },
+};
+
+const field = (canvas, globals) =&gt;
+  canvas.getByRole(&#39;textbox&#39;, { name: words({ globals })(&#39;Rechnungsdatum&#39;, &#39;Invoice date&#39;) });
+
+export const Typing = {
+  parameters: { text: { de: [&#39;Datum&#39;], en: [&#39;Date&#39;] } },
+  play: async ({ canvas, userEvent, args, globals }) =&gt; {
+    const input = field(canvas, globals);
+    await userEvent.clear(input);
+    await userEvent.type(input, &#39;31012027&#39;);
+    await expect(args.set).toHaveBeenLastCalledWith(&#39;2027-01-31&#39;, &#39;31.01.2027&#39;);
+    await userEvent.tab();
+    await userEvent.tab();
+    await expect(input).toHaveValue(&#39;31.01.2027&#39;);
+  },
+};
+
+export const Picking = {
+  parameters: {
+    text: {
+      de: [&#39;Kalender&#39;, &#39;Pfeiltasten wechseln den Tag, Bild auf und ab den Monat.&#39;],
+      en: [&#39;Calendar&#39;, &#39;Arrow keys change the day, Page Up and Page Down the month.&#39;],
+    },
+  },
+  play: async ({ canvas, userEvent, args, globals }) =&gt; {
+    const input = field(canvas, globals);
+    await userEvent.click(canvas.getByRole(&#39;button&#39;, { name: /Kalender öffnen/ }));
+    const day = (name) =&gt; screen.getByRole(&#39;gridcell&#39;, { name });
+    await waitFor(() =&gt; expect(day(&#39;Donnerstag, 10. Dezember 2026&#39;)).toHaveFocus());
+    await userEvent.keyboard(&#39;{PageDown}{ArrowDown}&#39;);
+    await expect(day(&#39;Sonntag, 17. Januar 2027&#39;)).toHaveFocus();
+    await userEvent.keyboard(&#39;{Enter}&#39;);
+    await expect(args.set).toHaveBeenLastCalledWith(&#39;2027-01-17&#39;, &#39;17.01.2027&#39;);
+    await expect(input).toHaveValue(&#39;17.01.2027&#39;);
+    await userEvent.click(canvas.getByRole(&#39;button&#39;, { name: /Kalender öffnen/ }));
+    await userEvent.keyboard(&#39;{Escape}&#39;);
+    await expect(screen.queryByRole(&#39;dialog&#39;)).toBeNull();
+    await userEvent.click(canvas.getByRole(&#39;button&#39;, { name: /Kalender öffnen/ }));
+    await waitFor(() =&gt; expect(day(&#39;Sonntag, 17. Januar 2027&#39;)).toHaveFocus());
+  },
+};
+
+export const NotADate = {
+  parameters: {
+    text: {
+      de: [&#39;Kein Datum&#39;, &#39;Das Feld prüft die Eingabe beim Verlassen und sagt, was erwartet wird.&#39;],
+      en: [&#39;Not a date&#39;, &#39;The field checks the entry when you leave it and says what it expects.&#39;],
+    },
+  },
+  args: { value: &#39;&#39; },
+  play: async ({ canvas, userEvent, args, globals }) =&gt; {
+    await userEvent.type(field(canvas, globals), &#39;31.02.2027&#39;);
+    await expect(args.set).toHaveBeenLastCalledWith(null, &#39;31.02.2027&#39;);
+    await userEvent.click(document.body);
+    await expect(await canvas.findByRole(&#39;alert&#39;)).toHaveTextContent(&#39;kein gültiges Datum&#39;);
+  },
+};
+
+export const Disabled = {
+  parameters: { text: { de: [&#39;Gesperrt&#39;], en: [&#39;Disabled&#39;] } },
+  args: { disabled: true },
+};
+</code></pre></div>
+    </div>
+        </div>
+    
+        <div class="panel panel-info">
+          
+    <div class="note info">
+      <div class="note-title">Info</div>
+      <div class="note-body">No description found. Write a jsdoc comment such as /** Component description */.</div>
+    </div>
+        </div>
+    
+    
+        <div class="panel panel-stories">
+          
+          
+          
+          <div class="note ok">
+                <div class="row">
+                  <span class="ex-name">Imports</span>
+                </div>
+                <pre><code>import { fn } from 'storybook/test';</code></pre>
+              </div>
+          
+          
+            <div class="note ok">
+              <div class="row">
+                <span class="ex-name">Typing</span>
+                <span class="badge ok">story ok</span>
+              </div>
+              
+              
+              <pre><code>const Typing = (args) =&gt;
+  html`&lt;div style=${{ maxWidth: &#39;360px&#39; }}&gt;&lt;${Field} label=${args.label}&gt;&lt;${DateField} ...${args} /&gt;&lt;/${Field}&gt;&lt;/div&gt;`;</code></pre>
+              
+            </div>
+            <div class="note ok">
+              <div class="row">
+                <span class="ex-name">Picking</span>
+                <span class="badge ok">story ok</span>
+              </div>
+              
+              
+              <pre><code>const Picking = (args) =&gt;
+  html`&lt;div style=${{ maxWidth: &#39;360px&#39; }}&gt;&lt;${Field} label=${args.label}&gt;&lt;${DateField} ...${args} /&gt;&lt;/${Field}&gt;&lt;/div&gt;`;</code></pre>
+              
+            </div>
+            <div class="note ok">
+              <div class="row">
+                <span class="ex-name">Not A Date</span>
+                <span class="badge ok">story ok</span>
+              </div>
+              
+              
+              <pre><code>const NotADate = (args) =&gt;
+  html`&lt;div style=${{ maxWidth: &#39;360px&#39; }}&gt;&lt;${Field} label=${args.label}&gt;&lt;${DateField} ...${args} /&gt;&lt;/${Field}&gt;&lt;/div&gt;`;</code></pre>
+              
+            </div>
+            <div class="note ok">
+              <div class="row">
+                <span class="ex-name">Disabled</span>
+                <span class="badge ok">story ok</span>
+              </div>
+              
+              
+              <pre><code>const Disabled = (args) =&gt;
+  html`&lt;div style=${{ maxWidth: &#39;360px&#39; }}&gt;&lt;${Field} label=${args.label}&gt;&lt;${DateField} ...${args} /&gt;&lt;/${Field}&gt;&lt;/div&gt;`;</code></pre>
+              
+            </div>
+        </div>
+    
+    
+  </div>
+</article>
+<article
+  
+  class="card 
+  has-error
+  has-info
+  no-story-error
+  no-story-warning
+  
+  no-doc-error"
+  role="listitem"
   aria-label="Dialog">
   <div class="head">
     <div class="title">
       <h2><span class="status-dot dot-err"></span> Dialog</h2>
       <div class="badges">
-        <label for="c-error-3-overlays-dialog-err" class="badge err as-toggle">API error</label>
-        <label for="c-error-3-overlays-dialog-info" class="badge info as-toggle">2 infos</label>
-        <label for="c-error-3-overlays-dialog-stories" class="badge ok as-toggle">4 stories</label>
+        <label for="c-error-4-overlays-dialog-err" class="badge err as-toggle">API error</label>
+        <label for="c-error-4-overlays-dialog-info" class="badge info as-toggle">2 infos</label>
+        <label for="c-error-4-overlays-dialog-stories" class="badge ok as-toggle">4 stories</label>
         
         
       </div>
@@ -3929,9 +4394,9 @@ export const Roles = {
   </div>
 
   <!-- ⬇️ Hidden toggles must be siblings BEFORE .panels -->
-  <input id="c-error-3-overlays-dialog-err" class="tg tg-err" type="checkbox" hidden />
-  <input id="c-error-3-overlays-dialog-info" class="tg tg-info" type="checkbox" hidden />
-  <input id="c-error-3-overlays-dialog-stories" class="tg tg-stories" type="checkbox" hidden />
+  <input id="c-error-4-overlays-dialog-err" class="tg tg-err" type="checkbox" hidden />
+  <input id="c-error-4-overlays-dialog-info" class="tg tg-info" type="checkbox" hidden />
+  <input id="c-error-4-overlays-dialog-stories" class="tg tg-stories" type="checkbox" hidden />
   
   
   
@@ -4115,9 +4580,9 @@ export const ConfirmDelete = {
     <div class="title">
       <h2><span class="status-dot dot-err"></span> Documentpanel</h2>
       <div class="badges">
-        <label for="c-error-4-patterns-document-panel-err" class="badge err as-toggle">API error</label>
-        <label for="c-error-4-patterns-document-panel-info" class="badge info as-toggle">2 infos</label>
-        <label for="c-error-4-patterns-document-panel-stories" class="badge ok as-toggle">1 story</label>
+        <label for="c-error-5-patterns-document-panel-err" class="badge err as-toggle">API error</label>
+        <label for="c-error-5-patterns-document-panel-info" class="badge info as-toggle">2 infos</label>
+        <label for="c-error-5-patterns-document-panel-stories" class="badge ok as-toggle">1 story</label>
         
         
       </div>
@@ -4129,9 +4594,9 @@ export const ConfirmDelete = {
   </div>
 
   <!-- ⬇️ Hidden toggles must be siblings BEFORE .panels -->
-  <input id="c-error-4-patterns-document-panel-err" class="tg tg-err" type="checkbox" hidden />
-  <input id="c-error-4-patterns-document-panel-info" class="tg tg-info" type="checkbox" hidden />
-  <input id="c-error-4-patterns-document-panel-stories" class="tg tg-stories" type="checkbox" hidden />
+  <input id="c-error-5-patterns-document-panel-err" class="tg tg-err" type="checkbox" hidden />
+  <input id="c-error-5-patterns-document-panel-info" class="tg tg-info" type="checkbox" hidden />
+  <input id="c-error-5-patterns-document-panel-stories" class="tg tg-stories" type="checkbox" hidden />
   
   
   
@@ -4256,9 +4721,9 @@ export const Fields = {
     <div class="title">
       <h2><span class="status-dot dot-err"></span> Emptystate</h2>
       <div class="badges">
-        <label for="c-error-5-information-empty-state-err" class="badge err as-toggle">API error</label>
-        <label for="c-error-5-information-empty-state-info" class="badge info as-toggle">2 infos</label>
-        <label for="c-error-5-information-empty-state-stories" class="badge ok as-toggle">2 stories</label>
+        <label for="c-error-6-information-empty-state-err" class="badge err as-toggle">API error</label>
+        <label for="c-error-6-information-empty-state-info" class="badge info as-toggle">2 infos</label>
+        <label for="c-error-6-information-empty-state-stories" class="badge ok as-toggle">2 stories</label>
         
         
       </div>
@@ -4270,9 +4735,9 @@ export const Fields = {
   </div>
 
   <!-- ⬇️ Hidden toggles must be siblings BEFORE .panels -->
-  <input id="c-error-5-information-empty-state-err" class="tg tg-err" type="checkbox" hidden />
-  <input id="c-error-5-information-empty-state-info" class="tg tg-info" type="checkbox" hidden />
-  <input id="c-error-5-information-empty-state-stories" class="tg tg-stories" type="checkbox" hidden />
+  <input id="c-error-6-information-empty-state-err" class="tg tg-err" type="checkbox" hidden />
+  <input id="c-error-6-information-empty-state-info" class="tg tg-info" type="checkbox" hidden />
+  <input id="c-error-6-information-empty-state-stories" class="tg tg-stories" type="checkbox" hidden />
   
   
   
@@ -4384,9 +4849,9 @@ export const WithMascot = {
     <div class="title">
       <h2><span class="status-dot dot-err"></span> Field</h2>
       <div class="badges">
-        <label for="c-error-6-forms-field-err" class="badge err as-toggle">API error</label>
-        <label for="c-error-6-forms-field-info" class="badge info as-toggle">2 infos</label>
-        <label for="c-error-6-forms-field-stories" class="badge ok as-toggle">5 stories</label>
+        <label for="c-error-7-forms-field-err" class="badge err as-toggle">API error</label>
+        <label for="c-error-7-forms-field-info" class="badge info as-toggle">2 infos</label>
+        <label for="c-error-7-forms-field-stories" class="badge ok as-toggle">5 stories</label>
         
         
       </div>
@@ -4398,9 +4863,9 @@ export const WithMascot = {
   </div>
 
   <!-- ⬇️ Hidden toggles must be siblings BEFORE .panels -->
-  <input id="c-error-6-forms-field-err" class="tg tg-err" type="checkbox" hidden />
-  <input id="c-error-6-forms-field-info" class="tg tg-info" type="checkbox" hidden />
-  <input id="c-error-6-forms-field-stories" class="tg tg-stories" type="checkbox" hidden />
+  <input id="c-error-7-forms-field-err" class="tg tg-err" type="checkbox" hidden />
+  <input id="c-error-7-forms-field-info" class="tg tg-info" type="checkbox" hidden />
+  <input id="c-error-7-forms-field-stories" class="tg tg-stories" type="checkbox" hidden />
   
   
   
@@ -4412,13 +4877,14 @@ export const WithMascot = {
     <div class="note err">
       <div class="note-title">API error</div>
       <div class="note-body"><pre><code>We could not detect the component from your story file. Specify meta.component.
-stories/forms/Field.stories.js: (9:0)
-&gt; 9 | export default {
-    | ^
+stories/forms/Field.stories.js: (10:0)
+&gt; 10 | export default {
+     | ^
 
 ./stories/forms/Field.stories.js:
 // SPDX-FileCopyrightText: 2026 Thomas Faust
 // SPDX-License-Identifier: LicenseRef-Docuvate-SUL-1.0
+import { DateField } from &#39;@docuvate/web-next/src/components/dateField.js&#39;;
 import { Field, InlineName } from &#39;@docuvate/web-next/src/components/kit.js&#39;;
 import { html } from &#39;@docuvate/web-next/src/lib/html.js&#39;;
 import { expect } from &#39;storybook/test&#39;;
@@ -4486,7 +4952,7 @@ export const AllKinds = {
     const t = words(context);
     return html`&lt;div class=&quot;sb-stack&quot; style=${{ maxWidth: &#39;360px&#39; }}&gt;
       &lt;${Field} label=${t(&#39;Titel&#39;, &#39;Title&#39;)}&gt;&lt;input placeholder=${t(&#39;Rechnung&#39;, &#39;Invoice&#39;)} /&gt;&lt;/${Field}&gt;
-      &lt;${Field} label=${t(&#39;Datum&#39;, &#39;Date&#39;)}&gt;&lt;input type=&quot;date&quot; defaultValue=&quot;2026-03-14&quot; /&gt;&lt;/${Field}&gt;
+      &lt;${Field} label=${t(&#39;Datum&#39;, &#39;Date&#39;)}&gt;&lt;${DateField} label=${t(&#39;Datum&#39;, &#39;Date&#39;)} value=&quot;2026-03-14&quot; /&gt;&lt;/${Field}&gt;
       &lt;${Field} label=${t(&#39;Ordner&#39;, &#39;Folder&#39;)}&gt;&lt;select&gt;&lt;option&gt;${t(&#39;Haus und Garten&#39;, &#39;House and garden&#39;)}&lt;/option&gt;&lt;option&gt;${t(&#39;Steuer&#39;, &#39;Tax&#39;)}&lt;/option&gt;&lt;/select&gt;&lt;/${Field}&gt;
       &lt;${Field} label=${t(&#39;Suche&#39;, &#39;Search&#39;)}&gt;&lt;input type=&quot;search&quot; defaultValue=${t(&#39;Strom&#39;, &#39;Electricity&#39;)} /&gt;&lt;/${Field}&gt;
       &lt;${Field} label=${t(&#39;Notiz&#39;, &#39;Note&#39;)}&gt;&lt;textarea rows=&quot;3&quot; defaultValue=${t(&#39;Zahlung per Lastschrift.&#39;, &#39;Paid by direct debit.&#39;)}&gt;&lt;/textarea&gt;&lt;/${Field}&gt;
@@ -4587,7 +5053,7 @@ export const InlineNameError = {
   const t = words(context);
   return html`&lt;div class=&quot;sb-stack&quot; style=${{ maxWidth: &#39;360px&#39; }}&gt;
       &lt;${Field} label=${t(&#39;Titel&#39;, &#39;Title&#39;)}&gt;&lt;input placeholder=${t(&#39;Rechnung&#39;, &#39;Invoice&#39;)} /&gt;&lt;/${Field}&gt;
-      &lt;${Field} label=${t(&#39;Datum&#39;, &#39;Date&#39;)}&gt;&lt;input type=&quot;date&quot; defaultValue=&quot;2026-03-14&quot; /&gt;&lt;/${Field}&gt;
+      &lt;${Field} label=${t(&#39;Datum&#39;, &#39;Date&#39;)}&gt;&lt;${DateField} label=${t(&#39;Datum&#39;, &#39;Date&#39;)} value=&quot;2026-03-14&quot; /&gt;&lt;/${Field}&gt;
       &lt;${Field} label=${t(&#39;Ordner&#39;, &#39;Folder&#39;)}&gt;&lt;select&gt;&lt;option&gt;${t(&#39;Haus und Garten&#39;, &#39;House and garden&#39;)}&lt;/option&gt;&lt;option&gt;${t(&#39;Steuer&#39;, &#39;Tax&#39;)}&lt;/option&gt;&lt;/select&gt;&lt;/${Field}&gt;
       &lt;${Field} label=${t(&#39;Suche&#39;, &#39;Search&#39;)}&gt;&lt;input type=&quot;search&quot; defaultValue=${t(&#39;Strom&#39;, &#39;Electricity&#39;)} /&gt;&lt;/${Field}&gt;
       &lt;${Field} label=${t(&#39;Notiz&#39;, &#39;Note&#39;)}&gt;&lt;textarea rows=&quot;3&quot; defaultValue=${t(&#39;Zahlung per Lastschrift.&#39;, &#39;Paid by direct debit.&#39;)}&gt;&lt;/textarea&gt;&lt;/${Field}&gt;
@@ -4634,9 +5100,9 @@ export const InlineNameError = {
     <div class="title">
       <h2><span class="status-dot dot-err"></span> Icons</h2>
       <div class="badges">
-        <label for="c-error-7-foundations-icons-err" class="badge err as-toggle">API error</label>
-        <label for="c-error-7-foundations-icons-info" class="badge info as-toggle">2 infos</label>
-        <label for="c-error-7-foundations-icons-stories" class="badge ok as-toggle">3 stories</label>
+        <label for="c-error-8-foundations-icons-err" class="badge err as-toggle">API error</label>
+        <label for="c-error-8-foundations-icons-info" class="badge info as-toggle">2 infos</label>
+        <label for="c-error-8-foundations-icons-stories" class="badge ok as-toggle">3 stories</label>
         
         
       </div>
@@ -4648,9 +5114,9 @@ export const InlineNameError = {
   </div>
 
   <!-- ⬇️ Hidden toggles must be siblings BEFORE .panels -->
-  <input id="c-error-7-foundations-icons-err" class="tg tg-err" type="checkbox" hidden />
-  <input id="c-error-7-foundations-icons-info" class="tg tg-info" type="checkbox" hidden />
-  <input id="c-error-7-foundations-icons-stories" class="tg tg-stories" type="checkbox" hidden />
+  <input id="c-error-8-foundations-icons-err" class="tg tg-err" type="checkbox" hidden />
+  <input id="c-error-8-foundations-icons-info" class="tg tg-info" type="checkbox" hidden />
+  <input id="c-error-8-foundations-icons-stories" class="tg tg-stories" type="checkbox" hidden />
   
   
   
@@ -4784,9 +5250,9 @@ export const Sizes = {
     <div class="title">
       <h2><span class="status-dot dot-err"></span> Menu</h2>
       <div class="badges">
-        <label for="c-error-8-overlays-menu-err" class="badge err as-toggle">API error</label>
-        <label for="c-error-8-overlays-menu-info" class="badge info as-toggle">2 infos</label>
-        <label for="c-error-8-overlays-menu-stories" class="badge ok as-toggle">3 stories</label>
+        <label for="c-error-9-overlays-menu-err" class="badge err as-toggle">API error</label>
+        <label for="c-error-9-overlays-menu-info" class="badge info as-toggle">2 infos</label>
+        <label for="c-error-9-overlays-menu-stories" class="badge ok as-toggle">3 stories</label>
         
         
       </div>
@@ -4798,9 +5264,9 @@ export const Sizes = {
   </div>
 
   <!-- ⬇️ Hidden toggles must be siblings BEFORE .panels -->
-  <input id="c-error-8-overlays-menu-err" class="tg tg-err" type="checkbox" hidden />
-  <input id="c-error-8-overlays-menu-info" class="tg tg-info" type="checkbox" hidden />
-  <input id="c-error-8-overlays-menu-stories" class="tg tg-stories" type="checkbox" hidden />
+  <input id="c-error-9-overlays-menu-err" class="tg tg-err" type="checkbox" hidden />
+  <input id="c-error-9-overlays-menu-info" class="tg tg-info" type="checkbox" hidden />
+  <input id="c-error-9-overlays-menu-stories" class="tg tg-stories" type="checkbox" hidden />
   
   
   
@@ -5024,9 +5490,9 @@ export const LongList = {
     <div class="title">
       <h2><span class="status-dot dot-err"></span> Page</h2>
       <div class="badges">
-        <label for="c-error-9-layout-page-err" class="badge err as-toggle">API error</label>
-        <label for="c-error-9-layout-page-info" class="badge info as-toggle">2 infos</label>
-        <label for="c-error-9-layout-page-stories" class="badge ok as-toggle">1 story</label>
+        <label for="c-error-10-layout-page-err" class="badge err as-toggle">API error</label>
+        <label for="c-error-10-layout-page-info" class="badge info as-toggle">2 infos</label>
+        <label for="c-error-10-layout-page-stories" class="badge ok as-toggle">1 story</label>
         
         
       </div>
@@ -5038,9 +5504,9 @@ export const LongList = {
   </div>
 
   <!-- ⬇️ Hidden toggles must be siblings BEFORE .panels -->
-  <input id="c-error-9-layout-page-err" class="tg tg-err" type="checkbox" hidden />
-  <input id="c-error-9-layout-page-info" class="tg tg-info" type="checkbox" hidden />
-  <input id="c-error-9-layout-page-stories" class="tg tg-stories" type="checkbox" hidden />
+  <input id="c-error-10-layout-page-err" class="tg tg-err" type="checkbox" hidden />
+  <input id="c-error-10-layout-page-info" class="tg tg-info" type="checkbox" hidden />
+  <input id="c-error-10-layout-page-stories" class="tg tg-stories" type="checkbox" hidden />
   
   
   
@@ -5148,9 +5614,9 @@ export const HeaderAndRows = {
     <div class="title">
       <h2><span class="status-dot dot-err"></span> Space,shapeandmotion</h2>
       <div class="badges">
-        <label for="c-error-10-foundations-space-shape-and-motion-err" class="badge err as-toggle">API error</label>
-        <label for="c-error-10-foundations-space-shape-and-motion-info" class="badge info as-toggle">2 infos</label>
-        <label for="c-error-10-foundations-space-shape-and-motion-stories" class="badge err as-toggle">6/6 story errors</label>
+        <label for="c-error-11-foundations-space-shape-and-motion-err" class="badge err as-toggle">API error</label>
+        <label for="c-error-11-foundations-space-shape-and-motion-info" class="badge info as-toggle">2 infos</label>
+        <label for="c-error-11-foundations-space-shape-and-motion-stories" class="badge err as-toggle">6/6 story errors</label>
         
         
       </div>
@@ -5162,9 +5628,9 @@ export const HeaderAndRows = {
   </div>
 
   <!-- ⬇️ Hidden toggles must be siblings BEFORE .panels -->
-  <input id="c-error-10-foundations-space-shape-and-motion-err" class="tg tg-err" type="checkbox" hidden />
-  <input id="c-error-10-foundations-space-shape-and-motion-info" class="tg tg-info" type="checkbox" hidden />
-  <input id="c-error-10-foundations-space-shape-and-motion-stories" class="tg tg-stories" type="checkbox" hidden />
+  <input id="c-error-11-foundations-space-shape-and-motion-err" class="tg tg-err" type="checkbox" hidden />
+  <input id="c-error-11-foundations-space-shape-and-motion-info" class="tg tg-info" type="checkbox" hidden />
+  <input id="c-error-11-foundations-space-shape-and-motion-stories" class="tg tg-stories" type="checkbox" hidden />
   
   
   
@@ -5376,9 +5842,9 @@ stories/foundations/Shape.stories.js: (60:10)
     <div class="title">
       <h2><span class="status-dot dot-err"></span> Status</h2>
       <div class="badges">
-        <label for="c-error-11-information-status-err" class="badge err as-toggle">API error</label>
-        <label for="c-error-11-information-status-info" class="badge info as-toggle">2 infos</label>
-        <label for="c-error-11-information-status-stories" class="badge ok as-toggle">5 stories</label>
+        <label for="c-error-12-information-status-err" class="badge err as-toggle">API error</label>
+        <label for="c-error-12-information-status-info" class="badge info as-toggle">2 infos</label>
+        <label for="c-error-12-information-status-stories" class="badge ok as-toggle">5 stories</label>
         
         
       </div>
@@ -5390,9 +5856,9 @@ stories/foundations/Shape.stories.js: (60:10)
   </div>
 
   <!-- ⬇️ Hidden toggles must be siblings BEFORE .panels -->
-  <input id="c-error-11-information-status-err" class="tg tg-err" type="checkbox" hidden />
-  <input id="c-error-11-information-status-info" class="tg tg-info" type="checkbox" hidden />
-  <input id="c-error-11-information-status-stories" class="tg tg-stories" type="checkbox" hidden />
+  <input id="c-error-12-information-status-err" class="tg tg-err" type="checkbox" hidden />
+  <input id="c-error-12-information-status-info" class="tg tg-info" type="checkbox" hidden />
+  <input id="c-error-12-information-status-stories" class="tg tg-stories" type="checkbox" hidden />
   
   
   
@@ -5630,9 +6096,9 @@ export const Notice = {
     <div class="title">
       <h2><span class="status-dot dot-err"></span> Themecomparison</h2>
       <div class="badges">
-        <label for="c-error-12-foundations-theme-comparison-err" class="badge err as-toggle">API error</label>
-        <label for="c-error-12-foundations-theme-comparison-info" class="badge info as-toggle">2 infos</label>
-        <label for="c-error-12-foundations-theme-comparison-stories" class="badge ok as-toggle">1 story</label>
+        <label for="c-error-13-foundations-theme-comparison-err" class="badge err as-toggle">API error</label>
+        <label for="c-error-13-foundations-theme-comparison-info" class="badge info as-toggle">2 infos</label>
+        <label for="c-error-13-foundations-theme-comparison-stories" class="badge ok as-toggle">1 story</label>
         
         
       </div>
@@ -5644,9 +6110,9 @@ export const Notice = {
   </div>
 
   <!-- ⬇️ Hidden toggles must be siblings BEFORE .panels -->
-  <input id="c-error-12-foundations-theme-comparison-err" class="tg tg-err" type="checkbox" hidden />
-  <input id="c-error-12-foundations-theme-comparison-info" class="tg tg-info" type="checkbox" hidden />
-  <input id="c-error-12-foundations-theme-comparison-stories" class="tg tg-stories" type="checkbox" hidden />
+  <input id="c-error-13-foundations-theme-comparison-err" class="tg tg-err" type="checkbox" hidden />
+  <input id="c-error-13-foundations-theme-comparison-info" class="tg tg-info" type="checkbox" hidden />
+  <input id="c-error-13-foundations-theme-comparison-stories" class="tg tg-stories" type="checkbox" hidden />
   
   
   
@@ -5763,9 +6229,9 @@ export const SideBySide = {
     <div class="title">
       <h2><span class="status-dot dot-err"></span> Typography</h2>
       <div class="badges">
-        <label for="c-error-13-foundations-typography-err" class="badge err as-toggle">API error</label>
-        <label for="c-error-13-foundations-typography-info" class="badge info as-toggle">2 infos</label>
-        <label for="c-error-13-foundations-typography-stories" class="badge ok as-toggle">2 stories</label>
+        <label for="c-error-14-foundations-typography-err" class="badge err as-toggle">API error</label>
+        <label for="c-error-14-foundations-typography-info" class="badge info as-toggle">2 infos</label>
+        <label for="c-error-14-foundations-typography-stories" class="badge ok as-toggle">2 stories</label>
         
         
       </div>
@@ -5777,9 +6243,9 @@ export const SideBySide = {
   </div>
 
   <!-- ⬇️ Hidden toggles must be siblings BEFORE .panels -->
-  <input id="c-error-13-foundations-typography-err" class="tg tg-err" type="checkbox" hidden />
-  <input id="c-error-13-foundations-typography-info" class="tg tg-info" type="checkbox" hidden />
-  <input id="c-error-13-foundations-typography-stories" class="tg tg-stories" type="checkbox" hidden />
+  <input id="c-error-14-foundations-typography-err" class="tg tg-err" type="checkbox" hidden />
+  <input id="c-error-14-foundations-typography-info" class="tg tg-info" type="checkbox" hidden />
+  <input id="c-error-14-foundations-typography-stories" class="tg tg-stories" type="checkbox" hidden />
   
   
   

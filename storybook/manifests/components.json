@@ -71,6 +71,16 @@
         "$ref": "../services/core/story-docs/forms-choice.json#/components/forms-choice"
       }
     },
+    "forms-date-field": {
+      "id": "forms-date-field",
+      "name": "Datefield",
+      "docgen": {
+        "$ref": "../services/core/docgen/forms-date-field.json#/components/forms-date-field"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/forms-date-field.json#/components/forms-date-field"
+      }
+    },
     "forms-field": {
       "id": "forms-field",
       "name": "Field",

@@ -1,0 +1,45 @@
+{
+  "components": {
+    "forms-date-field": {
+      "id": "forms-date-field",
+      "name": "Datefield",
+      "path": "./stories/forms/DateField.stories.js",
+      "import": "import { fn } from 'storybook/test';",
+      "stories": {
+        "forms-date-field--typing": {
+          "id": "forms-date-field--typing",
+          "name": "Typing",
+          "snippet": "const Typing = (args) =>\n  html`<div style=${{ maxWidth: '360px' }}><${Field} label=${args.label}><${DateField} ...${args} /></${Field}></div>`;",
+          "template": [
+            "const Typing = (args) =>\n  html`<div style=${{ maxWidth: '360px' }}><${Field} label=${args.label}><${DateField} ...${args} /></${Field}></div>`;"
+          ]
+        },
+        "forms-date-field--picking": {
+          "id": "forms-date-field--picking",
+          "name": "Picking",
+          "snippet": "const Picking = (args) =>\n  html`<div style=${{ maxWidth: '360px' }}><${Field} label=${args.label}><${DateField} ...${args} /></${Field}></div>`;",
+          "template": [
+            "const Picking = (args) =>\n  html`<div style=${{ maxWidth: '360px' }}><${Field} label=${args.label}><${DateField} ...${args} /></${Field}></div>`;"
+          ]
+        },
+        "forms-date-field--not-a-date": {
+          "id": "forms-date-field--not-a-date",
+          "name": "Not A Date",
+          "snippet": "const NotADate = (args) =>\n  html`<div style=${{ maxWidth: '360px' }}><${Field} label=${args.label}><${DateField} ...${args} /></${Field}></div>`;",
+          "template": [
+            "const NotADate = (args) =>\n  html`<div style=${{ maxWidth: '360px' }}><${Field} label=${args.label}><${DateField} ...${args} /></${Field}></div>`;"
+          ]
+        },
+        "forms-date-field--disabled": {
+          "id": "forms-date-field--disabled",
+          "name": "Disabled",
+          "snippet": "const Disabled = (args) =>\n  html`<div style=${{ maxWidth: '360px' }}><${Field} label=${args.label}><${DateField} ...${args} /></${Field}></div>`;",
+          "template": [
+            "const Disabled = (args) =>\n  html`<div style=${{ maxWidth: '360px' }}><${Field} label=${args.label}><${DateField} ...${args} /></${Field}></div>`;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}
