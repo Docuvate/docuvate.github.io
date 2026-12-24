@@ -1,48 +1,88 @@
 # Status page docuvate.de/status (page: apps/site/public/status in Docuvate/docuvate).
-# Self-perpetuating (see last step), cron as a backup at :03, :08, ... (off the busy :00/:05 slots; GitHub may still delay or skip scheduled runs, the page flags stale data): probe the endpoints, update the data
+# Self-perpetuating (see last job), cron as a backup at :03, :08, ... (off the busy :00/:05 slots; GitHub may still delay or skip scheduled runs, the page flags stale data): probe the endpoints, update the data
 # branch, open or close incident issues. Uses only the built-in token.
 name: Status check
 on:
   schedule: [{cron: "3-58/5 * * * *"}]
   workflow_dispatch:
-permissions:
-  contents: write
-  issues: write
-  actions: write
+# Each job gets only what it needs. A token cannot be limited to one branch, so the only job that may write
+# contents runs no third-party action and no code from the repository.
+permissions: {}
 concurrency: {group: check, cancel-in-progress: false}
 jobs:
-  check:
+  probe:
     runs-on: ubuntu-latest
-    timeout-minutes: 8
+    timeout-minutes: 5
+    permissions:
+      contents: read
+      issues: write
+    outputs:
+      base: ${{ steps.load.outputs.base }}
+      status: ${{ steps.result.outputs.status }}
+      days: ${{ steps.result.outputs.days }}
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
+        with: {persist-credentials: false}
+      # Any failure here ends the run before something is saved. Never fall back to empty data:
+      # the save job replaces the whole history.
       - name: Load data branch
+        id: load
         run: |
           mkdir -p data
-          if git fetch -q --depth=1 origin status-data; then
-            git show FETCH_HEAD:status.json > data/status.json
-            git show FETCH_HEAD:days.json > data/days.json
-          fi
-      - uses: actions/setup-node@v4
+          git fetch -q --depth=1 origin status-data
+          git show FETCH_HEAD:status.json > data/status.json
+          git show FETCH_HEAD:days.json > data/days.json
+          echo "base=$(git rev-parse FETCH_HEAD)" >> "$GITHUB_OUTPUT"
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4.4.0
         with: {node-version: 22}
       - name: Probe
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           DATA_DIR: data
         run: node .github/status/check.mjs
-      - name: Save data (single commit, no history)
+      - name: Hand over the result
+        id: result
         run: |
-          tmp=$(mktemp -d)
-          cp data/status.json data/days.json "$tmp"/
-          cd "$tmp"
+          for name in status days; do
+            json=$(jq -c . "data/$name.json")
+            echo "$name=$json" >> "$GITHUB_OUTPUT"
+          done
+  save:
+    needs: probe
+    runs-on: ubuntu-latest
+    timeout-minutes: 2
+    permissions:
+      contents: write
+    steps:
+      - name: Save data (single commit, no history)
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          REMOTE: https://github.com/${{ github.repository }}.git
+          BASE: ${{ needs.probe.outputs.base }}
+          STATUS: ${{ needs.probe.outputs.status }}
+          DAYS: ${{ needs.probe.outputs.days }}
+        run: |
+          test -n "$BASE" && test -n "$STATUS" && test -n "$DAYS"
+          cd "$(mktemp -d)"
+          printf '%s\n' "$STATUS" > status.json
+          printf '%s\n' "$DAYS" > days.json
           git init -q -b status-data
           git add status.json days.json
           git -c user.name="docuvate-status" -c user.email="status@docuvate.de" commit -qm "status $(date -u +%FT%TZ)"
-          git push -qf "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git" HEAD:status-data
-      # GitHub does not reliably run schedules on this repo, so each run starts the next one.
-      # (workflow_dispatch via GITHUB_TOKEN is exempt from the no-recursion rule; the cron is a restart aid.)
+          # Replace only the version this run started from, so a re-run of an old job cannot roll the history back.
+          git -c credential.helper='!f() { echo username=x-access-token; echo "password=$GH_TOKEN"; }; f' \
+            push -q --force-with-lease="status-data:$BASE" "$REMOTE" HEAD:status-data
+  # GitHub does not reliably run schedules on this repo, so each run starts the next one, also after a failure.
+  # (workflow_dispatch via GITHUB_TOKEN is exempt from the no-recursion rule; the cron is a restart aid.)
+  next:
+    needs: [probe, save]
+    if: always()
+    runs-on: ubuntu-latest
+    timeout-minutes: 6
+    permissions:
+      actions: write
+    steps:
       - name: Queue next run
-        if: always()
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |

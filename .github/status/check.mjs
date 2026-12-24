@@ -1,19 +1,16 @@
 // Uptime check for status.docuvate.de: runs in GitHub Actions every 5 minutes, outside the Docuvate cluster.
-// Writes data/status.json and data/days.json (kept on the orphan branch "data"), opens a GitHub issue when a
+// Writes data/status.json and data/days.json (kept on the orphan branch "status-data"), opens a GitHub issue when a
 // check fails twice in a row and closes it when the check recovers. No dependencies (Node 20+).
-import { readFile, writeFile, mkdir } from 'node:fs/promises';
+import { readFile, writeFile } from 'node:fs/promises';
 
 const cfg = JSON.parse(await readFile('.github/status/checks.json', 'utf8'));
 const dataDir = process.env.DATA_DIR ?? 'data';
 const repo = process.env.GITHUB_REPOSITORY;
 const token = process.env.GITHUB_TOKEN;
 
-async function readJson(path, fallback) {
-  try {
-    return JSON.parse(await readFile(path, 'utf8'));
-  } catch {
-    return fallback;
-  }
+// Missing or damaged data must stop the run: the result replaces the stored history.
+async function readJson(path) {
+  return JSON.parse(await readFile(path, 'utf8'));
 }
 
 async function probe(check) {
@@ -46,8 +43,8 @@ async function gh(path, init = {}) {
 
 const now = new Date();
 const day = now.toISOString().slice(0, 10);
-const previous = await readJson(`${dataDir}/status.json`, { checks: {} });
-const days = await readJson(`${dataDir}/days.json`, {});
+const previous = await readJson(`${dataDir}/status.json`);
+const days = await readJson(`${dataDir}/days.json`);
 const results = {};
 
 for (const check of cfg.checks.filter((c) => c.enabled !== false)) {
@@ -96,6 +93,5 @@ for (const check of cfg.checks.filter((c) => c.enabled !== false)) {
 }
 
 for (const d of Object.keys(days).sort().slice(0, -cfg.keepDays)) delete days[d];
-await mkdir(dataDir, { recursive: true });
 await writeFile(`${dataDir}/status.json`, JSON.stringify({ updated: now.toISOString(), checks: results }, null, 1));
 await writeFile(`${dataDir}/days.json`, JSON.stringify(days));
