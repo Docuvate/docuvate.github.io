@@ -464,9 +464,9 @@ As of 22 December 2026.
 
 - Amounts: without a thousands separator the first digit can be lost, for example 644,76 instead of 1644,76. Check amounts before you confirm them.
 - Place in the original: Docuvate marks a value in the document. If the same value appears more than once, the mark can be in the wrong place.
-- E-invoices: the data embedded in ZUGFeRD and Factur-X files is not read yet, only the visible page.
+- E-invoices: Docuvate reads ZUGFeRD from version 2 on, Factur-X and XRechnung. For ZUGFeRD 1.0 only the visible page counts. Invoices uploaded earlier need a new analysis. Docuvate cannot issue e-invoices.
 - More questions at the start: Docuvate needs some confirmed examples before it suggests labels and reads values with certainty.
-- Downloading originals: the app has no button for this yet. You get your data as CSV. If you need your files, write to us.
+- Downloading originals: you can do this in the open document, one file at a time. You get your data as CSV. If you need all your files, write to us.
 
 ### What we are working on
 
@@ -732,13 +732,13 @@ Docuvate first finds every place with the right form, such as every date. The mo
 
 Confirmed examples help a lot: in an internal test with 120 generated invoices and 7 fields, 44% of values were right without examples and 90% with three confirmed documents per layout. Results on real documents may differ.
 
-### Prism (experiment)
+### Prism 6 (experiment)
 
-Prism is a possible successor for reading fields. Prism does not invent text either: it only picks places that exist in the document, each with page and position, and it can leave a field open. The page Docuvate Prism describes its structure, mathematics and results.
+Prism is a possible successor for reading fields. Prism does not invent text either: it only picks places that exist in the document, each with page and position, and it can leave a field open. Prism 6 also finds values over up to three lines, copes better with tables of changing length and considers which amounts add up. A short explanation and all details are on the page Docuvate Prism.
 
-- Not released yet: in an internal test with documents from ten sources, Prism filled in more values correctly than the current model after three confirmed examples, and fewer wrong ones. Real German household documents were not part of it, so we keep testing.
+- Not released yet: in our measurements with documents from 29 sources, Prism 6 filled in more values correctly than the current model after three confirmed examples, and fewer wrong ones. An independent test and real German household documents are still missing, so we keep testing.
 - No silent change: Docuvate cannot be switched to a model that has not been released.
-- Trying it out: administrators find Prism under Administration → ML-Pipeline. The current model keeps working, and Prism adds suggestions to new documents. Only what a person accepts is saved.
+- The current model keeps working. Prism 6 only makes suggestions, and only what a person accepts is saved.
 
 ### Which hardware is enough
 
