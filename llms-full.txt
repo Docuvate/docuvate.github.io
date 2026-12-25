@@ -235,8 +235,6 @@ Compare amounts and deadlines with the original, even when Docuvate is sure. The
 
 Confirmed and corrected values stay, even if Docuvate reads a document again. Docuvate uses them as examples for similar documents in your workspace.
 
-The only exception is a repeated sync with Paperless-ngx.
-
 ### Publish
 
 Veröffentlichen (publish) keeps a version of a document, for example for your taxes. Later corrections do not change it. Published does not mean public: the data stays in your workspace.
@@ -650,9 +648,9 @@ Documents that failed are listed afterwards and can be imported again.
 
 ### Syncing again
 
-Later runs only fetch what has changed in Paperless-ngx.
+Later runs only fetch new documents. What is already in Docuvate stays as it is: file, title, labels, folder, notes and field values.
 
-If a document changes in Paperless-ngx, the next run overwrites its title, labels, folder, notes and field values in Docuvate, including confirmed ones. Once you have moved and work in Docuvate, do not import again.
+Changes you make in Paperless-ngx to a document after it was brought over therefore do not reach Docuvate.
 
 ### Before you switch off Paperless-ngx
 
@@ -814,7 +812,7 @@ The analysis chain in the worker. Anything below the calibrated confidence thres
 
 ### Data in layers
 
-Docuvate separates what was recognized from what a person decided. That is why recognition can run again at any time without losing corrections. The sync with Paperless-ngx is the exception.
+Docuvate separates what was recognized from what a person decided. That is why recognition can run again at any time without losing corrections.
 
 Authority increases from left to right. Corrections override observations, never the other way round.
 
