@@ -208,1323 +208,6 @@
         ]
       }
     },
-    "/admin/access": {
-      "get": {
-        "operationId": "getAdminAccess",
-        "parameters": [],
-        "responses": {
-          "200": {
-            "description": "OK",
-            "content": {
-              "application/json": {
-                "schema": {
-                  "$ref": "#/components/schemas/AdminAccessResponseDto"
-                }
-              }
-            }
-          },
-          "401": {
-            "description": "Unauthorized",
-            "content": {
-              "application/json": {
-                "schema": {
-                  "$ref": "#/components/schemas/ProblemDetailsDto"
-                }
-              }
-            }
-          },
-          "403": {
-            "description": "Forbidden",
-            "content": {
-              "application/json": {
-                "schema": {
-                  "$ref": "#/components/schemas/ProblemDetailsDto"
-                }
-              }
-            }
-          },
-          "404": {
-            "description": "Not found",
-            "content": {
-              "application/json": {
-                "schema": {
-                  "$ref": "#/components/schemas/ProblemDetailsDto"
-                }
-              }
-            }
-          },
-          "422": {
-            "description": "Unprocessable entity",
-            "content": {
-              "application/json": {
-                "schema": {
-                  "$ref": "#/components/schemas/ProblemDetailsDto"
-                }
-              }
-            }
-          }
-        },
-        "security": [
-          {
-            "apiKeyAuth": []
-          },
-          {
-            "bearerAuth": []
-          }
-        ],
-        "summary": "Viewer administration access",
-        "tags": [
-          "User administration"
-        ]
-      }
-    },
-    "/admin/audit-events": {
-      "get": {
-        "operationId": "listAuditEvents",
-        "parameters": [],
-        "responses": {
-          "200": {
-            "description": "OK",
-            "content": {
-              "application/json": {
-                "schema": {
-                  "type": "object"
-                }
-              }
-            }
-          },
-          "401": {
-            "description": "Unauthorized",
-            "content": {
-              "application/json": {
-                "schema": {
-                  "$ref": "#/components/schemas/ProblemDetailsDto"
-                }
-              }
-            }
-          },
-          "403": {
-            "description": "Forbidden",
-            "content": {
-              "application/json": {
-                "schema": {
-                  "$ref": "#/components/schemas/ProblemDetailsDto"
-                }
-              }
-            }
-          },
-          "404": {
-            "description": "Not found",
-            "content": {
-              "application/json": {
-                "schema": {
-                  "$ref": "#/components/schemas/ProblemDetailsDto"
-                }
-              }
-            }
-          },
-          "422": {
-            "description": "Unprocessable entity",
-            "content": {
-              "application/json": {
-                "schema": {
-                  "$ref": "#/components/schemas/ProblemDetailsDto"
-                }
-              }
-            }
-          }
-        },
-        "security": [
-          {
-            "apiKeyAuth": []
-          },
-          {
-            "bearerAuth": []
-          }
-        ],
-        "summary": "Get audit log (newest first)",
-        "tags": [
-          "User administration"
-        ]
-      }
-    },
-    "/admin/auth-sign-in": {
-      "get": {
-        "operationId": "getAdminAuthSignInSettings",
-        "parameters": [],
-        "responses": {
-          "200": {
-            "description": "OK",
-            "content": {
-              "application/json": {
-                "schema": {
-                  "$ref": "#/components/schemas/AdminAuthSignInSettingsResponseDto"
-                }
-              }
-            }
-          },
-          "401": {
-            "description": "Unauthorized",
-            "content": {
-              "application/json": {
-                "schema": {
-                  "$ref": "#/components/schemas/ProblemDetailsDto"
-                }
-              }
-            }
-          },
-          "403": {
-            "description": "Forbidden",
-            "content": {
-              "application/json": {
-                "schema": {
-                  "$ref": "#/components/schemas/ProblemDetailsDto"
-                }
-              }
-            }
-          },
-          "404": {
-            "description": "Not found",
-            "content": {
-              "application/json": {
-                "schema": {
-                  "$ref": "#/components/schemas/ProblemDetailsDto"
-                }
-              }
-            }
-          },
-          "422": {
-            "description": "Unprocessable entity",
-            "content": {
-              "application/json": {
-                "schema": {
-                  "$ref": "#/components/schemas/ProblemDetailsDto"
-                }
-              }
-            }
-          }
-        },
-        "security": [
-          {
-            "apiKeyAuth": []
-          },
-          {
-            "bearerAuth": []
-          }
-        ],
-        "summary": "Get sign-in settings (passkey, OIDC)",
-        "tags": [
-          "User administration"
-        ]
-      }
-    },
-    "/admin/oidc-providers": {
-      "post": {
-        "operationId": "createAdminOidcProvider",
-        "parameters": [],
-        "requestBody": {
-          "required": true,
-          "content": {
-            "application/json": {
-              "schema": {
-                "$ref": "#/components/schemas/CreateAdminOidcProviderRequestDto"
-              }
-            }
-          }
-        },
-        "responses": {
-          "201": {
-            "description": "Created",
-            "content": {
-              "application/json": {
-                "schema": {
-                  "$ref": "#/components/schemas/AdminOidcProviderResponseDto"
-                }
-              }
-            }
-          },
-          "401": {
-            "description": "Unauthorized",
-            "content": {
-              "application/json": {
-                "schema": {
-                  "$ref": "#/components/schemas/ProblemDetailsDto"
-                }
-              }
-            }
-          },
-          "403": {
-            "description": "Forbidden",
-            "content": {
-              "application/json": {
-                "schema": {
-                  "$ref": "#/components/schemas/ProblemDetailsDto"
-                }
-              }
-            }
-          },
-          "404": {
-            "description": "Not found",
-            "content": {
-              "application/json": {
-                "schema": {
-                  "$ref": "#/components/schemas/ProblemDetailsDto"
-                }
-              }
-            }
-          },
-          "422": {
-            "description": "Unprocessable entity",
-            "content": {
-              "application/json": {
-                "schema": {
-                  "$ref": "#/components/schemas/ProblemDetailsDto"
-                }
-              }
-            }
-          }
-        },
-        "security": [
-          {
-            "apiKeyAuth": []
-          },
-          {
-            "bearerAuth": []
-          }
-        ],
-        "summary": "Create an OIDC provider",
-        "tags": [
-          "User administration"
-        ]
-      }
-    },
-    "/admin/oidc-providers/{id}": {
-      "put": {
-        "operationId": "updateAdminOidcProvider",
-        "parameters": [
-          {
-            "name": "id",
-            "required": true,
-            "in": "path",
-            "schema": {
-              "format": "uuid",
-              "type": "string"
-            }
-          }
-        ],
-        "requestBody": {
-          "required": true,
-          "content": {
-            "application/json": {
-              "schema": {
-                "$ref": "#/components/schemas/UpdateAdminOidcProviderRequestDto"
-              }
-            }
-          }
-        },
-        "responses": {
-          "200": {
-            "description": "OK",
-            "content": {
-              "application/json": {
-                "schema": {
-                  "$ref": "#/components/schemas/AdminOidcProviderResponseDto"
-                }
-              }
-            }
-          },
-          "401": {
-            "description": "Unauthorized",
-            "content": {
-              "application/json": {
-                "schema": {
-                  "$ref": "#/components/schemas/ProblemDetailsDto"
-                }
-              }
-            }
-          },
-          "403": {
-            "description": "Forbidden",
-            "content": {
-              "application/json": {
-                "schema": {
-                  "$ref": "#/components/schemas/ProblemDetailsDto"
-                }
-              }
-            }
-          },
-          "404": {
-            "description": "Not found",
-            "content": {
-              "application/json": {
-                "schema": {
-                  "$ref": "#/components/schemas/ProblemDetailsDto"
-                }
-              }
-            }
-          },
-          "422": {
-            "description": "Unprocessable entity",
-            "content": {
-              "application/json": {
-                "schema": {
-                  "$ref": "#/components/schemas/ProblemDetailsDto"
-                }
-              }
-            }
-          }
-        },
-        "security": [
-          {
-            "apiKeyAuth": []
-          },
-          {
-            "bearerAuth": []
-          }
-        ],
-        "summary": "Update an OIDC provider",
-        "tags": [
-          "User administration"
-        ]
-      },
-      "delete": {
-        "operationId": "deleteAdminOidcProvider",
-        "parameters": [
-          {
-            "name": "id",
-            "required": true,
-            "in": "path",
-            "schema": {
-              "format": "uuid",
-              "type": "string"
-            }
-          }
-        ],
-        "responses": {
-          "200": {
-            "description": "OK"
-          },
-          "401": {
-            "description": "Unauthorized",
-            "content": {
-              "application/json": {
-                "schema": {
-                  "$ref": "#/components/schemas/ProblemDetailsDto"
-                }
-              }
-            }
-          },
-          "403": {
-            "description": "Forbidden",
-            "content": {
-              "application/json": {
-                "schema": {
-                  "$ref": "#/components/schemas/ProblemDetailsDto"
-                }
-              }
-            }
-          },
-          "404": {
-            "description": "Not found",
-            "content": {
-              "application/json": {
-                "schema": {
-                  "$ref": "#/components/schemas/ProblemDetailsDto"
-                }
-              }
-            }
-          },
-          "422": {
-            "description": "Unprocessable entity",
-            "content": {
-              "application/json": {
-                "schema": {
-                  "$ref": "#/components/schemas/ProblemDetailsDto"
-                }
-              }
-            }
-          }
-        },
-        "security": [
-          {
-            "apiKeyAuth": []
-          },
-          {
-            "bearerAuth": []
-          }
-        ],
-        "summary": "Delete an OIDC provider",
-        "tags": [
-          "User administration"
-        ]
-      }
-    },
-    "/admin/password-policy": {
-      "get": {
-        "operationId": "getAdminPasswordPolicy",
-        "parameters": [],
-        "responses": {
-          "200": {
-            "description": "OK",
-            "content": {
-              "application/json": {
-                "schema": {
-                  "$ref": "#/components/schemas/PasswordPolicyResponseDto"
-                }
-              }
-            }
-          },
-          "401": {
-            "description": "Unauthorized",
-            "content": {
-              "application/json": {
-                "schema": {
-                  "$ref": "#/components/schemas/ProblemDetailsDto"
-                }
-              }
-            }
-          },
-          "403": {
-            "description": "Forbidden",
-            "content": {
-              "application/json": {
-                "schema": {
-                  "$ref": "#/components/schemas/ProblemDetailsDto"
-                }
-              }
-            }
-          },
-          "404": {
-            "description": "Not found",
-            "content": {
-              "application/json": {
-                "schema": {
-                  "$ref": "#/components/schemas/ProblemDetailsDto"
-                }
-              }
-            }
-          },
-          "422": {
-            "description": "Unprocessable entity",
-            "content": {
-              "application/json": {
-                "schema": {
-                  "$ref": "#/components/schemas/ProblemDetailsDto"
-                }
-              }
-            }
-          }
-        },
-        "security": [
-          {
-            "apiKeyAuth": []
-          },
-          {
-            "bearerAuth": []
-          }
-        ],
-        "summary": "Get password policy",
-        "tags": [
-          "User administration"
-        ]
-      },
-      "put": {
-        "operationId": "updateAdminPasswordPolicy",
-        "parameters": [],
-        "requestBody": {
-          "required": true,
-          "content": {
-            "application/json": {
-              "schema": {
-                "$ref": "#/components/schemas/UpdatePasswordPolicyRequestDto"
-              }
-            }
-          }
-        },
-        "responses": {
-          "200": {
-            "description": "OK",
-            "content": {
-              "application/json": {
-                "schema": {
-                  "$ref": "#/components/schemas/PasswordPolicyResponseDto"
-                }
-              }
-            }
-          },
-          "401": {
-            "description": "Unauthorized",
-            "content": {
-              "application/json": {
-                "schema": {
-                  "$ref": "#/components/schemas/ProblemDetailsDto"
-                }
-              }
-            }
-          },
-          "403": {
-            "description": "Forbidden",
-            "content": {
-              "application/json": {
-                "schema": {
-                  "$ref": "#/components/schemas/ProblemDetailsDto"
-                }
-              }
-            }
-          },
-          "404": {
-            "description": "Not found",
-            "content": {
-              "application/json": {
-                "schema": {
-                  "$ref": "#/components/schemas/ProblemDetailsDto"
-                }
-              }
-            }
-          },
-          "422": {
-            "description": "Unprocessable entity",
-            "content": {
-              "application/json": {
-                "schema": {
-                  "$ref": "#/components/schemas/ProblemDetailsDto"
-                }
-              }
-            }
-          }
-        },
-        "security": [
-          {
-            "apiKeyAuth": []
-          },
-          {
-            "bearerAuth": []
-          }
-        ],
-        "summary": "Save password policy",
-        "tags": [
-          "User administration"
-        ]
-      }
-    },
-    "/admin/users": {
-      "get": {
-        "operationId": "listAdminUsers",
-        "parameters": [
-          {
-            "name": "limit",
-            "required": false,
-            "in": "query",
-            "schema": {
-              "minimum": 1,
-              "maximum": 200,
-              "default": 50,
-              "type": "number"
-            }
-          },
-          {
-            "name": "cursor",
-            "required": false,
-            "in": "query",
-            "description": "Opaque keyset cursor from a previous response",
-            "schema": {
-              "type": "string"
-            }
-          },
-          {
-            "name": "search",
-            "required": false,
-            "in": "query",
-            "schema": {
-              "type": "string"
-            }
-          }
-        ],
-        "responses": {
-          "200": {
-            "description": "OK",
-            "content": {
-              "application/json": {
-                "schema": {
-                  "$ref": "#/components/schemas/AdminUserListResponseDto"
-                }
-              }
-            }
-          },
-          "401": {
-            "description": "Unauthorized",
-            "content": {
-              "application/json": {
-                "schema": {
-                  "$ref": "#/components/schemas/ProblemDetailsDto"
-                }
-              }
-            }
-          },
-          "403": {
-            "description": "Forbidden",
-            "content": {
-              "application/json": {
-                "schema": {
-                  "$ref": "#/components/schemas/ProblemDetailsDto"
-                }
-              }
-            }
-          },
-          "404": {
-            "description": "Not found",
-            "content": {
-              "application/json": {
-                "schema": {
-                  "$ref": "#/components/schemas/ProblemDetailsDto"
-                }
-              }
-            }
-          },
-          "422": {
-            "description": "Unprocessable entity",
-            "content": {
-              "application/json": {
-                "schema": {
-                  "$ref": "#/components/schemas/ProblemDetailsDto"
-                }
-              }
-            }
-          }
-        },
-        "security": [
-          {
-            "apiKeyAuth": []
-          },
-          {
-            "bearerAuth": []
-          }
-        ],
-        "summary": "List users of the instance",
-        "tags": [
-          "User administration"
-        ]
-      },
-      "post": {
-        "operationId": "inviteAdminUser",
-        "parameters": [],
-        "requestBody": {
-          "required": true,
-          "content": {
-            "application/json": {
-              "schema": {
-                "$ref": "#/components/schemas/InviteAdminUserRequestDto"
-              }
-            }
-          }
-        },
-        "responses": {
-          "201": {
-            "description": "Created",
-            "content": {
-              "application/json": {
-                "schema": {
-                  "type": "object"
-                }
-              }
-            }
-          },
-          "401": {
-            "description": "Unauthorized",
-            "content": {
-              "application/json": {
-                "schema": {
-                  "$ref": "#/components/schemas/ProblemDetailsDto"
-                }
-              }
-            }
-          },
-          "403": {
-            "description": "Forbidden",
-            "content": {
-              "application/json": {
-                "schema": {
-                  "$ref": "#/components/schemas/ProblemDetailsDto"
-                }
-              }
-            }
-          },
-          "404": {
-            "description": "Not found",
-            "content": {
-              "application/json": {
-                "schema": {
-                  "$ref": "#/components/schemas/ProblemDetailsDto"
-                }
-              }
-            }
-          },
-          "422": {
-            "description": "Unprocessable entity",
-            "content": {
-              "application/json": {
-                "schema": {
-                  "$ref": "#/components/schemas/ProblemDetailsDto"
-                }
-              }
-            }
-          }
-        },
-        "security": [
-          {
-            "apiKeyAuth": []
-          },
-          {
-            "bearerAuth": []
-          }
-        ],
-        "summary": "Invite a user",
-        "tags": [
-          "User administration"
-        ]
-      }
-    },
-    "/admin/users/{userId}/ban": {
-      "post": {
-        "operationId": "banAdminUser",
-        "parameters": [
-          {
-            "name": "userId",
-            "required": true,
-            "in": "path",
-            "schema": {
-              "type": "string"
-            }
-          }
-        ],
-        "requestBody": {
-          "required": true,
-          "content": {
-            "application/json": {
-              "schema": {
-                "$ref": "#/components/schemas/BanAdminUserRequestDto"
-              }
-            }
-          }
-        },
-        "responses": {
-          "201": {
-            "description": "Created"
-          },
-          "401": {
-            "description": "Unauthorized",
-            "content": {
-              "application/json": {
-                "schema": {
-                  "$ref": "#/components/schemas/ProblemDetailsDto"
-                }
-              }
-            }
-          },
-          "403": {
-            "description": "Forbidden",
-            "content": {
-              "application/json": {
-                "schema": {
-                  "$ref": "#/components/schemas/ProblemDetailsDto"
-                }
-              }
-            }
-          },
-          "404": {
-            "description": "Not found",
-            "content": {
-              "application/json": {
-                "schema": {
-                  "$ref": "#/components/schemas/ProblemDetailsDto"
-                }
-              }
-            }
-          },
-          "422": {
-            "description": "Unprocessable entity",
-            "content": {
-              "application/json": {
-                "schema": {
-                  "$ref": "#/components/schemas/ProblemDetailsDto"
-                }
-              }
-            }
-          }
-        },
-        "security": [
-          {
-            "apiKeyAuth": []
-          },
-          {
-            "bearerAuth": []
-          }
-        ],
-        "summary": "Ban a user",
-        "tags": [
-          "User administration"
-        ]
-      }
-    },
-    "/admin/users/{userId}/feature-flags": {
-      "patch": {
-        "operationId": "setAdminUserFeatureFlag",
-        "parameters": [
-          {
-            "name": "userId",
-            "required": true,
-            "in": "path",
-            "schema": {
-              "type": "string"
-            }
-          }
-        ],
-        "requestBody": {
-          "required": true,
-          "content": {
-            "application/json": {
-              "schema": {
-                "$ref": "#/components/schemas/SetAdminUserFeatureFlagRequestDto"
-              }
-            }
-          }
-        },
-        "responses": {
-          "200": {
-            "description": "OK",
-            "content": {
-              "application/json": {
-                "schema": {
-                  "$ref": "#/components/schemas/FeatureFlagsResponseDto"
-                }
-              }
-            }
-          },
-          "401": {
-            "description": "Unauthorized",
-            "content": {
-              "application/json": {
-                "schema": {
-                  "$ref": "#/components/schemas/ProblemDetailsDto"
-                }
-              }
-            }
-          },
-          "403": {
-            "description": "Forbidden",
-            "content": {
-              "application/json": {
-                "schema": {
-                  "$ref": "#/components/schemas/ProblemDetailsDto"
-                }
-              }
-            }
-          },
-          "404": {
-            "description": "Not found",
-            "content": {
-              "application/json": {
-                "schema": {
-                  "$ref": "#/components/schemas/ProblemDetailsDto"
-                }
-              }
-            }
-          },
-          "422": {
-            "description": "Unprocessable entity",
-            "content": {
-              "application/json": {
-                "schema": {
-                  "$ref": "#/components/schemas/ProblemDetailsDto"
-                }
-              }
-            }
-          }
-        },
-        "security": [
-          {
-            "apiKeyAuth": []
-          },
-          {
-            "bearerAuth": []
-          }
-        ],
-        "summary": "Switch a feature for a tenant",
-        "tags": [
-          "User administration"
-        ]
-      }
-    },
-    "/admin/users/{userId}/resend-invitation": {
-      "post": {
-        "operationId": "resendAdminUserInvitation",
-        "parameters": [
-          {
-            "name": "userId",
-            "required": true,
-            "in": "path",
-            "schema": {
-              "type": "string"
-            }
-          }
-        ],
-        "responses": {
-          "201": {
-            "description": "Created"
-          },
-          "401": {
-            "description": "Unauthorized",
-            "content": {
-              "application/json": {
-                "schema": {
-                  "$ref": "#/components/schemas/ProblemDetailsDto"
-                }
-              }
-            }
-          },
-          "403": {
-            "description": "Forbidden",
-            "content": {
-              "application/json": {
-                "schema": {
-                  "$ref": "#/components/schemas/ProblemDetailsDto"
-                }
-              }
-            }
-          },
-          "404": {
-            "description": "Not found",
-            "content": {
-              "application/json": {
-                "schema": {
-                  "$ref": "#/components/schemas/ProblemDetailsDto"
-                }
-              }
-            }
-          },
-          "422": {
-            "description": "Unprocessable entity",
-            "content": {
-              "application/json": {
-                "schema": {
-                  "$ref": "#/components/schemas/ProblemDetailsDto"
-                }
-              }
-            }
-          }
-        },
-        "security": [
-          {
-            "apiKeyAuth": []
-          },
-          {
-            "bearerAuth": []
-          }
-        ],
-        "summary": "Resend user invitation",
-        "tags": [
-          "User administration"
-        ]
-      }
-    },
-    "/admin/users/{userId}/revoke-invitation": {
-      "post": {
-        "operationId": "revokeAdminUserInvitation",
-        "parameters": [
-          {
-            "name": "userId",
-            "required": true,
-            "in": "path",
-            "schema": {
-              "type": "string"
-            }
-          }
-        ],
-        "responses": {
-          "201": {
-            "description": "Created"
-          },
-          "401": {
-            "description": "Unauthorized",
-            "content": {
-              "application/json": {
-                "schema": {
-                  "$ref": "#/components/schemas/ProblemDetailsDto"
-                }
-              }
-            }
-          },
-          "403": {
-            "description": "Forbidden",
-            "content": {
-              "application/json": {
-                "schema": {
-                  "$ref": "#/components/schemas/ProblemDetailsDto"
-                }
-              }
-            }
-          },
-          "404": {
-            "description": "Not found",
-            "content": {
-              "application/json": {
-                "schema": {
-                  "$ref": "#/components/schemas/ProblemDetailsDto"
-                }
-              }
-            }
-          },
-          "422": {
-            "description": "Unprocessable entity",
-            "content": {
-              "application/json": {
-                "schema": {
-                  "$ref": "#/components/schemas/ProblemDetailsDto"
-                }
-              }
-            }
-          }
-        },
-        "security": [
-          {
-            "apiKeyAuth": []
-          },
-          {
-            "bearerAuth": []
-          }
-        ],
-        "summary": "Revoke pending invitation",
-        "tags": [
-          "User administration"
-        ]
-      }
-    },
-    "/admin/users/{userId}/revoke-sessions": {
-      "post": {
-        "operationId": "revokeAdminUserSessions",
-        "parameters": [
-          {
-            "name": "userId",
-            "required": true,
-            "in": "path",
-            "schema": {
-              "type": "string"
-            }
-          }
-        ],
-        "responses": {
-          "201": {
-            "description": "Created"
-          },
-          "401": {
-            "description": "Unauthorized",
-            "content": {
-              "application/json": {
-                "schema": {
-                  "$ref": "#/components/schemas/ProblemDetailsDto"
-                }
-              }
-            }
-          },
-          "403": {
-            "description": "Forbidden",
-            "content": {
-              "application/json": {
-                "schema": {
-                  "$ref": "#/components/schemas/ProblemDetailsDto"
-                }
-              }
-            }
-          },
-          "404": {
-            "description": "Not found",
-            "content": {
-              "application/json": {
-                "schema": {
-                  "$ref": "#/components/schemas/ProblemDetailsDto"
-                }
-              }
-            }
-          },
-          "422": {
-            "description": "Unprocessable entity",
-            "content": {
-              "application/json": {
-                "schema": {
-                  "$ref": "#/components/schemas/ProblemDetailsDto"
-                }
-              }
-            }
-          }
-        },
-        "security": [
-          {
-            "apiKeyAuth": []
-          },
-          {
-            "bearerAuth": []
-          }
-        ],
-        "summary": "Revoke all sessions for a user",
-        "tags": [
-          "User administration"
-        ]
-      }
-    },
-    "/admin/users/{userId}/role": {
-      "patch": {
-        "operationId": "setAdminUserRole",
-        "parameters": [
-          {
-            "name": "userId",
-            "required": true,
-            "in": "path",
-            "schema": {
-              "type": "string"
-            }
-          }
-        ],
-        "requestBody": {
-          "required": true,
-          "content": {
-            "application/json": {
-              "schema": {
-                "$ref": "#/components/schemas/SetAdminUserRoleRequestDto"
-              }
-            }
-          }
-        },
-        "responses": {
-          "200": {
-            "description": "OK"
-          },
-          "401": {
-            "description": "Unauthorized",
-            "content": {
-              "application/json": {
-                "schema": {
-                  "$ref": "#/components/schemas/ProblemDetailsDto"
-                }
-              }
-            }
-          },
-          "403": {
-            "description": "Forbidden",
-            "content": {
-              "application/json": {
-                "schema": {
-                  "$ref": "#/components/schemas/ProblemDetailsDto"
-                }
-              }
-            }
-          },
-          "404": {
-            "description": "Not found",
-            "content": {
-              "application/json": {
-                "schema": {
-                  "$ref": "#/components/schemas/ProblemDetailsDto"
-                }
-              }
-            }
-          },
-          "422": {
-            "description": "Unprocessable entity",
-            "content": {
-              "application/json": {
-                "schema": {
-                  "$ref": "#/components/schemas/ProblemDetailsDto"
-                }
-              }
-            }
-          }
-        },
-        "security": [
-          {
-            "apiKeyAuth": []
-          },
-          {
-            "bearerAuth": []
-          }
-        ],
-        "summary": "Change a user role",
-        "tags": [
-          "User administration"
-        ]
-      }
-    },
-    "/admin/users/{userId}/unban": {
-      "post": {
-        "operationId": "unbanAdminUser",
-        "parameters": [
-          {
-            "name": "userId",
-            "required": true,
-            "in": "path",
-            "schema": {
-              "type": "string"
-            }
-          }
-        ],
-        "responses": {
-          "201": {
-            "description": "Created"
-          },
-          "401": {
-            "description": "Unauthorized",
-            "content": {
-              "application/json": {
-                "schema": {
-                  "$ref": "#/components/schemas/ProblemDetailsDto"
-                }
-              }
-            }
-          },
-          "403": {
-            "description": "Forbidden",
-            "content": {
-              "application/json": {
-                "schema": {
-                  "$ref": "#/components/schemas/ProblemDetailsDto"
-                }
-              }
-            }
-          },
-          "404": {
-            "description": "Not found",
-            "content": {
-              "application/json": {
-                "schema": {
-                  "$ref": "#/components/schemas/ProblemDetailsDto"
-                }
-              }
-            }
-          },
-          "422": {
-            "description": "Unprocessable entity",
-            "content": {
-              "application/json": {
-                "schema": {
-                  "$ref": "#/components/schemas/ProblemDetailsDto"
-                }
-              }
-            }
-          }
-        },
-        "security": [
-          {
-            "apiKeyAuth": []
-          },
-          {
-            "bearerAuth": []
-          }
-        ],
-        "summary": "Unban a user",
-        "tags": [
-          "User administration"
-        ]
-      }
-    },
     "/agents": {
       "get": {
         "operationId": "listAgents",
@@ -4354,229 +3037,6 @@
         ]
       }
     },
-    "/connectors/oauth/apps": {
-      "get": {
-        "operationId": "listMailOAuthApps",
-        "parameters": [],
-        "responses": {
-          "200": {
-            "description": "OK"
-          },
-          "401": {
-            "description": "Unauthorized",
-            "content": {
-              "application/json": {
-                "schema": {
-                  "$ref": "#/components/schemas/ProblemDetailsDto"
-                }
-              }
-            }
-          },
-          "403": {
-            "description": "Forbidden",
-            "content": {
-              "application/json": {
-                "schema": {
-                  "$ref": "#/components/schemas/ProblemDetailsDto"
-                }
-              }
-            }
-          },
-          "404": {
-            "description": "Not found",
-            "content": {
-              "application/json": {
-                "schema": {
-                  "$ref": "#/components/schemas/ProblemDetailsDto"
-                }
-              }
-            }
-          },
-          "422": {
-            "description": "Unprocessable entity",
-            "content": {
-              "application/json": {
-                "schema": {
-                  "$ref": "#/components/schemas/ProblemDetailsDto"
-                }
-              }
-            }
-          }
-        },
-        "security": [
-          {
-            "apiKeyAuth": []
-          },
-          {
-            "bearerAuth": []
-          }
-        ],
-        "summary": "List OAuth credentials for e-mail",
-        "tags": [
-          "Connections"
-        ]
-      }
-    },
-    "/connectors/oauth/apps/{provider}": {
-      "put": {
-        "operationId": "saveMailOAuthApp",
-        "parameters": [
-          {
-            "name": "provider",
-            "required": true,
-            "in": "path",
-            "schema": {
-              "type": "string",
-              "enum": [
-                "gmail",
-                "outlook"
-              ]
-            }
-          }
-        ],
-        "requestBody": {
-          "required": true,
-          "content": {
-            "application/json": {
-              "schema": {
-                "$ref": "#/components/schemas/SaveMailOAuthAppRequestDto"
-              }
-            }
-          }
-        },
-        "responses": {
-          "204": {
-            "description": "No content"
-          },
-          "401": {
-            "description": "Unauthorized",
-            "content": {
-              "application/json": {
-                "schema": {
-                  "$ref": "#/components/schemas/ProblemDetailsDto"
-                }
-              }
-            }
-          },
-          "403": {
-            "description": "Forbidden",
-            "content": {
-              "application/json": {
-                "schema": {
-                  "$ref": "#/components/schemas/ProblemDetailsDto"
-                }
-              }
-            }
-          },
-          "404": {
-            "description": "Not found",
-            "content": {
-              "application/json": {
-                "schema": {
-                  "$ref": "#/components/schemas/ProblemDetailsDto"
-                }
-              }
-            }
-          },
-          "422": {
-            "description": "Unprocessable entity",
-            "content": {
-              "application/json": {
-                "schema": {
-                  "$ref": "#/components/schemas/ProblemDetailsDto"
-                }
-              }
-            }
-          }
-        },
-        "security": [
-          {
-            "apiKeyAuth": []
-          },
-          {
-            "bearerAuth": []
-          }
-        ],
-        "summary": "Save OAuth credentials for e-mail",
-        "tags": [
-          "Connections"
-        ]
-      },
-      "delete": {
-        "operationId": "deleteMailOAuthApp",
-        "parameters": [
-          {
-            "name": "provider",
-            "required": true,
-            "in": "path",
-            "schema": {
-              "type": "string",
-              "enum": [
-                "gmail",
-                "outlook"
-              ]
-            }
-          }
-        ],
-        "responses": {
-          "204": {
-            "description": "No content"
-          },
-          "401": {
-            "description": "Unauthorized",
-            "content": {
-              "application/json": {
-                "schema": {
-                  "$ref": "#/components/schemas/ProblemDetailsDto"
-                }
-              }
-            }
-          },
-          "403": {
-            "description": "Forbidden",
-            "content": {
-              "application/json": {
-                "schema": {
-                  "$ref": "#/components/schemas/ProblemDetailsDto"
-                }
-              }
-            }
-          },
-          "404": {
-            "description": "Not found",
-            "content": {
-              "application/json": {
-                "schema": {
-                  "$ref": "#/components/schemas/ProblemDetailsDto"
-                }
-              }
-            }
-          },
-          "422": {
-            "description": "Unprocessable entity",
-            "content": {
-              "application/json": {
-                "schema": {
-                  "$ref": "#/components/schemas/ProblemDetailsDto"
-                }
-              }
-            }
-          }
-        },
-        "security": [
-          {
-            "apiKeyAuth": []
-          },
-          {
-            "bearerAuth": []
-          }
-        ],
-        "summary": "Remove OAuth credentials for e-mail",
-        "tags": [
-          "Connections"
-        ]
-      }
-    },
     "/connectors/oauth/callback": {
       "get": {
         "operationId": "connectorOAuthCallback",
@@ -5214,69 +3674,6 @@
           }
         ],
         "summary": "Replace your overview",
-        "tags": [
-          "Views"
-        ]
-      }
-    },
-    "/dashboard/installation-admin": {
-      "get": {
-        "operationId": "getInstallationAdminStatus",
-        "parameters": [],
-        "responses": {
-          "200": {
-            "description": "OK"
-          },
-          "401": {
-            "description": "Unauthorized",
-            "content": {
-              "application/json": {
-                "schema": {
-                  "$ref": "#/components/schemas/ProblemDetailsDto"
-                }
-              }
-            }
-          },
-          "403": {
-            "description": "Forbidden",
-            "content": {
-              "application/json": {
-                "schema": {
-                  "$ref": "#/components/schemas/ProblemDetailsDto"
-                }
-              }
-            }
-          },
-          "404": {
-            "description": "Not found",
-            "content": {
-              "application/json": {
-                "schema": {
-                  "$ref": "#/components/schemas/ProblemDetailsDto"
-                }
-              }
-            }
-          },
-          "422": {
-            "description": "Unprocessable entity",
-            "content": {
-              "application/json": {
-                "schema": {
-                  "$ref": "#/components/schemas/ProblemDetailsDto"
-                }
-              }
-            }
-          }
-        },
-        "security": [
-          {
-            "apiKeyAuth": []
-          },
-          {
-            "bearerAuth": []
-          }
-        ],
-        "summary": "Check your administrator rights",
         "tags": [
           "Views"
         ]
@@ -8483,6 +6880,85 @@
           }
         ],
         "summary": "Duplicate stack: set primary",
+        "tags": [
+          "Documents"
+        ]
+      }
+    },
+    "/documents/{id}/e-invoice": {
+      "get": {
+        "operationId": "getDocumentEInvoice",
+        "parameters": [
+          {
+            "name": "id",
+            "required": true,
+            "in": "path",
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/EInvoiceResponseDto"
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Unauthorized",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ProblemDetailsDto"
+                }
+              }
+            }
+          },
+          "403": {
+            "description": "Forbidden",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ProblemDetailsDto"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "Not found",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ProblemDetailsDto"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Unprocessable entity",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ProblemDetailsDto"
+                }
+              }
+            }
+          }
+        },
+        "security": [
+          {
+            "apiKeyAuth": []
+          },
+          {
+            "bearerAuth": []
+          }
+        ],
+        "summary": "Get the data of an e-invoice",
         "tags": [
           "Documents"
         ]
@@ -13451,161 +11927,6 @@
         ]
       }
     },
-    "/marketplace/submissions/pending": {
-      "get": {
-        "operationId": "listPendingMarketplaceSubmissions",
-        "parameters": [],
-        "responses": {
-          "200": {
-            "description": "OK",
-            "content": {
-              "application/json": {
-                "schema": {
-                  "type": "array",
-                  "items": {
-                    "type": "object"
-                  }
-                }
-              }
-            }
-          },
-          "401": {
-            "description": "Unauthorized",
-            "content": {
-              "application/json": {
-                "schema": {
-                  "$ref": "#/components/schemas/ProblemDetailsDto"
-                }
-              }
-            }
-          },
-          "403": {
-            "description": "Forbidden",
-            "content": {
-              "application/json": {
-                "schema": {
-                  "$ref": "#/components/schemas/ProblemDetailsDto"
-                }
-              }
-            }
-          },
-          "404": {
-            "description": "Not found",
-            "content": {
-              "application/json": {
-                "schema": {
-                  "$ref": "#/components/schemas/ProblemDetailsDto"
-                }
-              }
-            }
-          },
-          "422": {
-            "description": "Unprocessable entity",
-            "content": {
-              "application/json": {
-                "schema": {
-                  "$ref": "#/components/schemas/ProblemDetailsDto"
-                }
-              }
-            }
-          }
-        },
-        "security": [
-          {
-            "apiKeyAuth": []
-          },
-          {
-            "bearerAuth": []
-          }
-        ],
-        "summary": "List open submissions",
-        "tags": [
-          "Settings"
-        ]
-      }
-    },
-    "/marketplace/submissions/{id}/review": {
-      "post": {
-        "operationId": "reviewMarketplaceSubmission",
-        "parameters": [
-          {
-            "name": "id",
-            "required": true,
-            "in": "path",
-            "schema": {
-              "type": "string"
-            }
-          }
-        ],
-        "requestBody": {
-          "required": true,
-          "content": {
-            "application/json": {
-              "schema": {
-                "$ref": "#/components/schemas/ReviewMarketplaceSubmissionRequestDto"
-              }
-            }
-          }
-        },
-        "responses": {
-          "204": {
-            "description": "No content"
-          },
-          "401": {
-            "description": "Unauthorized",
-            "content": {
-              "application/json": {
-                "schema": {
-                  "$ref": "#/components/schemas/ProblemDetailsDto"
-                }
-              }
-            }
-          },
-          "403": {
-            "description": "Forbidden",
-            "content": {
-              "application/json": {
-                "schema": {
-                  "$ref": "#/components/schemas/ProblemDetailsDto"
-                }
-              }
-            }
-          },
-          "404": {
-            "description": "Not found",
-            "content": {
-              "application/json": {
-                "schema": {
-                  "$ref": "#/components/schemas/ProblemDetailsDto"
-                }
-              }
-            }
-          },
-          "422": {
-            "description": "Unprocessable entity",
-            "content": {
-              "application/json": {
-                "schema": {
-                  "$ref": "#/components/schemas/ProblemDetailsDto"
-                }
-              }
-            }
-          }
-        },
-        "security": [
-          {
-            "apiKeyAuth": []
-          },
-          {
-            "bearerAuth": []
-          }
-        ],
-        "summary": "Publish or reject a submission",
-        "tags": [
-          "Settings"
-        ]
-      }
-    },
     "/mcp": {
       "post": {
         "description": "Tools for searching documents, reading extracted data and, with a write token, labelling, confirming values and uploading. Authenticate with a personal access token.",
@@ -13789,411 +12110,6 @@
         "summary": "Not supported: server without sessions",
         "tags": [
           "MCP"
-        ]
-      }
-    },
-    "/ml/models/families": {
-      "get": {
-        "operationId": "families",
-        "parameters": [],
-        "responses": {
-          "200": {
-            "description": "OK",
-            "content": {
-              "application/json": {
-                "schema": {
-                  "$ref": "#/components/schemas/MlModelFamilyListResponseDto"
-                }
-              }
-            }
-          },
-          "401": {
-            "description": "Unauthorized",
-            "content": {
-              "application/json": {
-                "schema": {
-                  "$ref": "#/components/schemas/ProblemDetailsDto"
-                }
-              }
-            }
-          },
-          "403": {
-            "description": "Forbidden",
-            "content": {
-              "application/json": {
-                "schema": {
-                  "$ref": "#/components/schemas/ProblemDetailsDto"
-                }
-              }
-            }
-          },
-          "404": {
-            "description": "Not found",
-            "content": {
-              "application/json": {
-                "schema": {
-                  "$ref": "#/components/schemas/ProblemDetailsDto"
-                }
-              }
-            }
-          },
-          "422": {
-            "description": "Unprocessable entity",
-            "content": {
-              "application/json": {
-                "schema": {
-                  "$ref": "#/components/schemas/ProblemDetailsDto"
-                }
-              }
-            }
-          }
-        },
-        "security": [
-          {
-            "apiKeyAuth": []
-          },
-          {
-            "bearerAuth": []
-          }
-        ],
-        "summary": "List model families",
-        "tags": [
-          "Extensions"
-        ]
-      }
-    },
-    "/ml/models/families/{familyId}/versions": {
-      "get": {
-        "operationId": "versions",
-        "parameters": [
-          {
-            "name": "familyId",
-            "required": true,
-            "in": "path",
-            "schema": {
-              "type": "string"
-            }
-          }
-        ],
-        "responses": {
-          "200": {
-            "description": "OK",
-            "content": {
-              "application/json": {
-                "schema": {
-                  "$ref": "#/components/schemas/MlModelVersionListResponseDto"
-                }
-              }
-            }
-          },
-          "401": {
-            "description": "Unauthorized",
-            "content": {
-              "application/json": {
-                "schema": {
-                  "$ref": "#/components/schemas/ProblemDetailsDto"
-                }
-              }
-            }
-          },
-          "403": {
-            "description": "Forbidden",
-            "content": {
-              "application/json": {
-                "schema": {
-                  "$ref": "#/components/schemas/ProblemDetailsDto"
-                }
-              }
-            }
-          },
-          "404": {
-            "description": "Not found",
-            "content": {
-              "application/json": {
-                "schema": {
-                  "$ref": "#/components/schemas/ProblemDetailsDto"
-                }
-              }
-            }
-          },
-          "422": {
-            "description": "Unprocessable entity",
-            "content": {
-              "application/json": {
-                "schema": {
-                  "$ref": "#/components/schemas/ProblemDetailsDto"
-                }
-              }
-            }
-          }
-        },
-        "security": [
-          {
-            "apiKeyAuth": []
-          },
-          {
-            "bearerAuth": []
-          }
-        ],
-        "summary": "List model versions",
-        "tags": [
-          "Extensions"
-        ]
-      }
-    },
-    "/ml/models/versions/{versionId}/lifecycle": {
-      "patch": {
-        "operationId": "patchLifecycle",
-        "parameters": [
-          {
-            "name": "versionId",
-            "required": true,
-            "in": "path",
-            "schema": {
-              "type": "string"
-            }
-          }
-        ],
-        "requestBody": {
-          "required": true,
-          "content": {
-            "application/json": {
-              "schema": {
-                "$ref": "#/components/schemas/SetMlModelLifecycleRequestDto"
-              }
-            }
-          }
-        },
-        "responses": {
-          "200": {
-            "description": "OK",
-            "content": {
-              "application/json": {
-                "schema": {
-                  "$ref": "#/components/schemas/MlModelVersionListResponseDto"
-                }
-              }
-            }
-          },
-          "401": {
-            "description": "Unauthorized",
-            "content": {
-              "application/json": {
-                "schema": {
-                  "$ref": "#/components/schemas/ProblemDetailsDto"
-                }
-              }
-            }
-          },
-          "403": {
-            "description": "Forbidden",
-            "content": {
-              "application/json": {
-                "schema": {
-                  "$ref": "#/components/schemas/ProblemDetailsDto"
-                }
-              }
-            }
-          },
-          "404": {
-            "description": "Not found",
-            "content": {
-              "application/json": {
-                "schema": {
-                  "$ref": "#/components/schemas/ProblemDetailsDto"
-                }
-              }
-            }
-          },
-          "422": {
-            "description": "Unprocessable entity",
-            "content": {
-              "application/json": {
-                "schema": {
-                  "$ref": "#/components/schemas/ProblemDetailsDto"
-                }
-              }
-            }
-          }
-        },
-        "security": [
-          {
-            "apiKeyAuth": []
-          },
-          {
-            "bearerAuth": []
-          }
-        ],
-        "summary": "Change model status",
-        "tags": [
-          "Extensions"
-        ]
-      }
-    },
-    "/ml/retrain": {
-      "post": {
-        "operationId": "retrain",
-        "parameters": [],
-        "requestBody": {
-          "required": true,
-          "content": {
-            "application/json": {
-              "schema": {
-                "$ref": "#/components/schemas/TriggerMlRetrainRequestDto"
-              }
-            }
-          }
-        },
-        "responses": {
-          "201": {
-            "description": "Created",
-            "content": {
-              "application/json": {
-                "schema": {
-                  "$ref": "#/components/schemas/MlRetrainJobListResponseDto"
-                }
-              }
-            }
-          },
-          "401": {
-            "description": "Unauthorized",
-            "content": {
-              "application/json": {
-                "schema": {
-                  "$ref": "#/components/schemas/ProblemDetailsDto"
-                }
-              }
-            }
-          },
-          "403": {
-            "description": "Forbidden",
-            "content": {
-              "application/json": {
-                "schema": {
-                  "$ref": "#/components/schemas/ProblemDetailsDto"
-                }
-              }
-            }
-          },
-          "404": {
-            "description": "Not found",
-            "content": {
-              "application/json": {
-                "schema": {
-                  "$ref": "#/components/schemas/ProblemDetailsDto"
-                }
-              }
-            }
-          },
-          "422": {
-            "description": "Unprocessable entity",
-            "content": {
-              "application/json": {
-                "schema": {
-                  "$ref": "#/components/schemas/ProblemDetailsDto"
-                }
-              }
-            }
-          }
-        },
-        "security": [
-          {
-            "apiKeyAuth": []
-          },
-          {
-            "bearerAuth": []
-          }
-        ],
-        "summary": "Start retraining",
-        "tags": [
-          "Extensions"
-        ]
-      }
-    },
-    "/ml/retrain/jobs": {
-      "get": {
-        "operationId": "jobs",
-        "parameters": [
-          {
-            "name": "familyId",
-            "required": true,
-            "in": "query",
-            "schema": {
-              "type": "string"
-            }
-          },
-          {
-            "name": "limit",
-            "required": false,
-            "in": "query",
-            "schema": {
-              "type": "string"
-            }
-          }
-        ],
-        "responses": {
-          "200": {
-            "description": "OK",
-            "content": {
-              "application/json": {
-                "schema": {
-                  "$ref": "#/components/schemas/MlRetrainJobListResponseDto"
-                }
-              }
-            }
-          },
-          "401": {
-            "description": "Unauthorized",
-            "content": {
-              "application/json": {
-                "schema": {
-                  "$ref": "#/components/schemas/ProblemDetailsDto"
-                }
-              }
-            }
-          },
-          "403": {
-            "description": "Forbidden",
-            "content": {
-              "application/json": {
-                "schema": {
-                  "$ref": "#/components/schemas/ProblemDetailsDto"
-                }
-              }
-            }
-          },
-          "404": {
-            "description": "Not found",
-            "content": {
-              "application/json": {
-                "schema": {
-                  "$ref": "#/components/schemas/ProblemDetailsDto"
-                }
-              }
-            }
-          },
-          "422": {
-            "description": "Unprocessable entity",
-            "content": {
-              "application/json": {
-                "schema": {
-                  "$ref": "#/components/schemas/ProblemDetailsDto"
-                }
-              }
-            }
-          }
-        },
-        "security": [
-          {
-            "apiKeyAuth": []
-          },
-          {
-            "bearerAuth": []
-          }
-        ],
-        "summary": "List training jobs",
-        "tags": [
-          "Extensions"
         ]
       }
     },
@@ -15970,395 +13886,6 @@
         ]
       }
     },
-    "/settings/ml-pipeline": {
-      "get": {
-        "operationId": "getMlPipeline",
-        "parameters": [],
-        "responses": {
-          "200": {
-            "description": "OK",
-            "content": {
-              "application/json": {
-                "schema": {
-                  "$ref": "#/components/schemas/MlPipelineStateResponseDto"
-                }
-              }
-            }
-          },
-          "401": {
-            "description": "Unauthorized",
-            "content": {
-              "application/json": {
-                "schema": {
-                  "$ref": "#/components/schemas/ProblemDetailsDto"
-                }
-              }
-            }
-          },
-          "403": {
-            "description": "Forbidden",
-            "content": {
-              "application/json": {
-                "schema": {
-                  "$ref": "#/components/schemas/ProblemDetailsDto"
-                }
-              }
-            }
-          },
-          "404": {
-            "description": "Not found",
-            "content": {
-              "application/json": {
-                "schema": {
-                  "$ref": "#/components/schemas/ProblemDetailsDto"
-                }
-              }
-            }
-          },
-          "422": {
-            "description": "Unprocessable entity",
-            "content": {
-              "application/json": {
-                "schema": {
-                  "$ref": "#/components/schemas/ProblemDetailsDto"
-                }
-              }
-            }
-          }
-        },
-        "security": [
-          {
-            "apiKeyAuth": []
-          },
-          {
-            "bearerAuth": []
-          }
-        ],
-        "summary": "Get recognition profiles and status",
-        "tags": [
-          "Settings"
-        ]
-      }
-    },
-    "/settings/ml-pipeline/active": {
-      "put": {
-        "operationId": "activateMlProfile",
-        "parameters": [],
-        "requestBody": {
-          "required": true,
-          "content": {
-            "application/json": {
-              "schema": {
-                "$ref": "#/components/schemas/ActivateMlProfileRequestDto"
-              }
-            }
-          }
-        },
-        "responses": {
-          "200": {
-            "description": "OK",
-            "content": {
-              "application/json": {
-                "schema": {
-                  "$ref": "#/components/schemas/OkResponseDto"
-                }
-              }
-            }
-          },
-          "401": {
-            "description": "Unauthorized",
-            "content": {
-              "application/json": {
-                "schema": {
-                  "$ref": "#/components/schemas/ProblemDetailsDto"
-                }
-              }
-            }
-          },
-          "403": {
-            "description": "Forbidden",
-            "content": {
-              "application/json": {
-                "schema": {
-                  "$ref": "#/components/schemas/ProblemDetailsDto"
-                }
-              }
-            }
-          },
-          "404": {
-            "description": "Not found",
-            "content": {
-              "application/json": {
-                "schema": {
-                  "$ref": "#/components/schemas/ProblemDetailsDto"
-                }
-              }
-            }
-          },
-          "422": {
-            "description": "Unprocessable entity",
-            "content": {
-              "application/json": {
-                "schema": {
-                  "$ref": "#/components/schemas/ProblemDetailsDto"
-                }
-              }
-            }
-          }
-        },
-        "security": [
-          {
-            "apiKeyAuth": []
-          },
-          {
-            "bearerAuth": []
-          }
-        ],
-        "summary": "Activate or roll back a profile version",
-        "tags": [
-          "Settings"
-        ]
-      }
-    },
-    "/settings/ml-pipeline/candidate": {
-      "put": {
-        "operationId": "setMlCandidate",
-        "parameters": [],
-        "requestBody": {
-          "required": true,
-          "content": {
-            "application/json": {
-              "schema": {
-                "$ref": "#/components/schemas/SetMlCandidateRequestDto"
-              }
-            }
-          }
-        },
-        "responses": {
-          "200": {
-            "description": "OK",
-            "content": {
-              "application/json": {
-                "schema": {
-                  "$ref": "#/components/schemas/OkResponseDto"
-                }
-              }
-            }
-          },
-          "401": {
-            "description": "Unauthorized",
-            "content": {
-              "application/json": {
-                "schema": {
-                  "$ref": "#/components/schemas/ProblemDetailsDto"
-                }
-              }
-            }
-          },
-          "403": {
-            "description": "Forbidden",
-            "content": {
-              "application/json": {
-                "schema": {
-                  "$ref": "#/components/schemas/ProblemDetailsDto"
-                }
-              }
-            }
-          },
-          "404": {
-            "description": "Not found",
-            "content": {
-              "application/json": {
-                "schema": {
-                  "$ref": "#/components/schemas/ProblemDetailsDto"
-                }
-              }
-            }
-          },
-          "422": {
-            "description": "Unprocessable entity",
-            "content": {
-              "application/json": {
-                "schema": {
-                  "$ref": "#/components/schemas/ProblemDetailsDto"
-                }
-              }
-            }
-          }
-        },
-        "security": [
-          {
-            "apiKeyAuth": []
-          },
-          {
-            "bearerAuth": []
-          }
-        ],
-        "summary": "Run a profile version on trial",
-        "tags": [
-          "Settings"
-        ]
-      }
-    },
-    "/settings/ml-pipeline/profiles": {
-      "post": {
-        "operationId": "createMlProfile",
-        "parameters": [],
-        "requestBody": {
-          "required": true,
-          "content": {
-            "application/json": {
-              "schema": {
-                "$ref": "#/components/schemas/CreateMlProfileRequestDto"
-              }
-            }
-          }
-        },
-        "responses": {
-          "200": {
-            "description": "OK",
-            "content": {
-              "application/json": {
-                "schema": {
-                  "$ref": "#/components/schemas/MlProfileValidationResponseDto"
-                }
-              }
-            }
-          },
-          "401": {
-            "description": "Unauthorized",
-            "content": {
-              "application/json": {
-                "schema": {
-                  "$ref": "#/components/schemas/ProblemDetailsDto"
-                }
-              }
-            }
-          },
-          "403": {
-            "description": "Forbidden",
-            "content": {
-              "application/json": {
-                "schema": {
-                  "$ref": "#/components/schemas/ProblemDetailsDto"
-                }
-              }
-            }
-          },
-          "404": {
-            "description": "Not found",
-            "content": {
-              "application/json": {
-                "schema": {
-                  "$ref": "#/components/schemas/ProblemDetailsDto"
-                }
-              }
-            }
-          },
-          "422": {
-            "description": "Unprocessable entity",
-            "content": {
-              "application/json": {
-                "schema": {
-                  "$ref": "#/components/schemas/ProblemDetailsDto"
-                }
-              }
-            }
-          }
-        },
-        "security": [
-          {
-            "apiKeyAuth": []
-          },
-          {
-            "bearerAuth": []
-          }
-        ],
-        "summary": "Save a new profile version",
-        "tags": [
-          "Settings"
-        ]
-      }
-    },
-    "/settings/ml-pipeline/profiles/{revision}/validate": {
-      "post": {
-        "operationId": "validateMlProfile",
-        "parameters": [
-          {
-            "name": "revision",
-            "required": true,
-            "in": "path",
-            "schema": {
-              "type": "number"
-            }
-          }
-        ],
-        "responses": {
-          "200": {
-            "description": "OK",
-            "content": {
-              "application/json": {
-                "schema": {
-                  "$ref": "#/components/schemas/MlProfileValidationResponseDto"
-                }
-              }
-            }
-          },
-          "401": {
-            "description": "Unauthorized",
-            "content": {
-              "application/json": {
-                "schema": {
-                  "$ref": "#/components/schemas/ProblemDetailsDto"
-                }
-              }
-            }
-          },
-          "403": {
-            "description": "Forbidden",
-            "content": {
-              "application/json": {
-                "schema": {
-                  "$ref": "#/components/schemas/ProblemDetailsDto"
-                }
-              }
-            }
-          },
-          "404": {
-            "description": "Not found",
-            "content": {
-              "application/json": {
-                "schema": {
-                  "$ref": "#/components/schemas/ProblemDetailsDto"
-                }
-              }
-            }
-          },
-          "422": {
-            "description": "Unprocessable entity",
-            "content": {
-              "application/json": {
-                "schema": {
-                  "$ref": "#/components/schemas/ProblemDetailsDto"
-                }
-              }
-            }
-          }
-        },
-        "security": [
-          {
-            "apiKeyAuth": []
-          },
-          {
-            "bearerAuth": []
-          }
-        ],
-        "summary": "Check a profile version",
-        "tags": [
-          "Settings"
-        ]
-      }
-    },
     "/settings/version": {
       "get": {
         "operationId": "getVersion",
@@ -17812,16 +15339,8 @@
       "description": "Account, schemas, marketplace, and recognition"
     },
     {
-      "name": "Extensions",
-      "description": "Model operations (optional)"
-    },
-    {
       "name": "Access tokens",
       "description": "Personal tokens for the API and MCP"
-    },
-    {
-      "name": "User administration",
-      "description": "Manage users, roles, invitations, and sessions"
     },
     {
       "name": "Invitations",
@@ -17991,24 +15510,6 @@
           "version"
         ]
       },
-      "ActivateMlProfileRequestDto": {
-        "type": "object",
-        "properties": {
-          "revision": {
-            "type": "number",
-            "minimum": 0,
-            "description": "0 activates the built-in Legacy preset"
-          },
-          "expectedStateVersion": {
-            "type": "number",
-            "minimum": 0
-          }
-        },
-        "required": [
-          "revision",
-          "expectedStateVersion"
-        ]
-      },
       "AddLabelRecommendationBlocklistRequestDto": {
         "type": "object",
         "properties": {
@@ -18018,178 +15519,6 @@
         },
         "required": [
           "phrase"
-        ]
-      },
-      "AdminAccessResponseDto": {
-        "type": "object",
-        "properties": {
-          "isAdministrator": {
-            "type": "boolean"
-          },
-          "role": {
-            "enum": [
-              "admin",
-              "member"
-            ],
-            "type": "string"
-          },
-          "roleDescriptions": {
-            "type": "array",
-            "items": {
-              "type": "object"
-            }
-          }
-        },
-        "required": [
-          "isAdministrator",
-          "role",
-          "roleDescriptions"
-        ]
-      },
-      "AdminAuthSignInSettingsResponseDto": {
-        "type": "object",
-        "properties": {
-          "passkeysEnabled": {
-            "type": "boolean"
-          },
-          "oidcProviders": {
-            "type": "array",
-            "items": {
-              "$ref": "#/components/schemas/AdminOidcProviderResponseDto"
-            }
-          }
-        },
-        "required": [
-          "passkeysEnabled",
-          "oidcProviders"
-        ]
-      },
-      "AdminOidcProviderResponseDto": {
-        "type": "object",
-        "properties": {
-          "id": {
-            "type": "string",
-            "format": "uuid"
-          },
-          "providerId": {
-            "type": "string"
-          },
-          "displayName": {
-            "type": "string"
-          },
-          "issuer": {
-            "type": "string"
-          },
-          "clientId": {
-            "type": "string"
-          },
-          "scopes": {
-            "type": "string"
-          },
-          "enabled": {
-            "type": "boolean"
-          },
-          "source": {
-            "enum": [
-              "admin",
-              "env"
-            ],
-            "type": "string"
-          },
-          "hasClientSecret": {
-            "type": "boolean"
-          }
-        },
-        "required": [
-          "id",
-          "providerId",
-          "displayName",
-          "issuer",
-          "clientId",
-          "scopes",
-          "enabled",
-          "source",
-          "hasClientSecret"
-        ]
-      },
-      "AdminUserListResponseDto": {
-        "type": "object",
-        "properties": {
-          "users": {
-            "type": "array",
-            "items": {
-              "$ref": "#/components/schemas/AdminUserResponseDto"
-            }
-          },
-          "nextCursor": {
-            "type": "string",
-            "nullable": true
-          },
-          "hasMore": {
-            "type": "boolean"
-          },
-          "total": {
-            "type": "number",
-            "nullable": true
-          }
-        },
-        "required": [
-          "users",
-          "nextCursor",
-          "hasMore",
-          "total"
-        ]
-      },
-      "AdminUserResponseDto": {
-        "type": "object",
-        "properties": {
-          "id": {
-            "type": "string"
-          },
-          "name": {
-            "type": "string"
-          },
-          "email": {
-            "type": "string"
-          },
-          "role": {
-            "enum": [
-              "admin",
-              "member"
-            ],
-            "type": "string"
-          },
-          "banned": {
-            "type": "boolean"
-          },
-          "banReason": {
-            "type": "string",
-            "nullable": true
-          },
-          "accountStatus": {
-            "enum": [
-              "active",
-              "invited",
-              "suspended"
-            ],
-            "type": "string"
-          },
-          "createdAt": {
-            "type": "string"
-          },
-          "lastLoginAt": {
-            "type": "string",
-            "nullable": true
-          }
-        },
-        "required": [
-          "id",
-          "name",
-          "email",
-          "role",
-          "banned",
-          "accountStatus",
-          "createdAt"
         ]
       },
       "AdoptLabelSetRequestDto": {
@@ -18613,51 +15942,6 @@
           "region"
         ]
       },
-      "AuthOidcProviderPublicResponseDto": {
-        "type": "object",
-        "properties": {
-          "providerId": {
-            "type": "string"
-          },
-          "displayName": {
-            "type": "string"
-          }
-        },
-        "required": [
-          "providerId",
-          "displayName"
-        ]
-      },
-      "AuthSignInOptionsResponseDto": {
-        "type": "object",
-        "properties": {
-          "passkeysEnabled": {
-            "type": "boolean"
-          },
-          "oidcProviders": {
-            "type": "array",
-            "items": {
-              "$ref": "#/components/schemas/AuthOidcProviderPublicResponseDto"
-            }
-          },
-          "emailChangeAvailable": {
-            "type": "boolean"
-          }
-        },
-        "required": [
-          "passkeysEnabled",
-          "oidcProviders",
-          "emailChangeAvailable"
-        ]
-      },
-      "BanAdminUserRequestDto": {
-        "type": "object",
-        "properties": {
-          "reason": {
-            "type": "string"
-          }
-        }
-      },
       "ConfirmDocumentFieldRequestDto": {
         "type": "object",
         "properties": {
@@ -18733,48 +16017,6 @@
         "required": [
           "name",
           "scope"
-        ]
-      },
-      "CreateAdminOidcProviderRequestDto": {
-        "type": "object",
-        "properties": {
-          "providerId": {
-            "type": "string",
-            "pattern": "^[a-z][a-z0-9_-]{0,62}$"
-          },
-          "displayName": {
-            "type": "string",
-            "minLength": 1,
-            "maxLength": 120
-          },
-          "issuer": {
-            "type": "string",
-            "minLength": 8
-          },
-          "clientId": {
-            "type": "string",
-            "minLength": 1
-          },
-          "clientSecret": {
-            "type": "string",
-            "minLength": 1
-          },
-          "scopes": {
-            "type": "string",
-            "minLength": 3
-          },
-          "enabled": {
-            "type": "boolean"
-          }
-        },
-        "required": [
-          "providerId",
-          "displayName",
-          "issuer",
-          "clientId",
-          "clientSecret",
-          "scopes",
-          "enabled"
         ]
       },
       "CreateAgentRequestDto": {
@@ -18879,35 +16121,6 @@
         },
         "required": [
           "name"
-        ]
-      },
-      "CreateMlProfileRequestDto": {
-        "type": "object",
-        "properties": {
-          "preset": {
-            "enum": [
-              "legacy",
-              "prism"
-            ],
-            "type": "string"
-          },
-          "note": {
-            "type": "string",
-            "maxLength": 200
-          },
-          "artifactId": {
-            "type": "string",
-            "maxLength": 64
-          },
-          "overrides": {
-            "type": "array",
-            "items": {
-              "$ref": "#/components/schemas/MlSlotOverrideDto"
-            }
-          }
-        },
-        "required": [
-          "preset"
         ]
       },
       "CreateSavedDocumentViewRequestDto": {
@@ -19869,6 +17082,10 @@
             "type": "boolean",
             "description": "True when persisted layout IR exists (list convenience)."
           },
+          "eInvoiceAvailable": {
+            "type": "boolean",
+            "description": "True for an e-invoice (fetch its data via GET /documents/:id/e-invoice)."
+          },
           "extraction": {
             "$ref": "#/components/schemas/DocumentExtractionSummaryDto"
           }
@@ -20115,6 +17332,465 @@
         "required": [
           "documentId",
           "stackId"
+        ]
+      },
+      "EInvoiceAdjustmentResponseDto": {
+        "type": "object",
+        "properties": {
+          "charge": {
+            "type": "boolean"
+          },
+          "amount": {
+            "type": "string"
+          },
+          "reason": {
+            "type": "string",
+            "nullable": true
+          }
+        },
+        "required": [
+          "charge",
+          "amount",
+          "reason"
+        ]
+      },
+      "EInvoiceCashDiscountResponseDto": {
+        "type": "object",
+        "properties": {
+          "percent": {
+            "type": "string"
+          },
+          "days": {
+            "type": "number"
+          },
+          "until": {
+            "type": "string",
+            "nullable": true,
+            "description": "Last day, counted from the invoice date."
+          },
+          "basis": {
+            "type": "string",
+            "nullable": true
+          }
+        },
+        "required": [
+          "percent",
+          "days",
+          "until",
+          "basis"
+        ]
+      },
+      "EInvoiceLineResponseDto": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "nullable": true
+          },
+          "name": {
+            "type": "string",
+            "nullable": true
+          },
+          "description": {
+            "type": "string",
+            "nullable": true
+          },
+          "itemNumber": {
+            "type": "string",
+            "nullable": true
+          },
+          "quantity": {
+            "type": "string",
+            "nullable": true
+          },
+          "unit": {
+            "type": "string",
+            "nullable": true
+          },
+          "unitPrice": {
+            "type": "string",
+            "nullable": true
+          },
+          "priceQuantity": {
+            "type": "string",
+            "nullable": true,
+            "description": "The quantity the unit price is for, when it is not one."
+          },
+          "adjustment": {
+            "type": "string",
+            "nullable": true,
+            "description": "Discounts (negative) and surcharges of the line, already part of the net amount."
+          },
+          "netAmount": {
+            "type": "string",
+            "nullable": true
+          },
+          "vatRate": {
+            "type": "string",
+            "nullable": true
+          }
+        },
+        "required": [
+          "id",
+          "name",
+          "description",
+          "itemNumber",
+          "quantity",
+          "unit",
+          "unitPrice",
+          "priceQuantity",
+          "adjustment",
+          "netAmount",
+          "vatRate"
+        ]
+      },
+      "EInvoicePartyResponseDto": {
+        "type": "object",
+        "properties": {
+          "name": {
+            "type": "string",
+            "nullable": true
+          },
+          "tradingName": {
+            "type": "string",
+            "nullable": true
+          },
+          "street": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "postalCode": {
+            "type": "string",
+            "nullable": true
+          },
+          "city": {
+            "type": "string",
+            "nullable": true
+          },
+          "country": {
+            "type": "string",
+            "nullable": true
+          },
+          "vatId": {
+            "type": "string",
+            "nullable": true
+          },
+          "taxNumber": {
+            "type": "string",
+            "nullable": true
+          },
+          "contact": {
+            "type": "string",
+            "nullable": true
+          },
+          "phone": {
+            "type": "string",
+            "nullable": true
+          },
+          "email": {
+            "type": "string",
+            "nullable": true
+          }
+        },
+        "required": [
+          "name",
+          "tradingName",
+          "street",
+          "postalCode",
+          "city",
+          "country",
+          "vatId",
+          "taxNumber",
+          "contact",
+          "phone",
+          "email"
+        ]
+      },
+      "EInvoicePaymentResponseDto": {
+        "type": "object",
+        "properties": {
+          "means": {
+            "type": "string",
+            "nullable": true
+          },
+          "iban": {
+            "type": "string",
+            "nullable": true
+          },
+          "bic": {
+            "type": "string",
+            "nullable": true
+          },
+          "accountName": {
+            "type": "string",
+            "nullable": true
+          },
+          "reference": {
+            "type": "string",
+            "nullable": true
+          },
+          "mandateReference": {
+            "type": "string",
+            "nullable": true
+          },
+          "terms": {
+            "type": "string",
+            "nullable": true
+          },
+          "cashDiscounts": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/EInvoiceCashDiscountResponseDto"
+            }
+          }
+        },
+        "required": [
+          "means",
+          "iban",
+          "bic",
+          "accountName",
+          "reference",
+          "mandateReference",
+          "terms",
+          "cashDiscounts"
+        ]
+      },
+      "EInvoiceResponseDto": {
+        "type": "object",
+        "properties": {
+          "syntax": {
+            "enum": [
+              "cii",
+              "ubl"
+            ],
+            "type": "string"
+          },
+          "container": {
+            "enum": [
+              "pdf",
+              "xml"
+            ],
+            "type": "string",
+            "description": "pdf: the XML is embedded in a PDF; xml: the file itself is the invoice."
+          },
+          "guideline": {
+            "type": "string",
+            "nullable": true
+          },
+          "profile": {
+            "type": "string",
+            "nullable": true
+          },
+          "typeCode": {
+            "type": "string",
+            "nullable": true
+          },
+          "typeName": {
+            "type": "string",
+            "nullable": true
+          },
+          "number": {
+            "type": "string"
+          },
+          "issueDate": {
+            "type": "string",
+            "nullable": true
+          },
+          "dueDate": {
+            "type": "string",
+            "nullable": true
+          },
+          "deliveryDate": {
+            "type": "string",
+            "nullable": true
+          },
+          "periodStart": {
+            "type": "string",
+            "nullable": true
+          },
+          "periodEnd": {
+            "type": "string",
+            "nullable": true
+          },
+          "currency": {
+            "type": "string",
+            "nullable": true
+          },
+          "buyerReference": {
+            "type": "string",
+            "nullable": true
+          },
+          "orderReference": {
+            "type": "string",
+            "nullable": true
+          },
+          "contractReference": {
+            "type": "string",
+            "nullable": true
+          },
+          "projectReference": {
+            "type": "string",
+            "nullable": true
+          },
+          "precedingInvoices": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "notes": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "seller": {
+            "$ref": "#/components/schemas/EInvoicePartyResponseDto"
+          },
+          "buyer": {
+            "$ref": "#/components/schemas/EInvoicePartyResponseDto"
+          },
+          "payee": {
+            "type": "string",
+            "nullable": true
+          },
+          "payment": {
+            "$ref": "#/components/schemas/EInvoicePaymentResponseDto"
+          },
+          "lines": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/EInvoiceLineResponseDto"
+            }
+          },
+          "adjustments": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/EInvoiceAdjustmentResponseDto"
+            }
+          },
+          "taxes": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/EInvoiceTaxResponseDto"
+            }
+          },
+          "totals": {
+            "$ref": "#/components/schemas/EInvoiceTotalsResponseDto"
+          },
+          "attachments": {
+            "description": "Names of files embedded in the XML.",
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          }
+        },
+        "required": [
+          "syntax",
+          "container",
+          "guideline",
+          "profile",
+          "typeCode",
+          "typeName",
+          "number",
+          "issueDate",
+          "dueDate",
+          "deliveryDate",
+          "periodStart",
+          "periodEnd",
+          "currency",
+          "buyerReference",
+          "orderReference",
+          "contractReference",
+          "projectReference",
+          "precedingInvoices",
+          "notes",
+          "seller",
+          "buyer",
+          "payee",
+          "payment",
+          "lines",
+          "adjustments",
+          "taxes",
+          "totals",
+          "attachments"
+        ]
+      },
+      "EInvoiceTaxResponseDto": {
+        "type": "object",
+        "properties": {
+          "category": {
+            "type": "string",
+            "nullable": true
+          },
+          "rate": {
+            "type": "string",
+            "nullable": true
+          },
+          "basis": {
+            "type": "string",
+            "nullable": true
+          },
+          "amount": {
+            "type": "string",
+            "nullable": true
+          },
+          "exemptionReason": {
+            "type": "string",
+            "nullable": true
+          }
+        },
+        "required": [
+          "category",
+          "rate",
+          "basis",
+          "amount",
+          "exemptionReason"
+        ]
+      },
+      "EInvoiceTotalsResponseDto": {
+        "type": "object",
+        "properties": {
+          "linesNet": {
+            "type": "string",
+            "nullable": true
+          },
+          "net": {
+            "type": "string",
+            "nullable": true
+          },
+          "vat": {
+            "type": "string",
+            "nullable": true
+          },
+          "gross": {
+            "type": "string",
+            "nullable": true
+          },
+          "prepaid": {
+            "type": "string",
+            "nullable": true
+          },
+          "rounding": {
+            "type": "string",
+            "nullable": true
+          },
+          "due": {
+            "type": "string",
+            "nullable": true
+          }
+        },
+        "required": [
+          "linesNet",
+          "net",
+          "vat",
+          "gross",
+          "prepaid",
+          "rounding",
+          "due"
         ]
       },
       "EncoderReindexProgressDto": {
@@ -20457,29 +18133,6 @@
         },
         "required": [
           "widgets"
-        ]
-      },
-      "InviteAdminUserRequestDto": {
-        "type": "object",
-        "properties": {
-          "email": {
-            "type": "string",
-            "format": "email"
-          },
-          "name": {
-            "type": "string"
-          },
-          "role": {
-            "type": "string",
-            "enum": [
-              "admin",
-              "member"
-            ]
-          }
-        },
-        "required": [
-          "email",
-          "name"
         ]
       },
       "LabelRecommendationBlocklistEntryResponseDto": {
@@ -21202,326 +18855,6 @@
           "implementationId"
         ]
       },
-      "MlModelFamilyDto": {
-        "type": "object",
-        "properties": {
-          "id": {
-            "type": "string"
-          },
-          "kind": {
-            "type": "string",
-            "enum": [
-              "embedding",
-              "ocr",
-              "docqa",
-              "field_extractor"
-            ]
-          },
-          "displayName": {
-            "type": "string"
-          },
-          "description": {
-            "type": "string",
-            "nullable": true
-          }
-        },
-        "required": [
-          "id",
-          "kind",
-          "displayName",
-          "description"
-        ]
-      },
-      "MlModelFamilyListResponseDto": {
-        "type": "object",
-        "properties": {
-          "families": {
-            "type": "array",
-            "items": {
-              "$ref": "#/components/schemas/MlModelFamilyDto"
-            }
-          }
-        },
-        "required": [
-          "families"
-        ]
-      },
-      "MlModelVersionDto": {
-        "type": "object",
-        "properties": {
-          "id": {
-            "type": "string"
-          },
-          "familyId": {
-            "type": "string"
-          },
-          "versionTag": {
-            "type": "string"
-          },
-          "artifactUri": {
-            "type": "string",
-            "nullable": true
-          },
-          "externalRunId": {
-            "type": "string",
-            "nullable": true
-          },
-          "metrics": {
-            "type": "object",
-            "additionalProperties": {
-              "type": "number"
-            }
-          },
-          "lifecycle": {
-            "type": "string",
-            "enum": [
-              "failed",
-              "active",
-              "registered",
-              "canary",
-              "archived"
-            ]
-          },
-          "trainingSnapshotId": {
-            "type": "string",
-            "nullable": true
-          },
-          "notes": {
-            "type": "string",
-            "nullable": true
-          },
-          "createdAt": {
-            "type": "string"
-          },
-          "promotedAt": {
-            "type": "string",
-            "nullable": true
-          }
-        },
-        "required": [
-          "id",
-          "familyId",
-          "versionTag",
-          "artifactUri",
-          "externalRunId",
-          "metrics",
-          "lifecycle",
-          "trainingSnapshotId",
-          "notes",
-          "createdAt",
-          "promotedAt"
-        ]
-      },
-      "MlModelVersionListResponseDto": {
-        "type": "object",
-        "properties": {
-          "versions": {
-            "type": "array",
-            "items": {
-              "$ref": "#/components/schemas/MlModelVersionDto"
-            }
-          }
-        },
-        "required": [
-          "versions"
-        ]
-      },
-      "MlPipelineStateResponseDto": {
-        "type": "object",
-        "properties": {
-          "stateVersion": {
-            "type": "number"
-          },
-          "activeRevision": {
-            "type": "number"
-          },
-          "candidateRevision": {
-            "type": "number",
-            "nullable": true
-          },
-          "candidateMode": {
-            "enum": [
-              "off",
-              "shadow",
-              "review"
-            ],
-            "type": "string"
-          },
-          "experimentalEnabled": {
-            "type": "boolean"
-          },
-          "catalogAvailable": {
-            "type": "boolean"
-          },
-          "slots": {
-            "type": "array",
-            "items": {
-              "type": "object"
-            }
-          },
-          "rankerModels": {
-            "type": "array",
-            "items": {
-              "type": "object"
-            }
-          },
-          "brokenArtifacts": {
-            "type": "array",
-            "items": {
-              "type": "object"
-            }
-          },
-          "profiles": {
-            "type": "array",
-            "items": {
-              "type": "object"
-            }
-          },
-          "runs": {
-            "type": "array",
-            "items": {
-              "type": "object"
-            }
-          }
-        },
-        "required": [
-          "stateVersion",
-          "activeRevision",
-          "candidateRevision",
-          "candidateMode",
-          "experimentalEnabled",
-          "catalogAvailable",
-          "slots",
-          "rankerModels",
-          "brokenArtifacts",
-          "profiles",
-          "runs"
-        ]
-      },
-      "MlProfileValidationResponseDto": {
-        "type": "object",
-        "properties": {
-          "revision": {
-            "type": "number"
-          },
-          "errors": {
-            "type": "array",
-            "items": {
-              "type": "string"
-            }
-          },
-          "releaseBlockers": {
-            "type": "array",
-            "items": {
-              "type": "string"
-            }
-          }
-        },
-        "required": [
-          "revision",
-          "errors",
-          "releaseBlockers"
-        ]
-      },
-      "MlRetrainJobDto": {
-        "type": "object",
-        "properties": {
-          "id": {
-            "type": "string"
-          },
-          "familyId": {
-            "type": "string"
-          },
-          "triggerKind": {
-            "type": "string",
-            "enum": [
-              "manual",
-              "threshold",
-              "cron"
-            ]
-          },
-          "status": {
-            "type": "string",
-            "enum": [
-              "queued",
-              "failed",
-              "running",
-              "cancelled",
-              "succeeded"
-            ]
-          },
-          "trainingSnapshotId": {
-            "type": "string",
-            "nullable": true
-          },
-          "resultVersionId": {
-            "type": "string",
-            "nullable": true
-          },
-          "errorMessage": {
-            "type": "string",
-            "nullable": true
-          },
-          "createdAt": {
-            "type": "string"
-          },
-          "startedAt": {
-            "type": "string",
-            "nullable": true
-          },
-          "finishedAt": {
-            "type": "string",
-            "nullable": true
-          }
-        },
-        "required": [
-          "id",
-          "familyId",
-          "triggerKind",
-          "status",
-          "trainingSnapshotId",
-          "resultVersionId",
-          "errorMessage",
-          "createdAt",
-          "startedAt",
-          "finishedAt"
-        ]
-      },
-      "MlRetrainJobListResponseDto": {
-        "type": "object",
-        "properties": {
-          "jobs": {
-            "type": "array",
-            "items": {
-              "$ref": "#/components/schemas/MlRetrainJobDto"
-            }
-          }
-        },
-        "required": [
-          "jobs"
-        ]
-      },
-      "MlSlotOverrideDto": {
-        "type": "object",
-        "properties": {
-          "slotId": {
-            "type": "string",
-            "maxLength": 64
-          },
-          "implementationId": {
-            "type": "string",
-            "maxLength": 64
-          },
-          "artifactId": {
-            "type": "string",
-            "maxLength": 64
-          }
-        },
-        "required": [
-          "slotId",
-          "implementationId"
-        ]
-      },
       "MoveDocumentsPreviousFolderDto": {
         "type": "object",
         "properties": {
@@ -21590,39 +18923,6 @@
       "OrderAgentRequestDto": {
         "type": "object",
         "properties": {}
-      },
-      "PasswordPolicyResponseDto": {
-        "type": "object",
-        "properties": {
-          "minLength": {
-            "type": "number",
-            "minimum": 8,
-            "maximum": 128
-          },
-          "requireLower": {
-            "type": "boolean"
-          },
-          "requireUpper": {
-            "type": "boolean"
-          },
-          "requireDigit": {
-            "type": "boolean"
-          },
-          "requireSymbol": {
-            "type": "boolean"
-          },
-          "checkBreached": {
-            "type": "boolean"
-          }
-        },
-        "required": [
-          "minLength",
-          "requireLower",
-          "requireUpper",
-          "requireDigit",
-          "requireSymbol",
-          "checkBreached"
-        ]
       },
       "PreviewConnectorSourceNodesRequestDto": {
         "type": "object",
@@ -21894,25 +19194,6 @@
           "fields"
         ]
       },
-      "ReviewMarketplaceSubmissionRequestDto": {
-        "type": "object",
-        "properties": {
-          "decision": {
-            "type": "string",
-            "enum": [
-              "publish",
-              "reject"
-            ]
-          },
-          "note": {
-            "type": "string",
-            "maxLength": 1000
-          }
-        },
-        "required": [
-          "decision"
-        ]
-      },
       "SaveAgentRequestDto": {
         "type": "object",
         "properties": {}
@@ -21920,25 +19201,6 @@
       "SaveAutomationRequestDto": {
         "type": "object",
         "properties": {}
-      },
-      "SaveMailOAuthAppRequestDto": {
-        "type": "object",
-        "properties": {
-          "clientId": {
-            "type": "string",
-            "minLength": 1,
-            "maxLength": 500
-          },
-          "clientSecret": {
-            "type": "string",
-            "minLength": 1,
-            "maxLength": 2000
-          }
-        },
-        "required": [
-          "clientId",
-          "clientSecret"
-        ]
       },
       "SavedDocumentViewFieldFilterDtoClass": {
         "type": "object",
@@ -21998,93 +19260,6 @@
         "required": [
           "id",
           "version"
-        ]
-      },
-      "SetAdminUserFeatureFlagRequestDto": {
-        "type": "object",
-        "properties": {
-          "flag": {
-            "enum": [
-              "layoutReconstructionCompare",
-              "sourceConnectors",
-              "experimentalResearchModels",
-              "exactAnswers",
-              "smartDuplicates",
-              "answerAbstention",
-              "learnedValueTypes",
-              "layoutKeyValueRoles"
-            ],
-            "type": "string"
-          },
-          "enabled": {
-            "type": "boolean"
-          }
-        },
-        "required": [
-          "flag",
-          "enabled"
-        ]
-      },
-      "SetAdminUserRoleRequestDto": {
-        "type": "object",
-        "properties": {
-          "role": {
-            "type": "string",
-            "enum": [
-              "admin",
-              "member"
-            ]
-          }
-        },
-        "required": [
-          "role"
-        ]
-      },
-      "SetMlCandidateRequestDto": {
-        "type": "object",
-        "properties": {
-          "revision": {
-            "type": "number",
-            "minimum": 1
-          },
-          "mode": {
-            "enum": [
-              "off",
-              "shadow",
-              "review"
-            ],
-            "type": "string"
-          },
-          "enableInOwnWorkspace": {
-            "type": "boolean",
-            "description": "Turn the research models on for the administrator's own workspace if needed"
-          },
-          "expectedStateVersion": {
-            "type": "number",
-            "minimum": 0
-          }
-        },
-        "required": [
-          "mode",
-          "expectedStateVersion"
-        ]
-      },
-      "SetMlModelLifecycleRequestDto": {
-        "type": "object",
-        "properties": {
-          "lifecycle": {
-            "type": "string",
-            "enum": [
-              "failed",
-              "active",
-              "registered",
-              "canary",
-              "archived"
-            ]
-          }
-        },
-        "required": [
-          "lifecycle"
         ]
       },
       "SetupLabelRequestDto": {
@@ -22577,53 +19752,6 @@
           }
         }
       },
-      "TriggerMlRetrainRequestDto": {
-        "type": "object",
-        "properties": {
-          "familyId": {
-            "type": "string"
-          }
-        },
-        "required": [
-          "familyId"
-        ]
-      },
-      "UpdateAdminOidcProviderRequestDto": {
-        "type": "object",
-        "properties": {
-          "displayName": {
-            "type": "string",
-            "minLength": 1,
-            "maxLength": 120
-          },
-          "issuer": {
-            "type": "string",
-            "minLength": 8
-          },
-          "clientId": {
-            "type": "string",
-            "minLength": 1
-          },
-          "clientSecret": {
-            "type": "string",
-            "minLength": 1
-          },
-          "scopes": {
-            "type": "string",
-            "minLength": 3
-          },
-          "enabled": {
-            "type": "boolean"
-          }
-        },
-        "required": [
-          "displayName",
-          "issuer",
-          "clientId",
-          "scopes",
-          "enabled"
-        ]
-      },
       "UpdateConnectorInstallationRequestDto": {
         "type": "object",
         "properties": {
@@ -22763,39 +19891,6 @@
             "type": "boolean"
           }
         }
-      },
-      "UpdatePasswordPolicyRequestDto": {
-        "type": "object",
-        "properties": {
-          "minLength": {
-            "type": "number",
-            "minimum": 8,
-            "maximum": 128
-          },
-          "requireLower": {
-            "type": "boolean"
-          },
-          "requireUpper": {
-            "type": "boolean"
-          },
-          "requireDigit": {
-            "type": "boolean"
-          },
-          "requireSymbol": {
-            "type": "boolean"
-          },
-          "checkBreached": {
-            "type": "boolean"
-          }
-        },
-        "required": [
-          "minLength",
-          "requireLower",
-          "requireUpper",
-          "requireDigit",
-          "requireSymbol",
-          "checkBreached"
-        ]
       },
       "UpdateSavedDocumentViewRequestDto": {
         "type": "object",
