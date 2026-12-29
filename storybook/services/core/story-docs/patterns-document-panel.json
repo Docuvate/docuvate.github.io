@@ -12,6 +12,14 @@
           "template": [
             "const Fields = () => html`<${Panel} />`;"
           ]
+        },
+        "patterns-document-panel--one-value": {
+          "id": "patterns-document-panel--one-value",
+          "name": "One Value",
+          "snippet": "const OneValue = () =>\n  html`<${Panel} o=${MARK} field=${VALUE} expert onBack=${() => {}} onDelete=${() => {}} />`;",
+          "template": [
+            "const OneValue = () =>\n  html`<${Panel} o=${MARK} field=${VALUE} expert onBack=${() => {}} onDelete=${() => {}} />`;"
+          ]
         }
       }
     }

@@ -20,6 +20,14 @@
           "template": [
             "const Several = (_, context) => html`<${SeveralDemo} t=${words(context)} />`;"
           ]
+        },
+        "forms-search--cards-or-list": {
+          "id": "forms-search--cards-or-list",
+          "name": "Cards Or List",
+          "snippet": "const CardsOrList = (_, context) => html`<${ListBarDemo} t=${words(context)} />`;",
+          "template": [
+            "const CardsOrList = (_, context) => html`<${ListBarDemo} t=${words(context)} />`;"
+          ]
         }
       }
     }

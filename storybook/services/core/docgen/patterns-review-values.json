@@ -1,0 +1,14 @@
+{
+  "components": {
+    "patterns-review-values": {
+      "id": "patterns-review-values",
+      "path": "./stories/patterns/ReviewValues.stories.js",
+      "name": "Reviewvalues",
+      "jsDocTags": {},
+      "error": {
+        "name": "No component found",
+        "message": "We could not detect the component from your story file. Specify meta.component.\nstories/patterns/ReviewValues.stories.js: (24:0)\n> 24 | export default {\n     | ^\n\n./stories/patterns/ReviewValues.stories.js:\n// SPDX-FileCopyrightText: 2026 Thomas Faust\n// SPDX-License-Identifier: LicenseRef-Docuvate-SUL-1.0\nimport { openRows } from '@docuvate/web-next/src/editor/review.js';\nimport { html } from '@docuvate/web-next/src/lib/html.js';\nimport { ReviewList } from '@docuvate/web-next/src/screens/editor/Review.js';\nimport { useState } from 'react';\nimport { expect, fn } from 'storybook/test';\n\nconst FIELDS = [\n  {\n    key: 'sum',\n    label: 'Gesamtbetrag',\n    type: 'text',\n    value: '84,20 €',\n    raw: '84,20 €',\n    conf: 0.4,\n    st: 'extracted',\n  },\n  { key: 'iban', label: 'IBAN', type: 'text', value: null, st: 'missing', optional: true },\n  { key: 'day', label: 'Rechnungsdatum', type: 'date', value: null, st: 'missing' },\n];\nconst SUGGESTIONS = [{ id: '1', fieldKey: 'iban', value: 'DE00 0000 0000 0000 0000 00' }];\n\nexport default {\n  title: 'Patterns/Review values',\n};\n\nfunction Review({ decide }) {\n  const [rows, setRows] = useState(() => openRows(FIELDS, SUGGESTIONS, (key) => key));\n  return html`<${ReviewList}\n    rows=${rows}\n    decide=${async (row, yes) => {\n      decide(row.f.key, yes);\n      setRows((all) => all.filter((x) => x !== row));\n    }}\n    show=${() => {}}\n    correct=${async (row, text) => {\n      decide(row.f.key, text);\n      setRows((all) => all.filter((x) => x !== row));\n      return true;\n    }}\n    mark=${() => {}}\n  />`;\n}\n\nexport const Values = {\n  args: { decide: fn() },\n  parameters: { text: { de: ['Offene Werte'], en: ['Open values'] } },\n  render: ({ decide }) => html`<${Review} decide=${decide} />`,\n  play: async ({ args, canvas, userEvent }) => {\n    await userEvent.click(canvas.getByRole('button', { name: 'Bestätigen: Gesamtbetrag' }));\n    await expect(args.decide).toHaveBeenCalledWith('sum', true);\n    const next = await canvas.findByRole('button', { name: 'Übernehmen: IBAN' });\n    await expect(next).toHaveFocus();\n    await userEvent.click(canvas.getByRole('button', { name: 'Korrigieren: IBAN' }));\n    const input = canvas.getByRole('textbox', { name: 'IBAN' });\n    await userEvent.clear(input);\n    await userEvent.type(input, 'DE11{enter}');\n    await expect(args.decide).toHaveBeenCalledWith('iban', 'DE11');\n  },\n};\n"
+      }
+    }
+  }
+}

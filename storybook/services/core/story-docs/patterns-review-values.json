@@ -1,0 +1,21 @@
+{
+  "components": {
+    "patterns-review-values": {
+      "id": "patterns-review-values",
+      "name": "Reviewvalues",
+      "path": "./stories/patterns/ReviewValues.stories.js",
+      "import": "import { fn } from 'storybook/test';",
+      "stories": {
+        "patterns-review-values--values": {
+          "id": "patterns-review-values--values",
+          "name": "Values",
+          "snippet": "const Values = ({ decide }) => html`<${Review} decide=${decide} />`;",
+          "template": [
+            "const Values = ({ decide }) => html`<${Review} decide=${decide} />`;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

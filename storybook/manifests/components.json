@@ -121,6 +121,16 @@
         "$ref": "../services/core/story-docs/forms-iconpicker.json#/components/forms-iconpicker"
       }
     },
+    "forms-number-field": {
+      "id": "forms-number-field",
+      "name": "Numberfield",
+      "docgen": {
+        "$ref": "../services/core/docgen/forms-number-field.json#/components/forms-number-field"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/forms-number-field.json#/components/forms-number-field"
+      }
+    },
     "forms-search": {
       "id": "forms-search",
       "name": "Search",
@@ -289,6 +299,26 @@
       },
       "stories": {
         "$ref": "../services/core/story-docs/patterns-document-panel.json#/components/patterns-document-panel"
+      }
+    },
+    "patterns-marking-fields": {
+      "id": "patterns-marking-fields",
+      "name": "Markingfields",
+      "docgen": {
+        "$ref": "../services/core/docgen/patterns-marking-fields.json#/components/patterns-marking-fields"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/patterns-marking-fields.json#/components/patterns-marking-fields"
+      }
+    },
+    "patterns-review-values": {
+      "id": "patterns-review-values",
+      "name": "Reviewvalues",
+      "docgen": {
+        "$ref": "../services/core/docgen/patterns-review-values.json#/components/patterns-review-values"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/patterns-review-values.json#/components/patterns-review-values"
       }
     }
   },

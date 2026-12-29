@@ -1,0 +1,29 @@
+{
+  "components": {
+    "patterns-marking-fields": {
+      "id": "patterns-marking-fields",
+      "name": "Markingfields",
+      "path": "./stories/patterns/MarkingFields.stories.js",
+      "import": "import { fn } from 'storybook/test';",
+      "stories": {
+        "patterns-marking-fields--fields": {
+          "id": "patterns-marking-fields--fields",
+          "name": "Fields",
+          "snippet": "const Fields = () => html`<${Strip} />`;",
+          "template": [
+            "const Fields = () => html`<${Strip} />`;"
+          ]
+        },
+        "patterns-marking-fields--which-field": {
+          "id": "patterns-marking-fields--which-field",
+          "name": "Which Field",
+          "snippet": "const WhichField = ({ save }) => html`<${Card} text=\"84,20 €\" save=${save} />`;",
+          "template": [
+            "const WhichField = ({ save }) => html`<${Card} text=\"84,20 €\" save=${save} />`;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

@@ -1,0 +1,37 @@
+{
+  "components": {
+    "forms-number-field": {
+      "id": "forms-number-field",
+      "name": "Numberfield",
+      "path": "./stories/forms/NumberField.stories.js",
+      "import": "import { fn } from 'storybook/test';",
+      "stories": {
+        "forms-number-field--typing": {
+          "id": "forms-number-field--typing",
+          "name": "Typing",
+          "snippet": "const Typing = (args) => html`<${Own} key=${String(args.value)} ...${args} />`;",
+          "template": [
+            "const Typing = (args) => html`<${Own} key=${String(args.value)} ...${args} />`;"
+          ]
+        },
+        "forms-number-field--unlimited": {
+          "id": "forms-number-field--unlimited",
+          "name": "Unlimited",
+          "snippet": "const Unlimited = (args) => html`<${Own} key=${String(args.value)} ...${args} />`;",
+          "template": [
+            "const Unlimited = (args) => html`<${Own} key=${String(args.value)} ...${args} />`;"
+          ]
+        },
+        "forms-number-field--out-of-range": {
+          "id": "forms-number-field--out-of-range",
+          "name": "Out Of Range",
+          "snippet": "const OutOfRange = (args) => html`<${Own} key=${String(args.value)} ...${args} />`;",
+          "template": [
+            "const OutOfRange = (args) => html`<${Own} key=${String(args.value)} ...${args} />`;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}
