@@ -34,6 +34,7 @@ Docuvate Cloud (app.docuvate.de) is in a closed beta with a waitlist. The Commun
 
 ## More
 
+- [Features](https://docuvate.de/en/funktionen): what Docuvate does today and what is still missing
 - [Marketplace](https://docuvate.de/en/marktplatz): ready-made schemas, label sets and automations
 - [Docuvate Prism](https://docuvate.de/en/prism): how the experimental model for reading fields works
 - [Trust and security](https://docuvate.de/en/vertrauen): hosting, data protection, known limits

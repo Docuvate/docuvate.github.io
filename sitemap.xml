@@ -22,6 +22,8 @@
   <url><loc>https://docuvate.de/docs/kubernetes/</loc></url>
   <url><loc>https://docuvate.de/docs/architektur/</loc></url>
   <url><loc>https://docuvate.de/docs/service-schluessel/</loc></url>
+  <url><loc>https://docuvate.de/docs/vergleiche/</loc></url>
+  <url><loc>https://docuvate.de/docs/vergleiche/docuware/</loc></url>
   <url><loc>https://docuvate.de/docs/api/</loc></url>
   <url><loc>https://docuvate.de/docs/design/</loc></url>
   <url><loc>https://docuvate.de/docs/design/language/</loc></url>
@@ -38,6 +40,7 @@
   <url><loc>https://docuvate.de/docs/design/field/</loc></url>
   <url><loc>https://docuvate.de/docs/design/dropdown/</loc></url>
   <url><loc>https://docuvate.de/docs/design/date-field/</loc></url>
+  <url><loc>https://docuvate.de/docs/design/number-field/</loc></url>
   <url><loc>https://docuvate.de/docs/design/search/</loc></url>
   <url><loc>https://docuvate.de/docs/design/icon-picker/</loc></url>
   <url><loc>https://docuvate.de/docs/design/drop-zone/</loc></url>
@@ -57,6 +60,8 @@
   <url><loc>https://docuvate.de/docs/design/tabs/</loc></url>
   <url><loc>https://docuvate.de/docs/design/list/</loc></url>
   <url><loc>https://docuvate.de/docs/design/document-panel/</loc></url>
+  <url><loc>https://docuvate.de/docs/design/marking-fields/</loc></url>
+  <url><loc>https://docuvate.de/docs/design/review-values/</loc></url>
   <url><loc>https://docuvate.de/docs/sdks/</loc></url>
   <url><loc>https://docuvate.de/impressum/</loc></url>
   <url><loc>https://docuvate.de/datenschutz/</loc></url>
@@ -83,6 +88,8 @@
   <url><loc>https://docuvate.de/en/docs/kubernetes/</loc></url>
   <url><loc>https://docuvate.de/en/docs/architecture/</loc></url>
   <url><loc>https://docuvate.de/en/docs/service-api-keys/</loc></url>
+  <url><loc>https://docuvate.de/en/docs/comparisons/</loc></url>
+  <url><loc>https://docuvate.de/en/docs/comparisons/docuware/</loc></url>
   <url><loc>https://docuvate.de/en/docs/api/</loc></url>
   <url><loc>https://docuvate.de/en/docs/design/</loc></url>
   <url><loc>https://docuvate.de/en/docs/design/language/</loc></url>
@@ -99,6 +106,7 @@
   <url><loc>https://docuvate.de/en/docs/design/field/</loc></url>
   <url><loc>https://docuvate.de/en/docs/design/dropdown/</loc></url>
   <url><loc>https://docuvate.de/en/docs/design/date-field/</loc></url>
+  <url><loc>https://docuvate.de/en/docs/design/number-field/</loc></url>
   <url><loc>https://docuvate.de/en/docs/design/search/</loc></url>
   <url><loc>https://docuvate.de/en/docs/design/icon-picker/</loc></url>
   <url><loc>https://docuvate.de/en/docs/design/drop-zone/</loc></url>
@@ -118,12 +126,16 @@
   <url><loc>https://docuvate.de/en/docs/design/tabs/</loc></url>
   <url><loc>https://docuvate.de/en/docs/design/list/</loc></url>
   <url><loc>https://docuvate.de/en/docs/design/document-panel/</loc></url>
+  <url><loc>https://docuvate.de/en/docs/design/marking-fields/</loc></url>
+  <url><loc>https://docuvate.de/en/docs/design/review-values/</loc></url>
   <url><loc>https://docuvate.de/en/docs/sdks/</loc></url>
   <url><loc>https://docuvate.de/en/impressum/</loc></url>
   <url><loc>https://docuvate.de/en/datenschutz/</loc></url>
   <url><loc>https://docuvate.de/en/license/</loc></url>
   <url><loc>https://docuvate.de/prism/</loc></url>
   <url><loc>https://docuvate.de/en/prism/</loc></url>
+  <url><loc>https://docuvate.de/funktionen/</loc></url>
+  <url><loc>https://docuvate.de/en/funktionen/</loc></url>
   <url><loc>https://docuvate.de/vertrauen/</loc></url>
   <url><loc>https://docuvate.de/en/vertrauen/</loc></url>
   <url><loc>https://docuvate.de/marktplatz/</loc></url>
@@ -218,6 +230,88 @@
   <url><loc>https://docuvate.de/en/schemas/abnahmeprotokoll/</loc></url>
   <url><loc>https://docuvate.de/schemas/maengelanzeige/</loc></url>
   <url><loc>https://docuvate.de/en/schemas/maengelanzeige/</loc></url>
+  <url><loc>https://docuvate.de/schemas/standesamt_urkunde/</loc></url>
+  <url><loc>https://docuvate.de/en/schemas/standesamt_urkunde/</loc></url>
+  <url><loc>https://docuvate.de/schemas/ausweis/</loc></url>
+  <url><loc>https://docuvate.de/en/schemas/ausweis/</loc></url>
+  <url><loc>https://docuvate.de/schemas/elterngeldbescheid/</loc></url>
+  <url><loc>https://docuvate.de/en/schemas/elterngeldbescheid/</loc></url>
+  <url><loc>https://docuvate.de/schemas/kindergeldbescheid/</loc></url>
+  <url><loc>https://docuvate.de/en/schemas/kindergeldbescheid/</loc></url>
+  <url><loc>https://docuvate.de/schemas/betreuungsvertrag/</loc></url>
+  <url><loc>https://docuvate.de/en/schemas/betreuungsvertrag/</loc></url>
+  <url><loc>https://docuvate.de/schemas/elternbrief/</loc></url>
+  <url><loc>https://docuvate.de/en/schemas/elternbrief/</loc></url>
+  <url><loc>https://docuvate.de/schemas/schulzeugnis/</loc></url>
+  <url><loc>https://docuvate.de/en/schemas/schulzeugnis/</loc></url>
+  <url><loc>https://docuvate.de/schemas/vorsorgeuntersuchung/</loc></url>
+  <url><loc>https://docuvate.de/en/schemas/vorsorgeuntersuchung/</loc></url>
+  <url><loc>https://docuvate.de/schemas/vollmacht/</loc></url>
+  <url><loc>https://docuvate.de/en/schemas/vollmacht/</loc></url>
+  <url><loc>https://docuvate.de/schemas/testament/</loc></url>
+  <url><loc>https://docuvate.de/en/schemas/testament/</loc></url>
+  <url><loc>https://docuvate.de/schemas/immobilienkauf/</loc></url>
+  <url><loc>https://docuvate.de/en/schemas/immobilienkauf/</loc></url>
+  <url><loc>https://docuvate.de/schemas/grundbuchauszug/</loc></url>
+  <url><loc>https://docuvate.de/en/schemas/grundbuchauszug/</loc></url>
+  <url><loc>https://docuvate.de/schemas/immobiliendarlehen/</loc></url>
+  <url><loc>https://docuvate.de/en/schemas/immobiliendarlehen/</loc></url>
+  <url><loc>https://docuvate.de/schemas/energieausweis/</loc></url>
+  <url><loc>https://docuvate.de/en/schemas/energieausweis/</loc></url>
+  <url><loc>https://docuvate.de/schemas/wartung/</loc></url>
+  <url><loc>https://docuvate.de/en/schemas/wartung/</loc></url>
+  <url><loc>https://docuvate.de/schemas/grundbesitzabgaben/</loc></url>
+  <url><loc>https://docuvate.de/en/schemas/grundbesitzabgaben/</loc></url>
+  <url><loc>https://docuvate.de/schemas/baugenehmigung/</loc></url>
+  <url><loc>https://docuvate.de/en/schemas/baugenehmigung/</loc></url>
+  <url><loc>https://docuvate.de/schemas/hausgeldabrechnung/</loc></url>
+  <url><loc>https://docuvate.de/en/schemas/hausgeldabrechnung/</loc></url>
+  <url><loc>https://docuvate.de/schemas/mieterhoehung/</loc></url>
+  <url><loc>https://docuvate.de/en/schemas/mieterhoehung/</loc></url>
+  <url><loc>https://docuvate.de/schemas/wohnungsuebergabe/</loc></url>
+  <url><loc>https://docuvate.de/en/schemas/wohnungsuebergabe/</loc></url>
+  <url><loc>https://docuvate.de/schemas/fahrzeugschein/</loc></url>
+  <url><loc>https://docuvate.de/en/schemas/fahrzeugschein/</loc></url>
+  <url><loc>https://docuvate.de/schemas/fahrzeugkauf/</loc></url>
+  <url><loc>https://docuvate.de/en/schemas/fahrzeugkauf/</loc></url>
+  <url><loc>https://docuvate.de/schemas/hauptuntersuchung/</loc></url>
+  <url><loc>https://docuvate.de/en/schemas/hauptuntersuchung/</loc></url>
+  <url><loc>https://docuvate.de/schemas/kfz_steuerbescheid/</loc></url>
+  <url><loc>https://docuvate.de/en/schemas/kfz_steuerbescheid/</loc></url>
+  <url><loc>https://docuvate.de/schemas/bussgeldbescheid/</loc></url>
+  <url><loc>https://docuvate.de/en/schemas/bussgeldbescheid/</loc></url>
+  <url><loc>https://docuvate.de/schemas/schadenmeldung/</loc></url>
+  <url><loc>https://docuvate.de/en/schemas/schadenmeldung/</loc></url>
+  <url><loc>https://docuvate.de/schemas/steuerbescheid/</loc></url>
+  <url><loc>https://docuvate.de/en/schemas/steuerbescheid/</loc></url>
+  <url><loc>https://docuvate.de/schemas/steuervorauszahlung/</loc></url>
+  <url><loc>https://docuvate.de/en/schemas/steuervorauszahlung/</loc></url>
+  <url><loc>https://docuvate.de/schemas/finanzamt_schreiben/</loc></url>
+  <url><loc>https://docuvate.de/en/schemas/finanzamt_schreiben/</loc></url>
+  <url><loc>https://docuvate.de/schemas/lohnsteuerbescheinigung/</loc></url>
+  <url><loc>https://docuvate.de/en/schemas/lohnsteuerbescheinigung/</loc></url>
+  <url><loc>https://docuvate.de/schemas/steuerbescheinigung/</loc></url>
+  <url><loc>https://docuvate.de/en/schemas/steuerbescheinigung/</loc></url>
+  <url><loc>https://docuvate.de/schemas/sv_meldung/</loc></url>
+  <url><loc>https://docuvate.de/en/schemas/sv_meldung/</loc></url>
+  <url><loc>https://docuvate.de/schemas/renteninformation/</loc></url>
+  <url><loc>https://docuvate.de/en/schemas/renteninformation/</loc></url>
+  <url><loc>https://docuvate.de/schemas/rentenbescheid/</loc></url>
+  <url><loc>https://docuvate.de/en/schemas/rentenbescheid/</loc></url>
+  <url><loc>https://docuvate.de/schemas/krankenkassenbescheid/</loc></url>
+  <url><loc>https://docuvate.de/en/schemas/krankenkassenbescheid/</loc></url>
+  <url><loc>https://docuvate.de/schemas/krankmeldung/</loc></url>
+  <url><loc>https://docuvate.de/en/schemas/krankmeldung/</loc></url>
+  <url><loc>https://docuvate.de/schemas/arbeitslosengeldbescheid/</loc></url>
+  <url><loc>https://docuvate.de/en/schemas/arbeitslosengeldbescheid/</loc></url>
+  <url><loc>https://docuvate.de/schemas/pflegegradbescheid/</loc></url>
+  <url><loc>https://docuvate.de/en/schemas/pflegegradbescheid/</loc></url>
+  <url><loc>https://docuvate.de/schemas/behoerdenbescheid/</loc></url>
+  <url><loc>https://docuvate.de/en/schemas/behoerdenbescheid/</loc></url>
+  <url><loc>https://docuvate.de/schemas/tierarztrechnung/</loc></url>
+  <url><loc>https://docuvate.de/en/schemas/tierarztrechnung/</loc></url>
+  <url><loc>https://docuvate.de/schemas/reisebuchung/</loc></url>
+  <url><loc>https://docuvate.de/en/schemas/reisebuchung/</loc></url>
   <url><loc>https://docuvate.de/labels/steuer/</loc></url>
   <url><loc>https://docuvate.de/en/labels/steuer/</loc></url>
   <url><loc>https://docuvate.de/labels/haushalt/</loc></url>
@@ -242,4 +336,24 @@
   <url><loc>https://docuvate.de/en/labels/bewerbung/</loc></url>
   <url><loc>https://docuvate.de/labels/bau/</loc></url>
   <url><loc>https://docuvate.de/en/labels/bau/</loc></url>
+  <url><loc>https://docuvate.de/labels/familie/</loc></url>
+  <url><loc>https://docuvate.de/en/labels/familie/</loc></url>
+  <url><loc>https://docuvate.de/labels/kind/</loc></url>
+  <url><loc>https://docuvate.de/en/labels/kind/</loc></url>
+  <url><loc>https://docuvate.de/labels/immobilie/</loc></url>
+  <url><loc>https://docuvate.de/en/labels/immobilie/</loc></url>
+  <url><loc>https://docuvate.de/labels/haus/</loc></url>
+  <url><loc>https://docuvate.de/en/labels/haus/</loc></url>
+  <url><loc>https://docuvate.de/labels/wohnung/</loc></url>
+  <url><loc>https://docuvate.de/en/labels/wohnung/</loc></url>
+  <url><loc>https://docuvate.de/labels/finanzamt/</loc></url>
+  <url><loc>https://docuvate.de/en/labels/finanzamt/</loc></url>
+  <url><loc>https://docuvate.de/labels/sozialversicherung/</loc></url>
+  <url><loc>https://docuvate.de/en/labels/sozialversicherung/</loc></url>
+  <url><loc>https://docuvate.de/labels/vorsorge/</loc></url>
+  <url><loc>https://docuvate.de/en/labels/vorsorge/</loc></url>
+  <url><loc>https://docuvate.de/labels/haustier/</loc></url>
+  <url><loc>https://docuvate.de/en/labels/haustier/</loc></url>
+  <url><loc>https://docuvate.de/labels/reise/</loc></url>
+  <url><loc>https://docuvate.de/en/labels/reise/</loc></url>
 </urlset>
