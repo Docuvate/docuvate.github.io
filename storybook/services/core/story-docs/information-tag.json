@@ -13,6 +13,15 @@
             "const Labels = (_, context) => {\n  const t = words(context);\n  return html`<div class=\"chips\"><${Tag} c=\"var(--dv-color-label-preset-blue)\">${t('Steuer', 'Tax')}</${Tag}><${Tag} c=\"var(--dv-color-label-preset-emerald)\">${t('Haus und Garten', 'House and garden')}</${Tag}><${Tag}>${t('Ohne Farbe', 'No colour')}</${Tag}></div>`;\n};"
           ]
         },
+        "information-tag--narrow": {
+          "id": "information-tag--narrow",
+          "name": "Narrow",
+          "snippet": "const Narrow = (_, context) => {\n  const t = words(context);\n  return html`<div class=\"c-l\" style=${{ width: 150 }}><${Tag} c=\"var(--dv-color-label-preset-blue)\">${t('Rechnung', 'Invoice')}</${Tag}><${Tag} c=\"var(--dv-color-label-preset-emerald)\">${t('Wohnen', 'Housing')}</${Tag}><${Tag} c=\"var(--dv-color-label-preset-blue)\">${t('Nebenkostenabrechnung der Hausverwaltung', 'Service charge statement of the property manager')}</${Tag}></div>`;\n};",
+          "template": [
+            "const Narrow = (_, context) => {\n  const t = words(context);\n  return html`<div class=\"c-l\" style=${{ width: 150 }}><${Tag} c=\"var(--dv-color-label-preset-blue)\">${t('Rechnung', 'Invoice')}</${Tag}><${Tag} c=\"var(--dv-color-label-preset-emerald)\">${t('Wohnen', 'Housing')}</${Tag}><${Tag} c=\"var(--dv-color-label-preset-blue)\">${t('Nebenkostenabrechnung der Hausverwaltung', 'Service charge statement of the property manager')}</${Tag}></div>`;\n};"
+          ],
+          "description": "As in the list of documents: labels go onto the next line, one that is too long is shortened."
+        },
         "information-tag--removable": {
           "id": "information-tag--removable",
           "name": "Removable",
